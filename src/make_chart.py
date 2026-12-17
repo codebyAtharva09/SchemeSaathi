@@ -8,8 +8,8 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).parent.parent
 s = json.loads((ROOT / "evaluation" / "results.json").read_text("utf-8"))["summary"]
-groups = [("Held-out\nall queries", "held-out", "all"), ("Held-out\ncross-language", "held-out", "cross"),
-          ("Dev\nall queries", "dev", "all"), ("Dev\ncross-language", "dev", "cross")]
+groups = [("Held-out\n(40 queries)", "held-out", "all"), ("Held-out\ncross-language", "held-out", "cross"),
+          ("Catalogue\n(47 random schemes)", "catalogue", "all"), ("Catalogue\ncross-language", "catalogue", "cross")]
 kw = [s[f"{q}:bm25"][k]["hit@1"] * 100 for _, q, k in groups]
 p2 = [s[f"{q}:dense+rules"][k]["hit@1"] * 100 for _, q, k in groups]
 fig, ax = plt.subplots(figsize=(8, 4.2), dpi=150)
@@ -20,7 +20,7 @@ for bars in (b1, b2):
     for b in bars:
         ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 1.5, f"{b.get_height():.0f}%", ha="center", fontsize=9)
 ax.set_xticks(list(x), [g[0] for g in groups])
-ax.set_ylim(0, 110); ax.set_ylabel("Right scheme ranked first (%)")
+ax.set_ylim(0, 110); ax.set_ylabel("Right scheme ranked first (%)\namong 4,714 schemes")
 ax.spines[["top", "right"]].set_visible(False)
 ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.12), ncol=2)
 fig.tight_layout()

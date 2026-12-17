@@ -6,86 +6,110 @@ Corpus: 4714 schemes (14 of our hand-written state schemes are stored only in th
 |---|---|---|---|---|---|
 | BM25 keywords (no model) — held-out, all | 40 | 0.33 | 0.35 | 0.30 | 0.36 |
 | BM25 keywords (no model) — held-out, cross-lingual only | 17 | 0.06 | 0.12 | 0.12 | 0.13 |
-| Param 2 Embedding alone — held-out, all | 40 | 0.55 | 0.70 | 0.65 | 0.65 |
-| Param 2 Embedding alone — held-out, cross-lingual only | 17 | 0.59 | 0.76 | 0.72 | 0.70 |
-| **Scheme Saathi: Param 2 + state/central rule** — held-out, all | 40 | 0.75 | 0.90 | 0.88 | 0.83 |
-| **Scheme Saathi: Param 2 + state/central rule** — held-out, cross-lingual only | 17 | 0.82 | 0.94 | 0.92 | 0.89 |
-| Hybrid Param 2 + BM25 — held-out, all | 40 | 0.55 | 0.72 | 0.69 | 0.65 |
-| Hybrid Param 2 + BM25 — held-out, cross-lingual only | 17 | 0.59 | 0.88 | 0.89 | 0.73 |
+| Param 2 Embedding alone — held-out, all | 40 | 0.55 | 0.70 | 0.65 | 0.66 |
+| Param 2 Embedding alone — held-out, cross-lingual only | 17 | 0.53 | 0.71 | 0.69 | 0.64 |
+| **Scheme Saathi: Param 2 + state/central rule** — held-out, all | 40 | 0.80 | 0.93 | 0.89 | 0.86 |
+| **Scheme Saathi: Param 2 + state/central rule** — held-out, cross-lingual only | 17 | 0.82 | 0.94 | 0.95 | 0.88 |
+| Hybrid Param 2 + BM25 — held-out, all | 40 | 0.55 | 0.68 | 0.66 | 0.64 |
+| Hybrid Param 2 + BM25 — held-out, cross-lingual only | 17 | 0.53 | 0.82 | 0.86 | 0.68 |
+| BM25 keywords (no model) — catalogue, all | 47 | 0.26 | 0.28 | 0.32 | 0.28 |
+| BM25 keywords (no model) — catalogue, cross-lingual only | 27 | 0.04 | 0.04 | 0.04 | 0.05 |
+| Param 2 Embedding alone — catalogue, all | 47 | 0.57 | 0.70 | 0.77 | 0.66 |
+| Param 2 Embedding alone — catalogue, cross-lingual only | 27 | 0.48 | 0.59 | 0.70 | 0.57 |
+| **Scheme Saathi: Param 2 + state/central rule** — catalogue, all | 47 | 0.60 | 0.74 | 0.79 | 0.69 |
+| **Scheme Saathi: Param 2 + state/central rule** — catalogue, cross-lingual only | 27 | 0.48 | 0.67 | 0.70 | 0.59 |
+| Hybrid Param 2 + BM25 — catalogue, all | 47 | 0.32 | 0.43 | 0.48 | 0.42 |
+| Hybrid Param 2 + BM25 — catalogue, cross-lingual only | 27 | 0.11 | 0.19 | 0.24 | 0.21 |
 | BM25 keywords (no model) — dev, all | 44 | 0.27 | 0.36 | 0.33 | 0.34 |
 | BM25 keywords (no model) — dev, cross-lingual only | 27 | 0.04 | 0.07 | 0.07 | 0.10 |
-| Param 2 Embedding alone — dev, all | 44 | 0.66 | 0.91 | 0.84 | 0.78 |
-| Param 2 Embedding alone — dev, cross-lingual only | 27 | 0.67 | 0.93 | 0.89 | 0.79 |
-| **Scheme Saathi: Param 2 + state/central rule** — dev, all | 44 | 0.86 | 0.98 | 0.93 | 0.91 |
-| **Scheme Saathi: Param 2 + state/central rule** — dev, cross-lingual only | 27 | 0.81 | 1.00 | 0.97 | 0.90 |
-| Hybrid Param 2 + BM25 — dev, all | 44 | 0.61 | 0.77 | 0.77 | 0.71 |
-| Hybrid Param 2 + BM25 — dev, cross-lingual only | 27 | 0.56 | 0.74 | 0.76 | 0.66 |
+| Param 2 Embedding alone — dev, all | 44 | 0.68 | 0.91 | 0.84 | 0.80 |
+| Param 2 Embedding alone — dev, cross-lingual only | 27 | 0.74 | 0.93 | 0.89 | 0.84 |
+| **Scheme Saathi: Param 2 + state/central rule** — dev, all | 44 | 0.91 | 1.00 | 0.93 | 0.95 |
+| **Scheme Saathi: Param 2 + state/central rule** — dev, cross-lingual only | 27 | 0.89 | 1.00 | 0.96 | 0.94 |
+| Hybrid Param 2 + BM25 — dev, all | 44 | 0.64 | 0.80 | 0.77 | 0.73 |
+| Hybrid Param 2 + BM25 — dev, cross-lingual only | 27 | 0.56 | 0.78 | 0.76 | 0.67 |
 
-The state/central rule (plain Python, `search.apply_priors`): a central scheme gets +0.04 because it applies to everyone; if the query or the sidebar names a state, that state's schemes get +0.02 and other states' schemes −0.02. The three numbers were picked by a grid search on the **dev** queries only; held-out was scored once afterwards. Caveat: most correct answers in our test sets are central schemes, so this rule suits our labels; a state scheme that fits as well as a central one now ranks just below it.
+The state/central rule (plain Python, `search.apply_priors`): a central scheme gets +0.06 when no state is named, because it applies to everyone; if the query or the sidebar names a state, that state's schemes get +0.02 (central ones +0). The three numbers were picked by a grid search on the **dev** queries only; held-out was scored once afterwards. Caveat: most correct answers in our test sets are central schemes, so this rule suits our labels; a state scheme that fits as well as a central one now ranks just below it.
 
 ### 2. Scheme Saathi by query language (dev + held-out)
 
 | Query language | Queries | Hit@1 | Hit@3 | Recall@5 | MRR |
 |---|---|---|---|---|---|
-| bn | 4 | 0.50 | 1.00 | 0.92 | 0.75 |
-| bn-roman | 1 | 0.00 | 0.00 | 0.00 | 0.03 |
-| en | 41 | 0.85 | 0.95 | 0.91 | 0.90 |
+| bn | 4 | 1.00 | 1.00 | 0.92 | 1.00 |
+| bn-roman | 1 | 0.00 | 0.00 | 0.00 | 0.04 |
+| en | 41 | 0.90 | 1.00 | 0.93 | 0.94 |
 | gu | 1 | 1.00 | 1.00 | 1.00 | 1.00 |
 | hi | 17 | 0.82 | 1.00 | 1.00 | 0.90 |
-| hinglish | 4 | 0.75 | 1.00 | 0.81 | 0.83 |
-| kn | 2 | 0.50 | 0.50 | 0.50 | 0.52 |
-| ml | 1 | 1.00 | 1.00 | 1.00 | 1.00 |
-| mr | 2 | 0.50 | 0.50 | 0.50 | 0.56 |
+| hinglish | 4 | 0.75 | 1.00 | 0.75 | 0.88 |
+| kn | 2 | 0.50 | 0.50 | 0.50 | 0.53 |
+| ml | 1 | 1.00 | 1.00 | 0.50 | 1.00 |
+| mr | 2 | 0.50 | 0.50 | 0.75 | 0.60 |
 | or | 1 | 1.00 | 1.00 | 1.00 | 1.00 |
 | pa | 1 | 1.00 | 1.00 | 1.00 | 1.00 |
 | ta | 6 | 0.83 | 1.00 | 1.00 | 0.92 |
 | te | 2 | 1.00 | 1.00 | 1.00 | 1.00 |
 | te-roman | 1 | 1.00 | 1.00 | 1.00 | 1.00 |
 
-### 3. Smaller vectors (Matryoshka; first N numbers of the same vector). The product stores 1024.
+### 3. Smaller vectors (Matryoshka; first N numbers of the same vector). The product uses all 2048.
 
 | Dimensions | Index size | Held-out Hit@1 | Held-out Hit@3 | Held-out MRR |
 |---|---|---|---|---|
-| 1024 | 27.6 MB | 0.75 | 0.90 | 0.83 |
-| 512 | 13.8 MB | 0.70 | 0.80 | 0.77 |
-| 256 | 6.9 MB | 0.68 | 0.80 | 0.75 |
+| 2048 | 55.2 MB | 0.80 | 0.93 | 0.86 |
+| 1024 | 27.6 MB | 0.75 | 0.95 | 0.84 |
+| 512 | 13.8 MB | 0.72 | 0.82 | 0.80 |
+| 256 | 6.9 MB | 0.70 | 0.82 | 0.78 |
 
 ### 4. Query instruction (chosen on dev)
 
 | Instruction | Dev Hit@1 | Dev MRR | Held-out Hit@1 | Held-out MRR |
 |---|---|---|---|---|
-| Ours: “Retrieve government welfare schemes that match the citizen's described need” | 0.86 | 0.91 | 0.75 | 0.83 |
-| Generic: “Retrieve text based on user query.” | 0.80 | 0.86 | 0.72 | 0.79 |
-| None | 0.73 | 0.81 | 0.78 | 0.82 |
+| Ours: “Retrieve government welfare schemes that match the citizen's described need” | 0.91 | 0.95 | 0.80 | 0.86 |
+| Generic: “Retrieve text based on user query.” | 0.84 | 0.90 | 0.78 | 0.83 |
+| None | 0.70 | 0.81 | 0.80 | 0.84 |
 
 ### 5. “No matching scheme” guard (a similarity threshold, no model)
 
-Threshold 0.712 = midpoint between the lowest real dev query (0.729) and the highest off-topic dev query (0.695).
+Threshold 0.721 = midpoint between the lowest real dev query (0.750) and the highest off-topic dev query (0.692).
 
 | Set | Off-topic correctly refused | Real queries wrongly refused |
 |---|---|---|
 | Dev (used to set it) | 10/10 | 0/44 |
 | **Held-out** | **8/8** | **0/40** |
 
-Search time once the query is embedded: 61.54 ms per query (laptop CPU, NumPy).
+Search time once the query is embedded: 115.52 ms per query (laptop CPU, NumPy).
 
-### 6. Every query where the top result was not a correct scheme (16)
+### 6. Every query where the top result was not a correct scheme (31)
 
-- `en` “my husband passed away last year and I am 45, is there any monthly pension for me” → expected ['ignwps']; correct at rank 2; top 3: ['ms-eps', 'ignwps', 'ms-nps-tsep']
-- `mr` “मी बांधकाम मजूर आहे, सरकारकडे नोंदणी कशी करू” → expected ['eshram', 'pm-sym']; correct at rank 8; top 3: ['ms-mnskbhncsy', 'ms-lws-h', 'ms-suvesfwpbocwwb']
-- `bn` “আমার মেয়ে অষ্টম শ্রেণির পরীক্ষায় ভালো করেছে, মেধা বৃত্তি পাওয়া যাবে” → expected ['nmmss']; correct at rank 2; top 3: ['ms-nsigse', 'nmmss', 'ms-csss-cus']
+- `hi` “मेरे पति की मृत्यु हो गई, घर में कमाने वाला कोई नहीं बचा, एकमुश्त मदद चाहिए” → expected ['nfbs', 'ignwps']; correct at rank 2; top 3: ['ms-rpsy', 'ignwps', 'nfbs']
+- `mr` “मी बांधकाम मजूर आहे, सरकारकडे नोंदणी कशी करू” → expected ['eshram', 'pm-sym']; correct at rank 5; top 3: ['ms-lws-h', 'ms-mnskbhncsy', 'ms-msasy']
 - `en` “scholarship for OBC student from a low income family” → expected ['pm-yasasvi']; correct at rank 3; top 3: ['ms-csspostmsossi', 'ms-csspremsobcsi', 'pm-yasasvi']
-- `hi` “बेटी के जन्म पर गुजरात सरकार की मदद” → expected ['gj-vahali-dikri']; correct at rank 2; top 3: ['ms-masglwb', 'gj-vahali-dikri', 'ms-vmyg']
-- `kn` “ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಹಣಕಾಸು ನೆರವು” → expected ['ka-gruha-lakshmi', 'mh-ladki-bahin', 'tn-kmut', 'wb-lakshmir-bhandar', 'mp-ladli-behna', 'jh-maiyan-samman', 'od-subhadra']; correct at rank 29; top 3: ['ms-nssw', 'ms-issspwd', 'ms-wses']
-- `en` “potter needs a new wheel and training” → expected ['pm-vishwakarma']; correct at rank 3; top 3: ['ms-taspa', 'ms-atpm', 'pm-vishwakarma']
-- `bn-roman` “Bengal e meyeder porashonar jonno taka” → expected ['wb-kanyashree']; correct at rank 31; top 3: ['ms-dpwb', 'ms-bay', 'ms-wpwb']
-- `en` “I am a 30 year old farmer and want a pension in old age” → expected ['pm-kisan-maandhan', 'apy']; correct at rank 2; top 3: ['pm-sym', 'pm-kisan-maandhan', 'ms-oapsucmupt']
-- `en` “hearing aid for my grandmother” → expected ['adip']; correct at rank 4; top 3: ['ms-sapwdpfaa', 'ms-faaadp', 'ms-btehabwodap']
-- `en` “I am a small farmer and want money support for seeds and fertiliser” → expected ['pm-kisan', 'kcc']; correct at rank 16; top 3: ['ms-ky-smsp', 'ms-sp', 'ms-spfasae']
-- `hi` “विकलांग व्यक्ति के लिए व्हीलचेयर और श्रवण यंत्र” → expected ['adip']; correct at rank 3; top 3: ['ms-sapwdpfaa', 'ms-faaadp', 'adip']
-- `hi` “कर्नाटक में महिला मुखिया को हर महीने 2000 रुपये” → expected ['ka-gruha-lakshmi']; correct at rank 2; top 3: ['ms-gls', 'ka-gruha-lakshmi', 'ms-ssws']
+- `hi` “बेटी के जन्म पर गुजरात सरकार की मदद” → expected ['gj-vahali-dikri']; correct at rank 3; top 3: ['ms-masglwb', 'ms-vmyg', 'gj-vahali-dikri']
+- `kn` “ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಹಣಕಾಸು ನೆರವು” → expected ['ka-gruha-lakshmi', 'mh-ladki-bahin', 'tn-kmut', 'wb-lakshmir-bhandar', 'mp-ladli-behna', 'jh-maiyan-samman', 'od-subhadra']; correct at rank 18; top 3: ['ms-nssw', 'ms-cbssc-msy', 'ms-issspwd']
+- `en` “potter needs a new wheel and training” → expected ['pm-vishwakarma']; correct at rank 2; top 3: ['ms-taspa', 'pm-vishwakarma', 'ms-atpm']
+- `bn-roman` “Bengal e meyeder porashonar jonno taka” → expected ['wb-kanyashree']; correct at rank 25; top 3: ['ms-bay', 'ms-dpwb', 'ms-wpwb']
+- `en` “hearing aid for my grandmother” → expected ['adip']; correct at rank 3; top 3: ['ms-faaadp', 'ms-sapwdpfaa', 'adip']
+- `ta-roman` “Puducherry la velai illai, sontha thozhil thodanga udhavi” → expected ['ms-mupssee']; correct at rank 51; top 3: ['ms-fc-giapswb', 'ms-fssdpp', 'ms-aillam']
+- `hi` “मैं दिल्ली में निर्माण मजदूर हूं, बुढ़ापे में पेंशन चाहिए” → expected ['ms-pbcw']; correct at rank 8; top 3: ['pm-sym', 'ms-oaa', 'ms-mnsdsy']
+- `hi` “मध्य प्रदेश में निर्माण मजदूर महिला हूं, डिलीवरी के लिए पैसे” → expected ['ms-mssmpbocwwb']; correct at rank 24; top 3: ['ms-vsylwbmp', 'ms-mnsvy', 'ms-fawwwwmwmhlwb']
+- `or` “ଓଡ଼ିଶାରେ ମୁଁ ଦଶମ ପାସ କରିଛି ଭଲ ମାର୍କ ସହ, ଏକାଦଶ ପାଇଁ ବୃତ୍ତି” → expected ['ms-jms-11and12']; correct at rank 26; top 3: ['ms-gssy', 'ms-smstomsssfc', 'ms-psmts']
+- `hi` “मध्य प्रदेश में गरीब परिवार की बेटी की शादी के लिए सरकारी मदद” → expected ['ms-mmkvymp']; correct at rank 2; top 3: ['ms-vsylwbmp', 'ms-mmkvymp', 'ms-nfasmp']
+- `en` “Meghalaya potato farmer needs good seeds at subsidy” → expected ['ms-tcptc']; correct at rank 2; top 3: ['ms-maws', 'ms-tcptc', 'ms-sfs']
+- `en` “low interest loan for SC self help group from the central government” → expected ['ms-visvas']; correct at rank 4; top 3: ['ms-sasscdc', 'ms-mcfnsfdc', 'ms-cbssc-tl']
+- `hi` “मध्य प्रदेश में छोटा व्यवसाय शुरू करने के लिए ब्याज अनुदान वाला लोन” → expected ['ms-maky']; correct at rank 52; top 3: ['mudra', 'ms-cmrpvls', 'ms-msggvn']
+- `gu` “ગુજરાતમાં દિવ્યાંગ વ્યક્તિ માટે મરઘાં એકમ સબસિડી” → expected ['ms-sse40rbudp']; correct at rank 3; top 3: ['ms-spspwdpf', 'ms-sspftdp', 'ms-sse40rbudp']
+- `en` “Gujarat, small business loan for a poor family” → expected ['ms-sesnvmly']; correct at rank 8; top 3: ['ms-msggvn', 'ms-sbsggvn', 'ms-sbsdaadc']
+- `hi` “उत्तराखंड में किसान को केंचुआ खाद यूनिट लगाने के लिए मदद” → expected ['ms-evcu']; correct at rank 4; top 3: ['ms-fsf', 'ms-pkvyuk', 'ms-ngy-uk']
+- `gu` “ગુજરાતમાં ધોરણ 9ની છોકરીઓને મફત સાઇકલ” → expected ['ms-ssyseb']; correct at rank 2; top 3: ['ms-ssyebc', 'ms-ssyseb', 'ms-vsyg']
+- `hi` “राजस्थान में किसान, सब्जी उगाने के लिए शेडनेट हाउस पर सब्सिडी” → expected ['ms-sh']; correct at rank 16; top 3: ['ms-kky', 'ms-spfasae', 'ms-spatsp']
+- `hi` “हरियाणा में खारी जमीन पर मछली तालाब बनाना है” → expected ['ms-scnpsaahr']; correct at rank 3; top 3: ['ms-sfiocir', 'ms-ifpcsiha', 'ms-scnpsaahr']
+- `ta` “தமிழ்நாட்டில் எண்ணெய் வித்து விவசாயிகளுக்கு ஜிப்சம் மானியம்” → expected ['ms-dogos']; correct at rank 9; top 3: ['pm-kisan', 'pmmsy', 'ms-ky-smsp']
+- `en` “ICMR fellowship for PhD in medical research” → expected ['ms-icmr-jrf']; correct at rank 2; top 3: ['ms-icmr-pdf', 'ms-icmr-jrf', 'ms-ltfhrdphr']
+- `bn` “পশ্চিমবঙ্গে নির্মাণ শ্রমিক, যন্ত্রপাতি কেনার টাকা” → expected ['ms-tpgftcw']; correct at rank 2; top 3: ['ms-wbafbsgics', 'ms-tpgftcw', 'ms-cmbaocwump']
+- `mr` “महाराष्ट्रातील रस्त्याच्या कडेला बसणारे चर्मकार, स्टॉल मिळवण्यासाठी मदत” → expected ['ms-lgss']; correct at rank 18; top 3: ['ms-mgsvry', 'pm-svanidhi', 'ms-ptstgk']
+- `en` “Goa ST student in class 11-12, fee scholarship” → expected ['ms-bbmlsy']; correct at rank 48; top 3: ['ms-fasts-gbsy', 'ms-fwsscstsphe', 'ms-ptascsss1112ss']
+- `en` “I am a small farmer and want money support for seeds and fertiliser” → expected ['pm-kisan', 'kcc']; correct at rank 3; top 3: ['ms-ky-smsp', 'ms-smam', 'kcc']
+- `hi` “कर्नाटक में महिला मुखिया को हर महीने 2000 रुपये” → expected ['ka-gruha-lakshmi']; correct at rank 2; top 3: ['ms-gls', 'ka-gruha-lakshmi', 'ms-mrnmspy']
 - `ta` “மேற்கு வங்காளத்தில் பெண்களுக்கு மாதாந்திர உதவித் தொகை” → expected ['wb-lakshmir-bhandar']; correct at rank 2; top 3: ['ms-wpwb', 'wb-lakshmir-bhandar', 'ms-aywb']
-- `bn` “মধ্যপ্রদেশে মহিলাদের মাসিক ভাতা” → expected ['mp-ladli-behna']; correct at rank 2; top 3: ['ms-maps', 'mp-ladli-behna', 'pmmvy']
-- `hinglish` “budhape mein pension kaise milegi” → expected ['apy', 'pmvvy', 'ignoaps', 'pm-sym']; correct at rank 3; top 3: ['ms-vpby', 'ms-oapspbocwwb', 'pmvvy']
+- `hinglish` “budhape mein pension kaise milegi” → expected ['apy', 'pmvvy', 'ignoaps', 'pm-sym']; correct at rank 2; top 3: ['ms-vpby', 'pmvvy', 'pm-sym']
 
 Per-query outputs (top 3 for every query, both sets): `evaluation/results.json`.

@@ -21,7 +21,7 @@
   "held-out:dense": {
    "all": {
     "n": 40,
-    "MRR": 0.6466239328243655,
+    "MRR": 0.6554884816953017,
     "recall@5": 0.65,
     "hit@1": 0.55,
     "hit@3": 0.7,
@@ -29,47 +29,119 @@
    },
    "cross": {
     "n": 17,
-    "MRR": 0.6955452356381149,
-    "recall@5": 0.7156862745098039,
-    "hit@1": 0.5882352941176471,
-    "hit@3": 0.7647058823529411,
-    "hit@5": 0.8235294117647058
+    "MRR": 0.6440477044997377,
+    "recall@5": 0.6862745098039216,
+    "hit@1": 0.5294117647058824,
+    "hit@3": 0.7058823529411765,
+    "hit@5": 0.7647058823529411
    }
   },
   "held-out:dense+rules": {
    "all": {
     "n": 40,
-    "MRR": 0.827710187245087,
-    "recall@5": 0.8833333333333334,
-    "hit@1": 0.75,
-    "hit@3": 0.9,
-    "hit@5": 0.925
+    "MRR": 0.8573888888888888,
+    "recall@5": 0.8916666666666666,
+    "hit@1": 0.8,
+    "hit@3": 0.925,
+    "hit@5": 0.95
    },
    "cross": {
     "n": 17,
-    "MRR": 0.8897058823529411,
-    "recall@5": 0.9215686274509803,
+    "MRR": 0.884313725490196,
+    "recall@5": 0.9509803921568628,
     "hit@1": 0.8235294117647058,
     "hit@3": 0.9411764705882353,
-    "hit@5": 0.9411764705882353
+    "hit@5": 1.0
    }
   },
   "held-out:hybrid": {
    "all": {
     "n": 40,
-    "MRR": 0.6547954464966764,
-    "recall@5": 0.6892857142857143,
+    "MRR": 0.6395918062200957,
+    "recall@5": 0.6642857142857144,
     "hit@1": 0.55,
-    "hit@3": 0.725,
-    "hit@5": 0.775
+    "hit@3": 0.675,
+    "hit@5": 0.725
    },
    "cross": {
     "n": 17,
-    "MRR": 0.7289989680082559,
-    "recall@5": 0.892156862745098,
-    "hit@1": 0.5882352941176471,
-    "hit@3": 0.8823529411764706,
-    "hit@5": 0.9411764705882353
+    "MRR": 0.676797385620915,
+    "recall@5": 0.8627450980392156,
+    "hit@1": 0.5294117647058824,
+    "hit@3": 0.8235294117647058,
+    "hit@5": 0.8823529411764706
+   }
+  },
+  "catalogue:bm25": {
+   "all": {
+    "n": 47,
+    "MRR": 0.2830471794592671,
+    "recall@5": 0.3191489361702128,
+    "hit@1": 0.2553191489361702,
+    "hit@3": 0.2765957446808511,
+    "hit@5": 0.3191489361702128
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 0.045030614387217484,
+    "recall@5": 0.037037037037037035,
+    "hit@1": 0.037037037037037035,
+    "hit@3": 0.037037037037037035,
+    "hit@5": 0.037037037037037035
+   }
+  },
+  "catalogue:dense": {
+   "all": {
+    "n": 47,
+    "MRR": 0.6579172120080973,
+    "recall@5": 0.7659574468085106,
+    "hit@1": 0.574468085106383,
+    "hit@3": 0.7021276595744681,
+    "hit@5": 0.7659574468085106
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 0.5703715904069911,
+    "recall@5": 0.7037037037037037,
+    "hit@1": 0.48148148148148145,
+    "hit@3": 0.5925925925925926,
+    "hit@5": 0.7037037037037037
+   }
+  },
+  "catalogue:dense+rules": {
+   "all": {
+    "n": 47,
+    "MRR": 0.6869283720034658,
+    "recall@5": 0.7872340425531915,
+    "hit@1": 0.5957446808510638,
+    "hit@3": 0.7446808510638298,
+    "hit@5": 0.7872340425531915
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 0.5885111166973912,
+    "recall@5": 0.7037037037037037,
+    "hit@1": 0.48148148148148145,
+    "hit@3": 0.6666666666666666,
+    "hit@5": 0.7037037037037037
+   }
+  },
+  "catalogue:hybrid": {
+   "all": {
+    "n": 47,
+    "MRR": 0.4165023399682072,
+    "recall@5": 0.4787234042553192,
+    "hit@1": 0.3191489361702128,
+    "hit@3": 0.425531914893617,
+    "hit@5": 0.48936170212765956
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 0.20538321557818526,
+    "recall@5": 0.24074074074074073,
+    "hit@1": 0.1111111111111111,
+    "hit@3": 0.18518518518518517,
+    "hit@5": 0.25925925925925924
    }
   },
   "dev:bm25": {
@@ -93,17 +165,17 @@
   "dev:dense": {
    "all": {
     "n": 44,
-    "MRR": 0.7756576240563843,
+    "MRR": 0.7973169191919193,
     "recall@5": 0.8409090909090909,
-    "hit@1": 0.6590909090909091,
+    "hit@1": 0.6818181818181818,
     "hit@3": 0.9090909090909091,
     "hit@5": 0.9090909090909091
    },
    "cross": {
     "n": 27,
-    "MRR": 0.7857744107744108,
+    "MRR": 0.8441358024691359,
     "recall@5": 0.8888888888888888,
-    "hit@1": 0.6666666666666666,
+    "hit@1": 0.7407407407407407,
     "hit@3": 0.9259259259259259,
     "hit@5": 0.9259259259259259
    }
@@ -111,17 +183,17 @@
   "dev:dense+rules": {
    "all": {
     "n": 44,
-    "MRR": 0.9142992424242423,
-    "recall@5": 0.9261363636363636,
-    "hit@1": 0.8636363636363636,
-    "hit@3": 0.9772727272727273,
-    "hit@5": 0.9772727272727273
+    "MRR": 0.9507575757575758,
+    "recall@5": 0.9318181818181818,
+    "hit@1": 0.9090909090909091,
+    "hit@3": 1.0,
+    "hit@5": 1.0
    },
    "cross": {
     "n": 27,
-    "MRR": 0.8950617283950618,
-    "recall@5": 0.9722222222222222,
-    "hit@1": 0.8148148148148148,
+    "MRR": 0.9444444444444444,
+    "recall@5": 0.9629629629629629,
+    "hit@1": 0.8888888888888888,
     "hit@3": 1.0,
     "hit@5": 1.0
    }
@@ -129,44 +201,52 @@
   "dev:hybrid": {
    "all": {
     "n": 44,
-    "MRR": 0.7105475648089284,
+    "MRR": 0.7294359680723317,
     "recall@5": 0.7727272727272727,
-    "hit@1": 0.6136363636363636,
-    "hit@3": 0.7727272727272727,
+    "hit@1": 0.6363636363636364,
+    "hit@3": 0.7954545454545454,
     "hit@5": 0.8181818181818182
    },
    "cross": {
     "n": 27,
-    "MRR": 0.6607352010129788,
+    "MRR": 0.671968977524533,
     "recall@5": 0.7592592592592593,
     "hit@1": 0.5555555555555556,
-    "hit@3": 0.7407407407407407,
+    "hit@3": 0.7777777777777778,
     "hit@5": 0.7777777777777778
    }
   },
+  "dims2048": {
+   "n": 40,
+   "MRR": 0.8573888888888888,
+   "recall@5": 0.8916666666666666,
+   "hit@1": 0.8,
+   "hit@3": 0.925,
+   "hit@5": 0.95
+  },
   "dims1024": {
    "n": 40,
-   "MRR": 0.827710187245087,
-   "recall@5": 0.8833333333333334,
+   "MRR": 0.8389756944444444,
+   "recall@5": 0.8958333333333334,
    "hit@1": 0.75,
-   "hit@3": 0.9,
-   "hit@5": 0.925
+   "hit@3": 0.95,
+   "hit@5": 0.95
   },
   "dims512": {
    "n": 40,
-   "MRR": 0.768332558546905,
-   "recall@5": 0.7625,
-   "hit@1": 0.7,
-   "hit@3": 0.8,
-   "hit@5": 0.85
+   "MRR": 0.7988194444444445,
+   "recall@5": 0.8333333333333334,
+   "hit@1": 0.725,
+   "hit@3": 0.825,
+   "hit@5": 0.9
   },
   "dims256": {
    "n": 40,
-   "MRR": 0.7507146654515076,
-   "recall@5": 0.7458333333333333,
-   "hit@1": 0.675,
-   "hit@3": 0.8,
-   "hit@5": 0.825
+   "MRR": 0.7780569253859348,
+   "recall@5": 0.8416666666666666,
+   "hit@1": 0.7,
+   "hit@3": 0.825,
+   "hit@5": 0.925
   }
  },
  "dev": [
@@ -177,19 +257,19 @@
     "pm-kisan",
     "kcc"
    ],
-   "first_rank": 16,
+   "first_rank": 3,
    "top3": [
     "ms-ky-smsp",
-    "ms-sp",
-    "ms-spfasae"
+    "ms-smam",
+    "kcc"
    ],
-   "top_score": 0.8012184286117554,
+   "top_score": 0.808597264289856,
    "cross": false,
-   "recall@5": 0.0,
+   "recall@5": 0.5,
    "hit@1": false,
-   "hit@3": false,
-   "hit@5": false,
-   "rr": 0.0625
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.3333333333333333
   },
   {
    "q": "मेरी फसल बारिश से खराब हो गई, बीमा कैसे मिलेगा",
@@ -200,10 +280,10 @@
    "first_rank": 1,
    "top3": [
     "pmfby",
-    "ms-wbcism",
-    "ms-nai"
+    "ms-nai",
+    "ms-wbcism"
    ],
-   "top_score": 0.7991865062713623,
+   "top_score": 0.8184207057952881,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -220,10 +300,10 @@
    "first_rank": 1,
    "top3": [
     "pm-kusum",
-    "ms-spatsp",
-    "ms-spfasae"
+    "pmsuryaghar",
+    "ms-spatsp"
    ],
-   "top_score": 0.8582184100151062,
+   "top_score": 0.8756628608703614,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -240,10 +320,10 @@
    "first_rank": 1,
    "top3": [
     "pmjay",
-    "ms-mmsby",
-    "ms-hmdg"
+    "ms-lws-h",
+    "ms-mmsby"
    ],
-   "top_score": 0.8318094396591187,
+   "top_score": 0.843481240272522,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -260,11 +340,11 @@
    ],
    "first_rank": 1,
    "top3": [
-    "jsy",
     "pmmvy",
+    "jsy",
     "ms-mbttfb"
    ],
-   "top_score": 0.8343239212036133,
+   "top_score": 0.8618170595169068,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -282,10 +362,10 @@
    "first_rank": 1,
    "top3": [
     "jsy",
-    "ms-jey",
-    "ms-jssk"
+    "ms-jssk",
+    "pmmvy"
    ],
-   "top_score": 0.8478819513320923,
+   "top_score": 0.8598465299606324,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -305,7 +385,7 @@
     "ms-mssc",
     "nps-vatsalya"
    ],
-   "top_score": 0.8264727973937989,
+   "top_score": 0.8378146266937256,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -323,9 +403,9 @@
    "top3": [
     "pmuy",
     "ms-mngryu",
-    "ms-mmgsy"
+    "pmgkay"
    ],
-   "top_score": 0.8817426943778992,
+   "top_score": 0.8987300968170167,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -345,7 +425,7 @@
     "pmay-u",
     "ms-agy"
    ],
-   "top_score": 0.8459600591659546,
+   "top_score": 0.8579763746261597,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -362,10 +442,10 @@
    "first_rank": 1,
    "top3": [
     "pmsuryaghar",
-    "ms-cmsrcis",
+    "ms-gcrsp-p2",
     "ms-gcrsureda"
    ],
-   "top_score": 0.8270560884475708,
+   "top_score": 0.8553405976295472,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -385,7 +465,7 @@
     "pm-svanidhi",
     "standup-india"
    ],
-   "top_score": 0.8589854621887207,
+   "top_score": 0.8691257810592652,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -406,7 +486,7 @@
     "ms-nssw",
     "ms-msydaadc"
    ],
-   "top_score": 0.8197895669937134,
+   "top_score": 0.8325203633308411,
    "cross": false,
    "recall@5": 0.5,
    "hit@1": true,
@@ -424,9 +504,9 @@
    "top3": [
     "pm-svanidhi",
     "mudra",
-    "ms-vlsy"
+    "standup-india"
    ],
-   "top_score": 0.8372300052642823,
+   "top_score": 0.8434815979003907,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -443,10 +523,10 @@
    "first_rank": 1,
    "top3": [
     "pm-vishwakarma",
-    "ms-ltas",
-    "ms-msasy"
+    "ms-msasy",
+    "ms-gpwrtcw"
    ],
-   "top_score": 0.7293348693847657,
+   "top_score": 0.7498624897003174,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -466,7 +546,7 @@
     "mudra",
     "ms-ppfa"
    ],
-   "top_score": 0.8172457599639893,
+   "top_score": 0.8173452591896058,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -485,9 +565,9 @@
    "top3": [
     "pm-sym",
     "ignoaps",
-    "ms-da-60ada"
+    "pmvvy"
    ],
-   "top_score": 0.7605108404159546,
+   "top_score": 0.7870027399063111,
    "cross": false,
    "recall@5": 0.5,
    "hit@1": true,
@@ -506,9 +586,9 @@
    "top3": [
     "ignoaps",
     "pm-sym",
-    "pmvvy"
+    "ms-nsap-ignoaps"
    ],
-   "top_score": 0.84172598361969,
+   "top_score": 0.8511490797996522,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -528,7 +608,7 @@
     "pmjjby",
     "ms-aaby"
    ],
-   "top_score": 0.8734093093872071,
+   "top_score": 0.8828080272674561,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -548,7 +628,7 @@
     "pmsby",
     "ms-aaby"
    ],
-   "top_score": 0.8855260992050171,
+   "top_score": 0.9068658924102784,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -565,10 +645,10 @@
    "first_rank": 1,
    "top3": [
     "mgnrega",
-    "ms-dtlfas",
-    "pm-vishwakarma"
+    "pm-vishwakarma",
+    "pmay-g"
    ],
-   "top_score": 0.7648398065567017,
+   "top_score": 0.7700725173950196,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -586,9 +666,9 @@
    "top3": [
     "pmkvy",
     "ms-feotteuyobcamc",
-    "ms-cts-msde"
+    "ms-sl"
    ],
-   "top_score": 0.8660771036148072,
+   "top_score": 0.8864439702033997,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -608,7 +688,7 @@
     "ms-pmis",
     "ms-ismole"
    ],
-   "top_score": 0.8183229351043702,
+   "top_score": 0.8434391593933106,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -628,7 +708,7 @@
     "ms-tce-sc",
     "ms-pmsfss"
    ],
-   "top_score": 0.8566395425796509,
+   "top_score": 0.8759691095352173,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -646,9 +726,9 @@
    "top3": [
     "pm-poshan",
     "pmgkay",
-    "ms-sfstsufpc"
+    "ms-wmcl"
    ],
-   "top_score": 0.8436645650863648,
+   "top_score": 0.8631805753707886,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -662,19 +742,19 @@
    "rel": [
     "adip"
    ],
-   "first_rank": 3,
+   "first_rank": 1,
    "top3": [
-    "ms-sapwdpfaa",
+    "adip",
     "ms-faaadp",
-    "adip"
+    "ms-sapwdpfaa"
    ],
-   "top_score": 0.8523281812667847,
+   "top_score": 0.8561592674255372,
    "cross": true,
    "recall@5": 1.0,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.3333333333333333
+   "rr": 1.0
   },
   {
    "q": "free rice and wheat ration for poor families",
@@ -688,7 +768,7 @@
     "ms-fsrpp",
     "aay"
    ],
-   "top_score": 0.8502834224700928,
+   "top_score": 0.8681625699996949,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -706,9 +786,9 @@
    "top3": [
     "nrlm",
     "ms-nssw",
-    "ms-nssggvn"
+    "standup-india"
    ],
-   "top_score": 0.815790810585022,
+   "top_score": 0.840921220779419,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -725,10 +805,10 @@
    "first_rank": 1,
    "top3": [
     "mh-ladki-bahin",
-    "ms-ignwpsm",
-    "ms-nfbsm"
+    "ms-nfbsm",
+    "ms-msym"
    ],
-   "top_score": 0.8219252419471741,
+   "top_score": 0.8360490989685059,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -748,7 +828,7 @@
     "ms-ddwps",
     "ms-ignwpstn"
    ],
-   "top_score": 0.8065011692047119,
+   "top_score": 0.8075372171401978,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -765,10 +845,10 @@
    "first_rank": 1,
    "top3": [
     "ka-gruha-jyothi",
-    "pmsuryaghar",
-    "ms-kyg"
+    "ms-kyg",
+    "ms-zvy"
    ],
-   "top_score": 0.8876965236663819,
+   "top_score": 0.8811405491828919,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -786,9 +866,9 @@
    "top3": [
     "ms-gls",
     "ka-gruha-lakshmi",
-    "ms-ssws"
+    "ms-mrnmspy"
    ],
-   "top_score": 0.7972035598754883,
+   "top_score": 0.7977814865112305,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": false,
@@ -806,9 +886,9 @@
    "top3": [
     "wb-kanyashree",
     "ms-aywb",
-    "ms-wpwb"
+    "ms-fafeoscob"
    ],
-   "top_score": 0.8063221764564514,
+   "top_score": 0.8066131663322449,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -828,7 +908,7 @@
     "wb-lakshmir-bhandar",
     "ms-aywb"
    ],
-   "top_score": 0.8286444139480591,
+   "top_score": 0.8372856569290161,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": false,
@@ -846,9 +926,9 @@
    "top3": [
     "tg-rythu-bharosa",
     "ms-ttf",
-    "ms-isac"
+    "ms-sefavc"
    ],
-   "top_score": 0.8249266934394837,
+   "top_score": 0.8179309558868408,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -865,10 +945,10 @@
    "first_rank": 1,
    "top3": [
     "ap-thalliki-vandanam",
-    "ms-sfsmttpotc",
-    "pmmvy"
+    "ms-fsdcwdw",
+    "ms-ksfs"
    ],
-   "top_score": 0.8280848455429077,
+   "top_score": 0.8313577365875244,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -888,7 +968,7 @@
     "ms-vmyg",
     "ms-masglwb"
    ],
-   "top_score": 0.8269126605987549,
+   "top_score": 0.8210307550430298,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -902,19 +982,19 @@
    "rel": [
     "mp-ladli-behna"
    ],
-   "first_rank": 2,
+   "first_rank": 1,
    "top3": [
-    "ms-maps",
     "mp-ladli-behna",
-    "pmmvy"
+    "ms-maps",
+    "mh-ladki-bahin"
    ],
-   "top_score": 0.7958575677871704,
+   "top_score": 0.8067368459701538,
    "cross": true,
    "recall@5": 1.0,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 1.0
   },
   {
    "q": "Jharkhand women monthly allowance 2500 rupees",
@@ -928,7 +1008,7 @@
     "ms-mmpyj",
     "ms-jmmsy"
    ],
-   "top_score": 0.8513592076301575,
+   "top_score": 0.8594330739974976,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -945,10 +1025,10 @@
    "first_rank": 1,
    "top3": [
     "od-subhadra",
-    "ms-bbsy",
-    "ms-mamata"
+    "ms-issspwd",
+    "ms-mrnmspy"
    ],
-   "top_score": 0.8364398670196533,
+   "top_score": 0.8361845207214356,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -965,10 +1045,10 @@
    "first_rank": 1,
    "top3": [
     "tn-pudhumai-penn",
-    "ms-sfmstn",
-    "pm-vidyalaxmi"
+    "pm-vidyalaxmi",
+    "ms-sfmstn"
    ],
-   "top_score": 0.8185164332389832,
+   "top_score": 0.8171263933181763,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -988,7 +1068,7 @@
     "ms-nai",
     "pm-kisan-maandhan"
    ],
-   "top_score": 0.855239429473877,
+   "top_score": 0.8737696981430054,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1007,9 +1087,9 @@
    "top3": [
     "ssy",
     "pmmvy",
-    "ms-gifogc-fp"
+    "ms-pm-vikas"
    ],
-   "top_score": 0.8078575515747071,
+   "top_score": 0.8289088582992554,
    "cross": true,
    "recall@5": 0.5,
    "hit@1": true,
@@ -1026,19 +1106,19 @@
     "ignoaps",
     "pm-sym"
    ],
-   "first_rank": 3,
+   "first_rank": 2,
    "top3": [
     "ms-vpby",
-    "ms-oapspbocwwb",
-    "pmvvy"
+    "pmvvy",
+    "pm-sym"
    ],
-   "top_score": 0.7732186102867127,
+   "top_score": 0.7934984540939332,
    "cross": true,
-   "recall@5": 0.75,
+   "recall@5": 0.5,
    "hit@1": false,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.3333333333333333
+   "rr": 0.5
   },
   {
    "q": "I lost my job and need skills training",
@@ -1050,10 +1130,10 @@
    "first_rank": 1,
    "top3": [
     "pmkvy",
-    "ms-sdaee",
-    "ms-dky"
+    "ms-dky",
+    "ms-avts"
    ],
-   "top_score": 0.7330859088897705,
+   "top_score": 0.7522732591629029,
    "cross": false,
    "recall@5": 0.5,
    "hit@1": true,
@@ -1069,19 +1149,19 @@
    "rel": [
     "ignwps"
    ],
-   "first_rank": 2,
+   "first_rank": 1,
    "top3": [
-    "ms-eps",
     "ignwps",
-    "ms-nps-tsep"
+    "ms-eps",
+    "apy"
    ],
-   "top_score": 0.7328582191467286,
+   "top_score": 0.7461122250556946,
    "cross": false,
    "recall@5": 1.0,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 1.0
   },
   {
    "q": "मेरे पति की मृत्यु हो गई, घर में कमाने वाला कोई नहीं बचा, एकमुश्त मदद चाहिए",
@@ -1090,19 +1170,19 @@
     "nfbs",
     "ignwps"
    ],
-   "first_rank": 1,
+   "first_rank": 2,
    "top3": [
-    "nfbs",
     "ms-rpsy",
-    "ignwps"
+    "ignwps",
+    "nfbs"
    ],
-   "top_score": 0.7776412153244019,
+   "top_score": 0.790326533317566,
    "cross": true,
    "recall@5": 1.0,
-   "hit@1": true,
+   "hit@1": false,
    "hit@3": true,
    "hit@5": true,
-   "rr": 1.0
+   "rr": 0.5
   },
   {
    "q": "என் மகனுக்கு 80% ஊனம் உள்ளது, மாதாந்திர ஓய்வூதியம் கிடைக்குமா",
@@ -1116,7 +1196,7 @@
     "ms-igndps",
     "adip"
    ],
-   "top_score": 0.7474140310287476,
+   "top_score": 0.7609201645851136,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1135,12 +1215,12 @@
    "first_rank": 1,
    "top3": [
     "mudra",
-    "pm-svanidhi",
-    "standup-india"
+    "standup-india",
+    "pm-svanidhi"
    ],
-   "top_score": 0.8151462459564209,
+   "top_score": 0.8266832208633423,
    "cross": false,
-   "recall@5": 0.6666666666666666,
+   "recall@5": 1.0,
    "hit@1": true,
    "hit@3": true,
    "hit@5": true,
@@ -1153,19 +1233,19 @@
     "eshram",
     "pm-sym"
    ],
-   "first_rank": 8,
+   "first_rank": 5,
    "top3": [
-    "ms-mnskbhncsy",
     "ms-lws-h",
-    "ms-suvesfwpbocwwb"
+    "ms-mnskbhncsy",
+    "ms-msasy"
    ],
-   "top_score": 0.7733068466186523,
+   "top_score": 0.7684234356880189,
    "cross": true,
-   "recall@5": 0.0,
+   "recall@5": 0.5,
    "hit@1": false,
    "hit@3": false,
-   "hit@5": false,
-   "rr": 0.125
+   "hit@5": true,
+   "rr": 0.2
   },
   {
    "q": "where can I buy cheap generic medicines",
@@ -1176,10 +1256,10 @@
    "first_rank": 1,
    "top3": [
     "jan-aushadhi",
-    "ms-hmdg",
-    "ms-aogusysuaptl"
+    "ms-aogusysuaptl",
+    "ms-hmdg"
    ],
-   "top_score": 0.804245867729187,
+   "top_score": 0.8308181142807007,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1196,10 +1276,10 @@
    "first_rank": 1,
    "top3": [
     "pmmsy",
-    "ms-ifpcsiha",
-    "ms-fbfs"
+    "ms-fbfs",
+    "ms-ifpcsiha"
    ],
-   "top_score": 0.8993757152557373,
+   "top_score": 0.9062895750999451,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1218,9 +1298,9 @@
    "top3": [
     "naps",
     "ms-avts",
-    "ms-dpiti"
+    "ms-nsat"
    ],
-   "top_score": 0.7732082986831665,
+   "top_score": 0.796815094947815,
    "cross": false,
    "recall@5": 0.5,
    "hit@1": true,
@@ -1238,10 +1318,10 @@
    "first_rank": 1,
    "top3": [
     "pmkvy",
-    "ms-mkuevry",
-    "ddu-gky"
+    "ddu-gky",
+    "ms-sl"
    ],
-   "top_score": 0.8350371503829956,
+   "top_score": 0.8639028644561768,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1261,7 +1341,7 @@
     "post-matric-sc",
     "ms-dacsspostmsebcs"
    ],
-   "top_score": 0.8356914901733399,
+   "top_score": 0.8627104139328003,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1275,19 +1355,19 @@
    "rel": [
     "nmmss"
    ],
-   "first_rank": 2,
+   "first_rank": 1,
    "top3": [
-    "ms-nsigse",
     "nmmss",
-    "ms-csss-cus"
+    "pm-vidyalaxmi",
+    "ms-nsigse"
    ],
-   "top_score": 0.7388744735717774,
+   "top_score": 0.7600300884246827,
    "cross": true,
    "recall@5": 1.0,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 1.0
   },
   {
    "q": "scholarship for OBC student from a low income family",
@@ -1301,7 +1381,7 @@
     "ms-csspremsobcsi",
     "pm-yasasvi"
    ],
-   "top_score": 0.829293646812439,
+   "top_score": 0.8423357582092286,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": false,
@@ -1321,7 +1401,7 @@
     "ms-lbssk-spuct",
     "ms-sbm-g-i"
    ],
-   "top_score": 0.8749696397781372,
+   "top_score": 0.8854653215408326,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1341,7 +1421,7 @@
     "pmay-g",
     "ms-mabay"
    ],
-   "top_score": 0.8293638014793396,
+   "top_score": 0.8425592756271363,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1360,9 +1440,9 @@
    "top3": [
     "aay",
     "pmgkay",
-    "ms-rksyr"
+    "ms-rpsy"
    ],
-   "top_score": 0.8303681993484497,
+   "top_score": 0.8464307165145875,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1382,7 +1462,7 @@
     "ms-els-nsfdc",
     "ms-fssdu"
    ],
-   "top_score": 0.820538558959961,
+   "top_score": 0.831220862865448,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1401,9 +1481,9 @@
    "top3": [
     "nps-vatsalya",
     "ssy",
-    "ms-ppfa"
+    "pmvvy"
    ],
-   "top_score": 0.8354677939414978,
+   "top_score": 0.8556475019454957,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1421,12 +1501,12 @@
    "first_rank": 1,
    "top3": [
     "kl-kasp",
-    "pmjay",
-    "ms-pmgkp"
+    "ms-mmsby",
+    "ms-cmchis"
    ],
-   "top_score": 0.879262228012085,
+   "top_score": 0.8753777933120728,
    "cross": false,
-   "recall@5": 1.0,
+   "recall@5": 0.5,
    "hit@1": true,
    "hit@3": true,
    "hit@5": true,
@@ -1441,10 +1521,10 @@
    "first_rank": 1,
    "top3": [
     "pmjay",
-    "ms-lws-h",
-    "ms-hmdg"
+    "ms-hmdg",
+    "ms-lws-h"
    ],
-   "top_score": 0.7224517250061036,
+   "top_score": 0.741412160396576,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1462,10 +1542,10 @@
    "first_rank": 1,
    "top3": [
     "ignoaps",
-    "ms-nsap-ignoaps",
+    "pmvvy",
     "ignwps"
    ],
-   "top_score": 0.7932390356063843,
+   "top_score": 0.8054344630241395,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1483,9 +1563,9 @@
    "top3": [
     "pmfby",
     "ms-nai",
-    "ms-wbcism"
+    "pm-kisan"
    ],
-   "top_score": 0.835599639415741,
+   "top_score": 0.8538144803047181,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1502,10 +1582,10 @@
    "first_rank": 1,
    "top3": [
     "pm-svanidhi",
-    "ms-fasetdp",
-    "ms-falb"
+    "ms-falb",
+    "ms-fasetdp"
    ],
-   "top_score": 0.7570011997222901,
+   "top_score": 0.7760294055938721,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1519,19 +1599,19 @@
    "rel": [
     "gj-vahali-dikri"
    ],
-   "first_rank": 2,
+   "first_rank": 3,
    "top3": [
     "ms-masglwb",
-    "gj-vahali-dikri",
-    "ms-vmyg"
+    "ms-vmyg",
+    "gj-vahali-dikri"
    ],
-   "top_score": 0.8182823252677918,
+   "top_score": 0.8143371534347534,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": false,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 0.3333333333333333
   },
   {
    "q": "ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಹಣಕಾಸು ನೆರವು",
@@ -1545,19 +1625,19 @@
     "jh-maiyan-samman",
     "od-subhadra"
    ],
-   "first_rank": 29,
+   "first_rank": 18,
    "top3": [
     "ms-nssw",
-    "ms-issspwd",
-    "ms-wses"
+    "ms-cbssc-msy",
+    "ms-issspwd"
    ],
-   "top_score": 0.8065410041809082,
+   "top_score": 0.820440468788147,
    "cross": false,
    "recall@5": 0.0,
    "hit@1": false,
    "hit@3": false,
    "hit@5": false,
-   "rr": 0.034482758620689655
+   "rr": 0.05555555555555555
   },
   {
    "q": "my wife is pregnant with our second child, a girl, is there any money",
@@ -1568,10 +1648,10 @@
    "first_rank": 1,
    "top3": [
     "pmmvy",
-    "ms-igmpy",
-    "ms-jssk"
+    "ms-jssk",
+    "ms-igmpy"
    ],
-   "top_score": 0.7840840005874634,
+   "top_score": 0.811577377319336,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1585,19 +1665,19 @@
    "rel": [
     "pm-vishwakarma"
    ],
-   "first_rank": 3,
+   "first_rank": 2,
    "top3": [
     "ms-taspa",
-    "ms-atpm",
-    "pm-vishwakarma"
+    "pm-vishwakarma",
+    "ms-atpm"
    ],
-   "top_score": 0.7264746427536011,
+   "top_score": 0.7290782928466797,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": false,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.3333333333333333
+   "rr": 0.5
   },
   {
    "q": "our village family wants work under the job card",
@@ -1609,9 +1689,9 @@
    "top3": [
     "mgnrega",
     "ms-lws-h",
-    "ms-jmsy"
+    "pm-vishwakarma"
    ],
-   "top_score": 0.7601468944549561,
+   "top_score": 0.7890832996368409,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1628,10 +1708,10 @@
    "first_rank": 1,
    "top3": [
     "pmsby",
-    "ms-mvdcws-pmsby",
-    "ms-skbrcsy"
+    "pmjjby",
+    "ms-mvdcws-pmsby"
    ],
-   "top_score": 0.8502582693099976,
+   "top_score": 0.8727062320709229,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1651,7 +1731,7 @@
     "ms-sswps",
     "ms-cspblisuk"
    ],
-   "top_score": 0.8114153528213501,
+   "top_score": 0.826725778579712,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1668,10 +1748,10 @@
    "first_rank": 1,
    "top3": [
     "pmsuryaghar",
-    "ms-cmsrcis",
-    "pm-kusum"
+    "pm-kusum",
+    "ms-cmsrcis"
    ],
-   "top_score": 0.821649649143219,
+   "top_score": 0.8405546522140503,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1692,7 +1772,7 @@
     "pmkvy",
     "ms-pmis"
    ],
-   "top_score": 0.7157302880287171,
+   "top_score": 0.7472095465660096,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1710,9 +1790,9 @@
    "top3": [
     "tg-rythu-bharosa",
     "ms-mgs-tbocwwb",
-    "ms-ndr-tbocwwb"
+    "ms-ahtn"
    ],
-   "top_score": 0.7752359104156494,
+   "top_score": 0.775423367023468,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1726,19 +1806,19 @@
    "rel": [
     "wb-kanyashree"
    ],
-   "first_rank": 31,
+   "first_rank": 25,
    "top3": [
-    "ms-dpwb",
     "ms-bay",
+    "ms-dpwb",
     "ms-wpwb"
    ],
-   "top_score": 0.7478577089309693,
+   "top_score": 0.7412939262390137,
    "cross": false,
    "recall@5": 0.0,
    "hit@1": false,
    "hit@3": false,
    "hit@5": false,
-   "rr": 0.03225806451612903
+   "rr": 0.04
   },
   {
    "q": "tribal woman starting a business needs a 20 lakh loan",
@@ -1749,10 +1829,10 @@
    "first_rank": 1,
    "top3": [
     "standup-india",
-    "ms-sascste",
-    "ms-nssw"
+    "ms-nssw",
+    "ms-sascste"
    ],
-   "top_score": 0.8303531789779663,
+   "top_score": 0.8412641859054566,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1770,9 +1850,9 @@
    "top3": [
     "pmuy",
     "ms-pmuy2",
-    "ms-msmsy"
+    "ms-pahal-dbtl"
    ],
-   "top_score": 0.8516037845611573,
+   "top_score": 0.8679358339309693,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1790,9 +1870,9 @@
    "top3": [
     "pm-poshan",
     "ms-mdmss",
-    "ms-tncmbs"
+    "ms-wmcl"
    ],
-   "top_score": 0.8112289094924927,
+   "top_score": 0.8409430360794068,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1807,19 +1887,19 @@
     "pm-kisan-maandhan",
     "apy"
    ],
-   "first_rank": 2,
+   "first_rank": 1,
    "top3": [
-    "pm-sym",
     "pm-kisan-maandhan",
+    "pm-sym",
     "ms-oapsucmupt"
    ],
-   "top_score": 0.7612616205215454,
+   "top_score": 0.790945646762848,
    "cross": false,
    "recall@5": 0.5,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 1.0
   },
   {
    "q": "मुझे कम ब्याज पर खेती के लिए कर्ज चाहिए",
@@ -1833,7 +1913,7 @@
     "mudra",
     "pm-svanidhi"
    ],
-   "top_score": 0.7708692932128907,
+   "top_score": 0.7859520888328553,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -1847,19 +1927,19 @@
    "rel": [
     "adip"
    ],
-   "first_rank": 4,
+   "first_rank": 3,
    "top3": [
-    "ms-sapwdpfaa",
     "ms-faaadp",
-    "ms-btehabwodap"
+    "ms-sapwdpfaa",
+    "adip"
    ],
-   "top_score": 0.7758896350860596,
+   "top_score": 0.7638266086578369,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": false,
-   "hit@3": false,
+   "hit@3": true,
    "hit@5": true,
-   "rr": 0.25
+   "rr": 0.3333333333333333
   },
   {
    "q": "আমি একজন দিনমজুর, ভবিষ্যতে পেনশন চাই",
@@ -1875,9 +1955,952 @@
     "apy",
     "pmvvy"
    ],
-   "top_score": 0.7769402647018433,
+   "top_score": 0.8014116263389588,
    "cross": true,
    "recall@5": 0.6666666666666666,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  }
+ ],
+ "catalogue": [
+  {
+   "q": "I am a tribal student in Meghalaya, need money to buy college books",
+   "lang": "en",
+   "rel": [
+    "ms-tmtsbg-pme"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-tmtsbg-pme",
+    "ms-seed-ee",
+    "ms-mpmssc"
+   ],
+   "top_score": 0.7979314923286438,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "घर के कमाने वाले की मौत हो गई, परिवार को सरकार से कोई मदद",
+   "lang": "hi",
+   "rel": [
+    "ms-rpsy",
+    "nfbs"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-rpsy",
+    "nfbs",
+    "ignwps"
+   ],
+   "top_score": 0.8322787857055665,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Puducherry la velai illai, sontha thozhil thodanga udhavi",
+   "lang": "ta-roman",
+   "rel": [
+    "ms-mupssee"
+   ],
+   "first_rank": 51,
+   "top3": [
+    "ms-fc-giapswb",
+    "ms-fssdpp",
+    "ms-aillam"
+   ],
+   "top_score": 0.7580003333091736,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.0196078431372549
+  },
+  {
+   "q": "मैं दिल्ली में निर्माण मजदूर हूं, बुढ़ापे में पेंशन चाहिए",
+   "lang": "hi",
+   "rel": [
+    "ms-pbcw"
+   ],
+   "first_rank": 8,
+   "top3": [
+    "pm-sym",
+    "ms-oaa",
+    "ms-mnsdsy"
+   ],
+   "top_score": 0.7557082176208496,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.125
+  },
+  {
+   "q": "मध्य प्रदेश में निर्माण मजदूर महिला हूं, डिलीवरी के लिए पैसे",
+   "lang": "hi",
+   "rel": [
+    "ms-mssmpbocwwb"
+   ],
+   "first_rank": 24,
+   "top3": [
+    "ms-vsylwbmp",
+    "ms-mnsvy",
+    "ms-fawwwwmwmhlwb"
+   ],
+   "top_score": 0.7616127920150757,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.041666666666666664
+  },
+  {
+   "q": "free coaching for competitive exams for a student with disability",
+   "lang": "en",
+   "rel": [
+    "ms-fcfswd"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-fcfswd",
+    "ms-tce-swd",
+    "ms-post-dis"
+   ],
+   "top_score": 0.9143890714645386,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "हरियाणा से अनुसूचित जाति के बुजुर्ग, वाराणसी अमृतसर तीर्थ यात्रा का खर्च",
+   "lang": "hi",
+   "rel": [
+    "ms-svayhr"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-svayhr",
+    "ms-mtyy",
+    "ms-ftfhbocwwb"
+   ],
+   "top_score": 0.800598521232605,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मी महाराष्ट्रातील VJNT विद्यार्थी आहे, इंजिनिअरिंग शिकतो, राहण्याचा खर्च",
+   "lang": "mr",
+   "rel": [
+    "ms-pmavssspc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-pmavssspc",
+    "ms-tfefvs",
+    "ms-pmsvs-maharashtra"
+   ],
+   "top_score": 0.760777850151062,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Goa farmer wants help to make organic manure from farm waste",
+   "lang": "en",
+   "rel": [
+    "ms-dmf-aciomu"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-dmf-aciomu",
+    "ms-copy-of-dmf-acivcu",
+    "ms-dmf-acibp"
+   ],
+   "top_score": 0.8380130124092102,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Meghalaya young farmer wants to start a farm stay for tourists",
+   "lang": "en",
+   "rel": [
+    "ms-atvs"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-atvs",
+    "ms-rctpm",
+    "ms-sfs"
+   ],
+   "top_score": 0.8125636577606201,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ଓଡ଼ିଶାରେ ମୁଁ ଦଶମ ପାସ କରିଛି ଭଲ ମାର୍କ ସହ, ଏକାଦଶ ପାଇଁ ବୃତ୍ତି",
+   "lang": "or",
+   "rel": [
+    "ms-jms-11and12"
+   ],
+   "first_rank": 26,
+   "top3": [
+    "ms-gssy",
+    "ms-smstomsssfc",
+    "ms-psmts"
+   ],
+   "top_score": 0.7100954246520996,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.038461538461538464
+  },
+  {
+   "q": "Goan artist's son going to college, need scholarship",
+   "lang": "en",
+   "rel": [
+    "ms-kkn-si"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-kkn-si",
+    "ms-suatfa",
+    "ms-spasseogfac"
+   ],
+   "top_score": 0.822322268486023,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ગુજરાતમાં આદિવાસી યુવાન, મરઘાં ઉછેરની તાલીમ સાથે સ્ટાઇપેન્ડ",
+   "lang": "gu",
+   "rel": [
+    "ms-ssst-pts"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-ssst-pts",
+    "ms-sspftdp",
+    "ms-sskpf"
+   ],
+   "top_score": 0.8212112379074097,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मध्य प्रदेश में गरीब परिवार की बेटी की शादी के लिए सरकारी मदद",
+   "lang": "hi",
+   "rel": [
+    "ms-mmkvymp"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-vsylwbmp",
+    "ms-mmkvymp",
+    "ms-nfasmp"
+   ],
+   "top_score": 0.8134391498565674,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "পশ্চিমবঙ্গে উচ্চশিক্ষার জন্য ছাত্র ঋণ কার্ড",
+   "lang": "bn",
+   "rel": [
+    "ms-wbsccs"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-wbsccs",
+    "ms-wbfs",
+    "pm-vidyalaxmi"
+   ],
+   "top_score": 0.837577600479126,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Kerala barber wants money to renovate his shop",
+   "lang": "en",
+   "rel": [
+    "ms-brg"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-brg",
+    "ms-falb",
+    "ms-ksmsmerrs"
+   ],
+   "top_score": 0.7876661014556885,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ગુજરાતમાં દૂધાળા પશુઓનું ફાર્મ શરૂ કરવા સહાય",
+   "lang": "gu",
+   "rel": [
+    "ms-eotmaf"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-eotmaf",
+    "ms-ssieemaf",
+    "ms-ssiemafsc"
+   ],
+   "top_score": 0.8569755744934082,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Puducherry differently abled person doing training, stipend",
+   "lang": "en",
+   "rel": [
+    "ms-gsdat"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-gsdat",
+    "ms-gsdatvti",
+    "ms-gfadap"
+   ],
+   "top_score": 0.868572850227356,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Meghalaya potato farmer needs good seeds at subsidy",
+   "lang": "en",
+   "rel": [
+    "ms-tcptc"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-maws",
+    "ms-tcptc",
+    "ms-sfs"
+   ],
+   "top_score": 0.7957181930541992,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "Puducherry la HIV paathikkapattavarukku maadha pension",
+   "lang": "ta-roman",
+   "rel": [
+    "ms-haps"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-haps",
+    "ms-faoapstbc",
+    "ms-fatpsfha"
+   ],
+   "top_score": 0.8981871795654297,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "महाराष्ट्रातील लहान शेतकरी, हवामान बदलाशी लढणारी शेती प्रकल्प मदत",
+   "lang": "mr",
+   "rel": [
+    "ms-pocra"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-pocra",
+    "ms-sefavc",
+    "ms-cmdrs"
+   ],
+   "top_score": 0.7588126850128174,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "low interest loan for SC self help group from the central government",
+   "lang": "en",
+   "rel": [
+    "ms-visvas"
+   ],
+   "first_rank": 4,
+   "top3": [
+    "ms-sasscdc",
+    "ms-mcfnsfdc",
+    "ms-cbssc-tl"
+   ],
+   "top_score": 0.8601233935356141,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": true,
+   "rr": 0.25
+  },
+  {
+   "q": "मध्य प्रदेश, 12वीं में अच्छे नंबर, गरीब परिवार, इनाम राशि",
+   "lang": "hi",
+   "rel": [
+    "ms-dapjakmsis"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-dapjakmsis",
+    "ms-nfasmp",
+    "ms-scymp"
+   ],
+   "top_score": 0.7593074035644531,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "award for a person who saved someone's life in Odisha",
+   "lang": "en",
+   "rel": [
+    "ms-bpba"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-bpba",
+    "ms-jrpsa",
+    "ms-rvy"
+   ],
+   "top_score": 0.7364895534515381,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मध्य प्रदेश में छोटा व्यवसाय शुरू करने के लिए ब्याज अनुदान वाला लोन",
+   "lang": "hi",
+   "rel": [
+    "ms-maky"
+   ],
+   "first_rank": 52,
+   "top3": [
+    "mudra",
+    "ms-cmrpvls",
+    "ms-msggvn"
+   ],
+   "top_score": 0.8226329684257507,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.019230769230769232
+  },
+  {
+   "q": "Uttarakhand youth want river rafting guide training",
+   "lang": "en",
+   "rel": [
+    "ms-raftinguk"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-raftinguk",
+    "ms-kayakinguk",
+    "ms-atfy"
+   ],
+   "top_score": 0.894685287475586,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "छत्तीसगढ़ में कॉलेज छात्रों को मुफ्त लैपटॉप",
+   "lang": "hi",
+   "rel": [
+    "ms-cysky"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-cysky",
+    "ms-lsmsscst",
+    "ms-sflvisgpg"
+   ],
+   "top_score": 0.8209347915649414,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ગુજરાતમાં દિવ્યાંગ વ્યક્તિ માટે મરઘાં એકમ સબસિડી",
+   "lang": "gu",
+   "rel": [
+    "ms-sse40rbudp"
+   ],
+   "first_rank": 3,
+   "top3": [
+    "ms-spspwdpf",
+    "ms-sspftdp",
+    "ms-sse40rbudp"
+   ],
+   "top_score": 0.8429761123657227,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "q": "Gujarat, small business loan for a poor family",
+   "lang": "en",
+   "rel": [
+    "ms-sesnvmly"
+   ],
+   "first_rank": 8,
+   "top3": [
+    "ms-msggvn",
+    "ms-sbsggvn",
+    "ms-sbsdaadc"
+   ],
+   "top_score": 0.8367743682861328,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.125
+  },
+  {
+   "q": "उत्तराखंड में किसान को केंचुआ खाद यूनिट लगाने के लिए मदद",
+   "lang": "hi",
+   "rel": [
+    "ms-evcu"
+   ],
+   "first_rank": 4,
+   "top3": [
+    "ms-fsf",
+    "ms-pkvyuk",
+    "ms-ngy-uk"
+   ],
+   "top_score": 0.8225161623954773,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": true,
+   "rr": 0.25
+  },
+  {
+   "q": "Delhi construction worker wants to buy a house",
+   "lang": "en",
+   "rel": [
+    "ms-pchcw"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-pchcw",
+    "ms-lpwtcw",
+    "ms-gpwrtcw"
+   ],
+   "top_score": 0.8222879362106323,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ગુજરાતમાં અનુસૂચિત જાતિ માટે બ્રોઇલર મરઘાં ફાર્મ સબસિડી",
+   "lang": "gu",
+   "rel": [
+    "ms-sse100bbfsc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-sse100bbfsc",
+    "ms-ssbutsc",
+    "ms-sskpf"
+   ],
+   "top_score": 0.8501687836647034,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "PhD fellowship for a student with disability",
+   "lang": "en",
+   "rel": [
+    "ms-sn2408"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-sn2408",
+    "ms-nos-swd",
+    "ms-post-dis"
+   ],
+   "top_score": 0.8814811086654664,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ગુજરાતમાં ધોરણ 9ની છોકરીઓને મફત સાઇકલ",
+   "lang": "gu",
+   "rel": [
+    "ms-ssyseb"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-ssyebc",
+    "ms-ssyseb",
+    "ms-vsyg"
+   ],
+   "top_score": 0.8276373934745789,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "मध्य प्रदेश में बिजली बिल कम, 150 यूनिट तक सस्ती बिजली",
+   "lang": "hi",
+   "rel": [
+    "ms-agjy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-agjy",
+    "ms-akjy",
+    "pmsuryaghar"
+   ],
+   "top_score": 0.7921091508865357,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Tripura meritorious tribal student from poor family, one time money",
+   "lang": "en",
+   "rel": [
+    "ms-otfs-t"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-otfs-t",
+    "ms-pmvky",
+    "ms-pre-st"
+   ],
+   "top_score": 0.8023092150688171,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "राजस्थान में किसान, सब्जी उगाने के लिए शेडनेट हाउस पर सब्सिडी",
+   "lang": "hi",
+   "rel": [
+    "ms-sh"
+   ],
+   "first_rank": 16,
+   "top3": [
+    "ms-kky",
+    "ms-spfasae",
+    "ms-spatsp"
+   ],
+   "top_score": 0.7674564909934998,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.0625
+  },
+  {
+   "q": "हरियाणा में खारी जमीन पर मछली तालाब बनाना है",
+   "lang": "hi",
+   "rel": [
+    "ms-scnpsaahr"
+   ],
+   "first_rank": 3,
+   "top3": [
+    "ms-sfiocir",
+    "ms-ifpcsiha",
+    "ms-scnpsaahr"
+   ],
+   "top_score": 0.8082280349731445,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "q": "Puducherry boat owner, insurance premium help",
+   "lang": "en",
+   "rel": [
+    "ms-aipbo-faascdmf"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-aipbo-faascdmf",
+    "ms-gspv",
+    "ms-spwfrpsmb-faascdmf"
+   ],
+   "top_score": 0.8198683452606201,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Delhi forest department internship for students",
+   "lang": "en",
+   "rel": [
+    "ms-isdelhi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-isdelhi",
+    "ms-moefccis",
+    "ms-ipwccb"
+   ],
+   "top_score": 0.8004074883460999,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "தமிழ்நாட்டில் எண்ணெய் வித்து விவசாயிகளுக்கு ஜிப்சம் மானியம்",
+   "lang": "ta",
+   "rel": [
+    "ms-dogos"
+   ],
+   "first_rank": 9,
+   "top3": [
+    "pm-kisan",
+    "pmmsy",
+    "ms-ky-smsp"
+   ],
+   "top_score": 0.7614184594154358,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.1111111111111111
+  },
+  {
+   "q": "ICMR fellowship for PhD in medical research",
+   "lang": "en",
+   "rel": [
+    "ms-icmr-jrf"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-icmr-pdf",
+    "ms-icmr-jrf",
+    "ms-ltfhrdphr"
+   ],
+   "top_score": 0.9058757400512696,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "অসমে সাংবাদিকের চিকিৎসার জন্য আর্থিক সাহায্য",
+   "lang": "bn",
+   "rel": [
+    "ms-jmws-assam"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-jmws-assam",
+    "ms-famtj",
+    "ms-fasfj"
+   ],
+   "top_score": 0.8622129154205322,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "পশ্চিমবঙ্গে নির্মাণ শ্রমিক, যন্ত্রপাতি কেনার টাকা",
+   "lang": "bn",
+   "rel": [
+    "ms-tpgftcw"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-wbafbsgics",
+    "ms-tpgftcw",
+    "ms-cmbaocwump"
+   ],
+   "top_score": 0.7811418962478638,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "महाराष्ट्रातील रस्त्याच्या कडेला बसणारे चर्मकार, स्टॉल मिळवण्यासाठी मदत",
+   "lang": "mr",
+   "rel": [
+    "ms-lgss"
+   ],
+   "first_rank": 18,
+   "top3": [
+    "ms-mgsvry",
+    "pm-svanidhi",
+    "ms-ptstgk"
+   ],
+   "top_score": 0.7598024606704712,
+   "cross": true,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.05555555555555555
+  },
+  {
+   "q": "Goa ST student in class 11-12, fee scholarship",
+   "lang": "en",
+   "rel": [
+    "ms-bbmlsy"
+   ],
+   "first_rank": 48,
+   "top3": [
+    "ms-fasts-gbsy",
+    "ms-fwsscstsphe",
+    "ms-ptascsss1112ss"
+   ],
+   "top_score": 0.8500175666809082,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.020833333333333332
+  },
+  {
+   "q": "Tripura female construction worker's marriage assistance",
+   "lang": "en",
+   "rel": [
+    "ms-mnsvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-mnsvy",
+    "ms-sfmb",
+    "ms-fafmftcwd"
+   ],
+   "top_score": 0.8083838820457458,
+   "cross": false,
+   "recall@5": 1.0,
    "hit@1": true,
    "hit@3": true,
    "hit@5": true,

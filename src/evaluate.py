@@ -26,7 +26,7 @@ def load(name):
     return json.loads((EV / f"{name}.json").read_text("utf-8"))
 
 
-DEV, HELD = load("queries"), load("heldout_queries")
+DEV, HELD, CAT = load("queries"), load("heldout_queries"), load("catalogue_queries")
 OOS_DEV, OOS_HELD = load("out_of_scope"), load("heldout_out_of_scope")
 EQUIV = {k: v for k, v in load("equivalents").items() if not k.startswith("_")}
 
@@ -87,12 +87,12 @@ def main():
     md = [f"Corpus: {len(S.SCHEMES)} schemes ({sum(s['level'] == 'State' for s in S.CURATED)} of our hand-written state schemes are stored only in their own language), "
           f"{len(S.CHUNKS)} chunks ({len(S.CURATED)} written by us, {len(S.SCHEMES) - len(S.CURATED)} from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: {len(DEV)} dev + {len(HELD)} held-out in {nlang} languages/scripts, "
           f"plus {len(OOS_DEV)} + {len(OOS_HELD)} off-topic queries.", ""]
-    if not (cached(DEV) and cached(HELD)):
+    if not (cached(DEV) and cached(HELD) and cached(CAT)):
         md.append("_Param 2 vectors missing: run `python build_index.py` with the API key first._")
         (EV / "results.md").write_text("\n".join(md), "utf-8"); print("\n".join(md)); return
 
     md += ["### 1. Keyword search vs Param 2 Embedding", "", HDR.format("Method / query set")]
-    for qname, qs in (("held-out", HELD), ("dev", DEV)):
+    for qname, qs in (("held-out", HELD), ("catalogue", CAT), ("dev", DEV)):
         for name, m, pr in (("BM25 keywords (no model)", "bm25", False), ("Param 2 Embedding alone", "dense", False),
                             ("**Scheme Saathi: Param 2 + state/central rule**", "dense", True), ("Hybrid Param 2 + BM25", "hybrid", False)):
             rows = run(qs, m, priors=pr)
@@ -106,16 +106,16 @@ def main():
     groups = defaultdict(list)
     for r in held_rows + dev_rows:
         groups[r["lang"]].append(r)
-    md += ["", "The state/central rule (plain Python, `search.apply_priors`): a central scheme gets +0.04 because it applies to everyone; "
-           "if the query or the sidebar names a state, that state's schemes get +0.02 and other states' schemes −0.02. "
+    md += ["", "The state/central rule (plain Python, `search.apply_priors`): a central scheme gets +0.06 when no state is named, because it applies to everyone; "
+           "if the query or the sidebar names a state, that state's schemes get +0.02 (central ones +0). "
            "The three numbers were picked by a grid search on the **dev** queries only; held-out was scored once afterwards. "
            "Caveat: most correct answers in our test sets are central schemes, so this rule suits our labels; a state scheme that fits as well as a central one now ranks just below it.",
            "", "### 2. Scheme Saathi by query language (dev + held-out)", "", HDR.format("Query language")]
     md += [line(k, agg(v)) for k, v in sorted(groups.items())]
 
-    md += ["", "### 3. Smaller vectors (Matryoshka; first N numbers of the same vector). The product stores 1024.", "",
+    md += ["", "### 3. Smaller vectors (Matryoshka; first N numbers of the same vector). The product uses all 2048.", "",
            "| Dimensions | Index size | Held-out Hit@1 | Held-out Hit@3 | Held-out MRR |", "|---|---|---|---|---|"]
-    for d in (1024, 512, 256):
+    for d in (2048, 1024, 512, 256):
         a = agg(run(HELD, dims=d)); out[f"dims{d}"] = a
         md.append(f"| {d} | {len(S.CHUNKS) * d * 2 / 1024 / 1024:.1f} MB | {a['hit@1']:.2f} | {a['hit@3']:.2f} | {a['MRR']:.2f} |")
 
@@ -143,12 +143,13 @@ def main():
         S.rank(HELD[0]["q"], "dense")
     md += ["", f"Search time once the query is embedded: {(time.perf_counter() - t) / 200 * 1000:.2f} ms per query (laptop CPU, NumPy)."]
 
-    fails = [r for r in held_rows + dev_rows if r["first_rank"] > 1]
+    cat_rows = run(CAT)
+    fails = [r for r in held_rows + cat_rows + dev_rows if r["first_rank"] > 1]
     md += ["", f"### 6. Every query where the top result was not a correct scheme ({len(fails)})", ""]
     md += [f"- `{r['lang']}` “{r['q']}” → expected {r['rel']}; correct at rank {r['first_rank']}; top 3: {r['top3']}" for r in fails] or ["None."]
     md += ["", "Per-query outputs (top 3 for every query, both sets): `evaluation/results.json`."]
     (EV / "results.md").write_text("\n".join(md), "utf-8")
-    (EV / "results.json").write_text(json.dumps({"summary": out, "dev": dev_rows, "heldout": held_rows}, ensure_ascii=False, indent=1), "utf-8")
+    (EV / "results.json").write_text(json.dumps({"summary": out, "dev": dev_rows, "heldout": held_rows, "catalogue": cat_rows}, ensure_ascii=False, indent=1), "utf-8")
     print("done")
 
 
