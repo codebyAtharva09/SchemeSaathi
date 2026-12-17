@@ -1,0 +1,1859 @@
+{
+ "summary": {
+  "held-out:bm25": {
+   "all": {
+    "n": 40,
+    "MRR": 0.558260201667603,
+    "recall@5": 0.5702380952380952,
+    "hit@1": 0.475,
+    "hit@3": 0.6,
+    "hit@5": 0.625
+   },
+   "cross": {
+    "n": 17,
+    "MRR": 0.22041616078651677,
+    "recall@5": 0.29411764705882354,
+    "hit@1": 0.11764705882352941,
+    "hit@3": 0.23529411764705882,
+    "hit@5": 0.29411764705882354
+   }
+  },
+  "held-out:dense": {
+   "all": {
+    "n": 40,
+    "MRR": 0.9625,
+    "recall@5": 0.9684523809523811,
+    "hit@1": 0.925,
+    "hit@3": 1.0,
+    "hit@5": 1.0
+   },
+   "cross": {
+    "n": 17,
+    "MRR": 0.9705882352941176,
+    "recall@5": 0.9803921568627452,
+    "hit@1": 0.9411764705882353,
+    "hit@3": 1.0,
+    "hit@5": 1.0
+   }
+  },
+  "held-out:hybrid": {
+   "all": {
+    "n": 40,
+    "MRR": 0.7154769984917044,
+    "recall@5": 0.8238095238095238,
+    "hit@1": 0.625,
+    "hit@3": 0.725,
+    "hit@5": 0.875
+   },
+   "cross": {
+    "n": 17,
+    "MRR": 0.472690976843226,
+    "recall@5": 0.6274509803921569,
+    "hit@1": 0.35294117647058826,
+    "hit@3": 0.4117647058823529,
+    "hit@5": 0.7058823529411765
+   }
+  },
+  "dev:bm25": {
+   "all": {
+    "n": 44,
+    "MRR": 0.5299284150418635,
+    "recall@5": 0.5113636363636364,
+    "hit@1": 0.45454545454545453,
+    "hit@3": 0.5454545454545454,
+    "hit@5": 0.5681818181818182
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 0.2524759356237776,
+    "recall@5": 0.2777777777777778,
+    "hit@1": 0.14814814814814814,
+    "hit@3": 0.25925925925925924,
+    "hit@5": 0.2962962962962963
+   }
+  },
+  "dev:dense": {
+   "all": {
+    "n": 44,
+    "MRR": 1.0,
+    "recall@5": 0.9772727272727273,
+    "hit@1": 1.0,
+    "hit@3": 1.0,
+    "hit@5": 1.0
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 1.0,
+    "recall@5": 1.0,
+    "hit@1": 1.0,
+    "hit@3": 1.0,
+    "hit@5": 1.0
+   }
+  },
+  "dev:hybrid": {
+   "all": {
+    "n": 44,
+    "MRR": 0.6746121933621934,
+    "recall@5": 0.75,
+    "hit@1": 0.5454545454545454,
+    "hit@3": 0.7045454545454546,
+    "hit@5": 0.7954545454545454
+   },
+   "cross": {
+    "n": 27,
+    "MRR": 0.46973838918283367,
+    "recall@5": 0.6481481481481481,
+    "hit@1": 0.25925925925925924,
+    "hit@3": 0.5185185185185185,
+    "hit@5": 0.6666666666666666
+   }
+  },
+  "dims2048": {
+   "n": 40,
+   "MRR": 0.9625,
+   "recall@5": 0.9684523809523811,
+   "hit@1": 0.925,
+   "hit@3": 1.0,
+   "hit@5": 1.0
+  },
+  "dims1024": {
+   "n": 40,
+   "MRR": 0.9625,
+   "recall@5": 0.9773809523809524,
+   "hit@1": 0.925,
+   "hit@3": 1.0,
+   "hit@5": 1.0
+  },
+  "dims512": {
+   "n": 40,
+   "MRR": 0.9375,
+   "recall@5": 0.9732142857142858,
+   "hit@1": 0.875,
+   "hit@3": 1.0,
+   "hit@5": 1.0
+  },
+  "dims256": {
+   "n": 40,
+   "MRR": 0.925,
+   "recall@5": 0.9553571428571429,
+   "hit@1": 0.875,
+   "hit@3": 0.975,
+   "hit@5": 0.975
+  }
+ },
+ "dev": [
+  {
+   "q": "I am a small farmer and want money support for seeds and fertiliser",
+   "lang": "en",
+   "rel": [
+    "pm-kisan",
+    "kcc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "kcc",
+    "pm-kisan-maandhan",
+    "pm-kisan"
+   ],
+   "top_score": 0.7021206021308899,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मेरी फसल बारिश से खराब हो गई, बीमा कैसे मिलेगा",
+   "lang": "hi",
+   "rel": [
+    "pmfby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmfby",
+    "pmsby",
+    "tg-rythu-bharosa"
+   ],
+   "top_score": 0.7584166526794434,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "விவசாயிகளுக்கு சூரிய ஒளி பம்ப் மானியம்",
+   "lang": "ta",
+   "rel": [
+    "pm-kusum"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-kusum",
+    "pmsuryaghar",
+    "pm-kisan"
+   ],
+   "top_score": 0.8157144784927368,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "health insurance for poor family, free hospital treatment",
+   "lang": "en",
+   "rel": [
+    "pmjay"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmjay",
+    "kl-kasp",
+    "pmsby"
+   ],
+   "top_score": 0.7834819555282593,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "गर्भवती महिला को पैसे की मदद",
+   "lang": "hi",
+   "rel": [
+    "pmmvy",
+    "jsy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmmvy",
+    "jsy",
+    "gj-vahali-dikri"
+   ],
+   "top_score": 0.8018130660057068,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "poor pregnant woman delivery in government hospital cash help",
+   "lang": "en",
+   "rel": [
+    "jsy",
+    "pmmvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "jsy",
+    "pmmvy",
+    "kl-kasp"
+   ],
+   "top_score": 0.8002642393112183,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "savings account for my baby daughter's education and marriage",
+   "lang": "en",
+   "rel": [
+    "ssy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ssy",
+    "nps-vatsalya",
+    "pmmvy"
+   ],
+   "top_score": 0.7775428891181946,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "गरीब परिवार को मुफ्त गैस सिलेंडर कनेक्शन",
+   "lang": "hi",
+   "rel": [
+    "pmuy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmuy",
+    "pmgkay",
+    "ka-gruha-jyothi"
+   ],
+   "top_score": 0.8387290239334106,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "গ্রামে পাকা বাড়ি বানানোর জন্য সরকারি সাহায্য",
+   "lang": "bn",
+   "rel": [
+    "pmay-g"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmay-g",
+    "pmay-u",
+    "sbm-g"
+   ],
+   "top_score": 0.7979749441146851,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "install solar panels on my roof and get free electricity",
+   "lang": "en",
+   "rel": [
+    "pmsuryaghar"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmsuryaghar",
+    "ka-gruha-jyothi",
+    "pm-kusum"
+   ],
+   "top_score": 0.7950713038444519,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "छोटी दुकान खोलने के लिए बिना गारंटी लोन",
+   "lang": "hi",
+   "rel": [
+    "mudra"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "mudra",
+    "pm-svanidhi",
+    "standup-india"
+   ],
+   "top_score": 0.8091228008270264,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "loan for a Dalit woman to start a manufacturing unit",
+   "lang": "en",
+   "rel": [
+    "standup-india",
+    "mudra"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "standup-india",
+    "nrlm",
+    "mudra"
+   ],
+   "top_score": 0.7725192904472351,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "రోడ్డు పక్కన తోపుడు బండి వ్యాపారులకు రుణం",
+   "lang": "te",
+   "rel": [
+    "pm-svanidhi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-svanidhi",
+    "mudra",
+    "standup-india"
+   ],
+   "top_score": 0.7834800481796265,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "I am a carpenter and need money for tools and training",
+   "lang": "en",
+   "rel": [
+    "pm-vishwakarma"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-vishwakarma",
+    "pmkvy",
+    "ddu-gky"
+   ],
+   "top_score": 0.6898592710494995,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "बैंक खाता खुलवाना है जिसमें पैसे रखने की जरूरत न हो",
+   "lang": "hi",
+   "rel": [
+    "pmjdy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmjdy",
+    "mudra",
+    "pm-svanidhi"
+   ],
+   "top_score": 0.7576277256011963,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "pension after 60 for a rickshaw puller",
+   "lang": "en",
+   "rel": [
+    "pm-sym",
+    "apy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-sym",
+    "ignoaps",
+    "pmvvy"
+   ],
+   "top_score": 0.7270097732543945,
+   "cross": false,
+   "recall@5": 0.5,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "વૃદ્ધો માટે દર મહિને પેન્શન",
+   "lang": "gu",
+   "rel": [
+    "ignoaps",
+    "pmvvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ignoaps",
+    "pm-sym",
+    "pmvvy"
+   ],
+   "top_score": 0.7911514043807983,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ಅಪಘಾತ ವಿಮೆ ಕಡಿಮೆ ಪ್ರೀಮಿಯಂ",
+   "lang": "kn",
+   "rel": [
+    "pmsby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmsby",
+    "pmjjby",
+    "pmjay"
+   ],
+   "top_score": 0.8228052854537964,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "life insurance of 2 lakh for a small yearly premium",
+   "lang": "en",
+   "rel": [
+    "pmjjby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmjjby",
+    "pmsby",
+    "pmjdy"
+   ],
+   "top_score": 0.8468649387359619,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "गांव में 100 दिन काम चाहिए",
+   "lang": "hi",
+   "rel": [
+    "mgnrega"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "mgnrega",
+    "pm-vishwakarma",
+    "pmay-g"
+   ],
+   "top_score": 0.7103954553604126,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "free job training course for unemployed youth with certificate",
+   "lang": "en",
+   "rel": [
+    "pmkvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmkvy",
+    "ddu-gky",
+    "naps"
+   ],
+   "top_score": 0.8265498876571655,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "paid internship with monthly stipend for a 22 year old",
+   "lang": "en",
+   "rel": [
+    "pm-internship"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-internship",
+    "naps",
+    "pmkvy"
+   ],
+   "top_score": 0.7834407091140747,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "scholarship for SC student after class 12",
+   "lang": "en",
+   "rel": [
+    "post-matric-sc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "post-matric-sc",
+    "pre-matric-sc",
+    "nmmss"
+   ],
+   "top_score": 0.8159686326980591,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "शाळेत मुलांना मोफत जेवण",
+   "lang": "mr",
+   "rel": [
+    "pm-poshan"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-poshan",
+    "pmgkay",
+    "pm-vidyalaxmi"
+   ],
+   "top_score": 0.8031834363937378,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "विकलांग व्यक्ति के लिए व्हीलचेयर और श्रवण यंत्र",
+   "lang": "hi",
+   "rel": [
+    "adip"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "adip",
+    "igndps",
+    "kl-kasp"
+   ],
+   "top_score": 0.796162486076355,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "free rice and wheat ration for poor families",
+   "lang": "en",
+   "rel": [
+    "pmgkay"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmgkay",
+    "aay",
+    "pm-poshan"
+   ],
+   "top_score": 0.8081625699996948,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "கிராமப்புற பெண்கள் சுய உதவிக் குழு கடன்",
+   "lang": "ta",
+   "rel": [
+    "nrlm"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "nrlm",
+    "standup-india",
+    "pm-svanidhi"
+   ],
+   "top_score": 0.7809159755706787,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "monthly money for women in Maharashtra",
+   "lang": "en",
+   "rel": [
+    "mh-ladki-bahin"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "mh-ladki-bahin",
+    "jh-maiyan-samman",
+    "tn-kmut"
+   ],
+   "top_score": 0.8160514235496521,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "तमिलनाडु में गृहिणी को हर महीने 1000 रुपये",
+   "lang": "hi",
+   "rel": [
+    "tn-kmut"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "tn-kmut",
+    "ka-gruha-lakshmi",
+    "tn-pudhumai-penn"
+   ],
+   "top_score": 0.7875354290008545,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "free electricity 200 units for households in Karnataka",
+   "lang": "en",
+   "rel": [
+    "ka-gruha-jyothi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ka-gruha-jyothi",
+    "pmsuryaghar",
+    "ka-gruha-lakshmi"
+   ],
+   "top_score": 0.8611392974853516,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "कर्नाटक में महिला मुखिया को हर महीने 2000 रुपये",
+   "lang": "hi",
+   "rel": [
+    "ka-gruha-lakshmi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ka-gruha-lakshmi",
+    "mh-ladki-bahin",
+    "jh-maiyan-samman"
+   ],
+   "top_score": 0.7775514125823975,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "financial support for unmarried school girls in West Bengal",
+   "lang": "en",
+   "rel": [
+    "wb-kanyashree"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "wb-kanyashree",
+    "wb-lakshmir-bhandar",
+    "tn-pudhumai-penn"
+   ],
+   "top_score": 0.7866112589836121,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "மேற்கு வங்காளத்தில் பெண்களுக்கு மாதாந்திர உதவித் தொகை",
+   "lang": "ta",
+   "rel": [
+    "wb-lakshmir-bhandar"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "wb-lakshmir-bhandar",
+    "jh-maiyan-samman",
+    "wb-kanyashree"
+   ],
+   "top_score": 0.7749652862548828,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "investment support for farmers per acre in Telangana",
+   "lang": "en",
+   "rel": [
+    "tg-rythu-bharosa"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "tg-rythu-bharosa",
+    "pmmsy",
+    "pm-kisan"
+   ],
+   "top_score": 0.7979270219802856,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "आंध्र प्रदेश में बच्चों की पढ़ाई के लिए माँ को सालाना पैसे",
+   "lang": "hi",
+   "rel": [
+    "ap-thalliki-vandanam"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ap-thalliki-vandanam",
+    "tn-pudhumai-penn",
+    "pmmvy"
+   ],
+   "top_score": 0.8113600015640259,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Gujarat scheme for money at birth and education of a daughter",
+   "lang": "en",
+   "rel": [
+    "gj-vahali-dikri"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "gj-vahali-dikri",
+    "jsy",
+    "pmmvy"
+   ],
+   "top_score": 0.8010365962982178,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "মধ্যপ্রদেশে মহিলাদের মাসিক ভাতা",
+   "lang": "bn",
+   "rel": [
+    "mp-ladli-behna"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "mp-ladli-behna",
+    "mh-ladki-bahin",
+    "jh-maiyan-samman"
+   ],
+   "top_score": 0.7867389917373657,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Jharkhand women monthly allowance 2500 rupees",
+   "lang": "en",
+   "rel": [
+    "jh-maiyan-samman"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "jh-maiyan-samman",
+    "mh-ladki-bahin",
+    "od-subhadra"
+   ],
+   "top_score": 0.8394297361373901,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ओडिशा में महिलाओं को साल में 10000 रुपये",
+   "lang": "hi",
+   "rel": [
+    "od-subhadra"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "od-subhadra",
+    "jh-maiyan-samman",
+    "tn-kmut"
+   ],
+   "top_score": 0.8161512613296509,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "தமிழ்நாட்டில் அரசுப் பள்ளி மாணவிகளுக்கு கல்லூரி படிக்கும்போது மாத உதவித்தொகை",
+   "lang": "ta",
+   "rel": [
+    "tn-pudhumai-penn"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "tn-pudhumai-penn",
+    "pm-vidyalaxmi",
+    "ap-thalliki-vandanam"
+   ],
+   "top_score": 0.817121148109436,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "kisan ke liye fasal ka insurance",
+   "lang": "hinglish",
+   "rel": [
+    "pmfby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmfby",
+    "pm-kisan-maandhan",
+    "pm-kisan"
+   ],
+   "top_score": 0.8137655258178711,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ladki ki padhai aur shaadi ke liye paisa bachat",
+   "lang": "hinglish",
+   "rel": [
+    "ssy",
+    "gj-vahali-dikri"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ssy",
+    "tn-pudhumai-penn",
+    "pmmvy"
+   ],
+   "top_score": 0.7688753604888916,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "budhape mein pension kaise milegi",
+   "lang": "hinglish",
+   "rel": [
+    "apy",
+    "pmvvy",
+    "ignoaps",
+    "pm-sym"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmvvy",
+    "pm-sym",
+    "ignoaps"
+   ],
+   "top_score": 0.7231581211090088,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "I lost my job and need skills training",
+   "lang": "en",
+   "rel": [
+    "pmkvy",
+    "pm-internship"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmkvy",
+    "pm-vishwakarma",
+    "ddu-gky"
+   ],
+   "top_score": 0.6920957565307617,
+   "cross": false,
+   "recall@5": 0.5,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  }
+ ],
+ "heldout": [
+  {
+   "q": "my husband passed away last year and I am 45, is there any monthly pension for me",
+   "lang": "en",
+   "rel": [
+    "ignwps"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ignwps",
+    "apy",
+    "pm-sym"
+   ],
+   "top_score": 0.6861132383346558,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मेरे पति की मृत्यु हो गई, घर में कमाने वाला कोई नहीं बचा, एकमुश्त मदद चाहिए",
+   "lang": "hi",
+   "rel": [
+    "nfbs",
+    "ignwps"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ignwps",
+    "nfbs",
+    "pmgkay"
+   ],
+   "top_score": 0.7240062952041626,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "என் மகனுக்கு 80% ஊனம் உள்ளது, மாதாந்திர ஓய்வூதியம் கிடைக்குமா",
+   "lang": "ta",
+   "rel": [
+    "igndps"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "igndps",
+    "adip",
+    "pmmvy"
+   ],
+   "top_score": 0.700768232345581,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "I want to start a small manufacturing unit and need a subsidy on the loan",
+   "lang": "en",
+   "rel": [
+    "pmegp",
+    "mudra",
+    "standup-india"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "mudra",
+    "standup-india",
+    "pm-svanidhi"
+   ],
+   "top_score": 0.7666851282119751,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मी बांधकाम मजूर आहे, सरकारकडे नोंदणी कशी करू",
+   "lang": "mr",
+   "rel": [
+    "eshram",
+    "pm-sym"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "eshram",
+    "mgnrega",
+    "pm-sym"
+   ],
+   "top_score": 0.6801877617835999,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "where can I buy cheap generic medicines",
+   "lang": "en",
+   "rel": [
+    "jan-aushadhi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "jan-aushadhi",
+    "kl-kasp",
+    "pmgkay"
+   ],
+   "top_score": 0.7708199620246887,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मछली पालन के लिए तालाब बनाने में सब्सिडी",
+   "lang": "hi",
+   "rel": [
+    "pmmsy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmmsy",
+    "pm-kusum",
+    "sbm-g"
+   ],
+   "top_score": 0.8462821245193481,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "after ITI I want an apprenticeship with stipend",
+   "lang": "en",
+   "rel": [
+    "naps",
+    "pmkvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "naps",
+    "pmkvy",
+    "pm-internship"
+   ],
+   "top_score": 0.7365957498550415,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "గ్రామీణ యువతకు ఉచిత నైపుణ్య శిక్షణ మరియు ఉద్యోగం",
+   "lang": "te",
+   "rel": [
+    "ddu-gky",
+    "pmkvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmkvy",
+    "ddu-gky",
+    "pm-vishwakarma"
+   ],
+   "top_score": 0.8039368391036987,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "scholarship for a class 9 dalit student",
+   "lang": "en",
+   "rel": [
+    "pre-matric-sc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pre-matric-sc",
+    "post-matric-sc",
+    "gj-vahali-dikri"
+   ],
+   "top_score": 0.8027119040489197,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "আমার মেয়ে অষ্টম শ্রেণির পরীক্ষায় ভালো করেছে, মেধা বৃত্তি পাওয়া যাবে",
+   "lang": "bn",
+   "rel": [
+    "nmmss"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "tn-pudhumai-penn",
+    "nmmss",
+    "pm-vidyalaxmi"
+   ],
+   "top_score": 0.7029001712799072,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "scholarship for OBC student from a low income family",
+   "lang": "en",
+   "rel": [
+    "pm-yasasvi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-yasasvi",
+    "post-matric-sc",
+    "pre-matric-sc"
+   ],
+   "top_score": 0.7683867812156677,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ghar mein toilet banwane ke liye sarkari paisa",
+   "lang": "hinglish",
+   "rel": [
+    "sbm-g"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "sbm-g",
+    "pmuy",
+    "pmay-g"
+   ],
+   "top_score": 0.825209379196167,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "शहर में अपना पक्का घर बनाने के लिए सरकारी सहायता",
+   "lang": "hi",
+   "rel": [
+    "pmay-u"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmay-u",
+    "pmay-g",
+    "ka-gruha-lakshmi"
+   ],
+   "top_score": 0.7825595140457153,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "poorest family needs 35 kg ration every month",
+   "lang": "en",
+   "rel": [
+    "aay",
+    "pmgkay"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "aay",
+    "pmgkay",
+    "wb-lakshmir-bhandar"
+   ],
+   "top_score": 0.7866332530975342,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "loan for engineering college without collateral",
+   "lang": "en",
+   "rel": [
+    "pm-vidyalaxmi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-vidyalaxmi",
+    "tn-pudhumai-penn",
+    "mudra"
+   ],
+   "top_score": 0.7712198495864868,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "pension savings account for my child",
+   "lang": "en",
+   "rel": [
+    "nps-vatsalya",
+    "ssy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "nps-vatsalya",
+    "ssy",
+    "pmvvy"
+   ],
+   "top_score": 0.7954955101013184,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "കേരളത്തിൽ സൗജന്യ ആശുപത്രി ചികിത്സ ഇൻഷുറൻസ്",
+   "lang": "ml",
+   "rel": [
+    "kl-kasp",
+    "pmjay"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "kl-kasp",
+    "pmjay",
+    "pmsby"
+   ],
+   "top_score": 0.8553800582885742,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "my father is 72 and needs free hospital treatment",
+   "lang": "en",
+   "rel": [
+    "pmjay"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "kl-kasp",
+    "pmjay",
+    "pmsby"
+   ],
+   "top_score": 0.689671516418457,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "ਮੇਰੀ ਮਾਂ 68 ਸਾਲ ਦੀ ਹੈ, ਬੁਢਾਪਾ ਪੈਨਸ਼ਨ ਚਾਹੀਦੀ ਹੈ",
+   "lang": "pa",
+   "rel": [
+    "ignoaps",
+    "pmvvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ignoaps",
+    "pmvvy",
+    "ignwps"
+   ],
+   "top_score": 0.7454359531402588,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ଚାଷୀମାନଙ୍କ ପାଇଁ ଫସଲ ବୀମା",
+   "lang": "or",
+   "rel": [
+    "pmfby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmfby",
+    "tg-rythu-bharosa",
+    "pm-kisan"
+   ],
+   "top_score": 0.7938090562820435,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "I sell vegetables on a cart and need ten thousand rupees to restart",
+   "lang": "en",
+   "rel": [
+    "pm-svanidhi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-svanidhi",
+    "mudra",
+    "standup-india"
+   ],
+   "top_score": 0.7160301804542542,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "बेटी के जन्म पर गुजरात सरकार की मदद",
+   "lang": "hi",
+   "rel": [
+    "gj-vahali-dikri"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "gj-vahali-dikri",
+    "jsy",
+    "pmmvy"
+   ],
+   "top_score": 0.7778253555297852,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಹಣಕಾಸು ನೆರವು",
+   "lang": "kn",
+   "rel": [
+    "ka-gruha-lakshmi",
+    "mh-ladki-bahin",
+    "tn-kmut",
+    "wb-lakshmir-bhandar",
+    "mp-ladli-behna",
+    "jh-maiyan-samman",
+    "od-subhadra"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "tn-kmut",
+    "mh-ladki-bahin",
+    "od-subhadra"
+   ],
+   "top_score": 0.7542882561683655,
+   "cross": false,
+   "recall@5": 0.5714285714285714,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "my wife is pregnant with our second child, a girl, is there any money",
+   "lang": "en",
+   "rel": [
+    "pmmvy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmmvy",
+    "jsy",
+    "gj-vahali-dikri"
+   ],
+   "top_score": 0.7515760660171509,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "potter needs a new wheel and training",
+   "lang": "en",
+   "rel": [
+    "pm-vishwakarma"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-vishwakarma",
+    "pmkvy",
+    "ddu-gky"
+   ],
+   "top_score": 0.6548981666564941,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "our village family wants work under the job card",
+   "lang": "en",
+   "rel": [
+    "mgnrega"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "mgnrega",
+    "wb-lakshmir-bhandar",
+    "pm-vishwakarma"
+   ],
+   "top_score": 0.7291935682296753,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "சாலை விபத்து காப்பீடு, ஆண்டுக்கு 20 ரூபாய்",
+   "lang": "ta",
+   "rel": [
+    "pmsby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmsby",
+    "pmjjby",
+    "nfbs"
+   ],
+   "top_score": 0.8127068877220154,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "solar pump for my field instead of diesel",
+   "lang": "en",
+   "rel": [
+    "pm-kusum"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-kusum",
+    "pmsuryaghar",
+    "pm-kisan-maandhan"
+   ],
+   "top_score": 0.7670057415962219,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "बिजली का बिल कम करना है, छत पर सोलर लगवाना है",
+   "lang": "hi",
+   "rel": [
+    "pmsuryaghar"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmsuryaghar",
+    "pm-kusum",
+    "ka-gruha-jyothi"
+   ],
+   "top_score": 0.7804124355316162,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "my son is 23, finished graduation, no job, wants experience in a company",
+   "lang": "en",
+   "rel": [
+    "pm-internship",
+    "naps"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-internship",
+    "pmkvy",
+    "naps"
+   ],
+   "top_score": 0.6872087717056274,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Telangana rythu ki pettubadi sahayam",
+   "lang": "te-roman",
+   "rel": [
+    "tg-rythu-bharosa"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "tg-rythu-bharosa",
+    "ap-thalliki-vandanam",
+    "ka-gruha-lakshmi"
+   ],
+   "top_score": 0.7554181814193726,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Bengal e meyeder porashonar jonno taka",
+   "lang": "bn-roman",
+   "rel": [
+    "wb-kanyashree"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "wb-lakshmir-bhandar",
+    "wb-kanyashree",
+    "jh-maiyan-samman"
+   ],
+   "top_score": 0.7043188810348511,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "tribal woman starting a business needs a 20 lakh loan",
+   "lang": "en",
+   "rel": [
+    "standup-india"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "standup-india",
+    "mudra",
+    "pm-svanidhi"
+   ],
+   "top_score": 0.7810818552970886,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "free LPG cylinder connection for my mother",
+   "lang": "en",
+   "rel": [
+    "pmuy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmuy",
+    "ka-gruha-lakshmi",
+    "ka-gruha-jyothi"
+   ],
+   "top_score": 0.8079314231872559,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "lunch for kids at government school",
+   "lang": "en",
+   "rel": [
+    "pm-poshan"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-poshan",
+    "ap-thalliki-vandanam",
+    "pmgkay"
+   ],
+   "top_score": 0.7809457182884216,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "I am a 30 year old farmer and want a pension in old age",
+   "lang": "en",
+   "rel": [
+    "pm-kisan-maandhan",
+    "apy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-kisan-maandhan",
+    "pm-sym",
+    "pmvvy"
+   ],
+   "top_score": 0.7309463024139404,
+   "cross": false,
+   "recall@5": 0.5,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "मुझे कम ब्याज पर खेती के लिए कर्ज चाहिए",
+   "lang": "hi",
+   "rel": [
+    "kcc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "kcc",
+    "mudra",
+    "pm-svanidhi"
+   ],
+   "top_score": 0.7259516716003418,
+   "cross": true,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "hearing aid for my grandmother",
+   "lang": "en",
+   "rel": [
+    "adip"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "adip",
+    "igndps",
+    "kl-kasp"
+   ],
+   "top_score": 0.6899039149284363,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "আমি একজন দিনমজুর, ভবিষ্যতে পেনশন চাই",
+   "lang": "bn",
+   "rel": [
+    "pm-sym",
+    "apy",
+    "eshram"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-sym",
+    "apy",
+    "pmvvy"
+   ],
+   "top_score": 0.7414155006408691,
+   "cross": true,
+   "recall@5": 0.6666666666666666,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  }
+ ]
+}

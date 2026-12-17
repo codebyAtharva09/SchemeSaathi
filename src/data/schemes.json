@@ -1,0 +1,1377 @@
+[
+ {
+  "id": "pm-kisan",
+  "name": "PM-KISAN Samman Nidhi",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Agriculture",
+  "lang": "hi",
+  "url": "https://pmkisan.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "पीएम-किसान सम्मान निधि: देश के भूमिधारक किसान परिवारों को आय सहायता देने वाली केंद्र सरकार की योजना।",
+   "eligibility": "खेती योग्य भूमि वाले किसान परिवार। संस्थागत भूमिधारक, आयकर दाता और सरकारी कर्मचारी पात्र नहीं हैं।",
+   "benefits": "हर साल ₹6,000, तीन किस्तों में ₹2,000 प्रत्येक, सीधे बैंक खाते में।"
+  },
+  "documents": [
+   "Aadhaar",
+   "Land record",
+   "Bank account passbook"
+  ]
+ },
+ {
+  "id": "pmfby",
+  "name": "PM Fasal Bima Yojana (Crop Insurance)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Agriculture",
+  "lang": "en",
+  "url": "https://pmfby.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Crop insurance scheme that protects farmers against crop loss from drought, flood, pests, hailstorm and other natural calamities.",
+   "eligibility": "All farmers growing notified crops in notified areas, including sharecroppers and tenant farmers. Loanee farmers are enrolled through their bank.",
+   "benefits": "Insurance cover and compensation for crop loss. Farmers pay a low premium: 2% for kharif crops, 1.5% for rabi crops and 5% for commercial and horticulture crops."
+  },
+  "documents": [
+   "Aadhaar",
+   "Land record or tenancy proof",
+   "Bank account",
+   "Sowing declaration"
+  ]
+ },
+ {
+  "id": "kcc",
+  "name": "Kisan Credit Card (KCC)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Agriculture",
+  "lang": "en",
+  "url": "https://pmkisan.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Credit card for farmers to get timely, low-interest loans for seeds, fertiliser, pesticides and other farming needs.",
+   "eligibility": "Farmers who own or cultivate land, tenant farmers, sharecroppers, and self-help groups of farmers. Also available to fishermen and animal husbandry farmers.",
+   "benefits": "Short-term crop loan at subsidised interest (around 7%, with an interest subvention for prompt repayment). Includes accident insurance cover."
+  },
+  "documents": [
+   "Aadhaar",
+   "Land record",
+   "Passport photo",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pm-kusum",
+  "name": "PM-KUSUM Solar Pump Scheme",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Agriculture",
+  "lang": "en",
+  "url": "https://pmkusum.mnre.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Scheme that helps farmers install solar water pumps and set up solar power plants on their land, to cut diesel and electricity costs.",
+   "eligibility": "Farmers who own agricultural land and need irrigation. Applications go through the state nodal agency.",
+   "benefits": "Central and state subsidies of up to about 60% of the cost of a standalone solar pump, with the farmer paying the remaining part."
+  },
+  "documents": [
+   "Aadhaar",
+   "Land record",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pm-kisan-maandhan",
+  "name": "PM Kisan Maandhan Yojana",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://maandhan.in",
+  "rules": {
+   "min_age": 18,
+   "max_age": 40
+  },
+  "text": {
+   "overview": "Voluntary pension scheme for small and marginal farmers to receive a regular income in old age.",
+   "eligibility": "Small and marginal farmers aged 18 to 40 years with cultivable land up to 2 hectares. Not for those already in EPFO, NPS or ESIC.",
+   "benefits": "Monthly pension of ₹3,000 after the age of 60. The farmer pays a small monthly contribution and the government pays an equal amount."
+  },
+  "documents": [
+   "Aadhaar",
+   "Land record",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pmjay",
+  "name": "Ayushman Bharat PM-JAY (Health Insurance)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Health",
+  "lang": "en",
+  "url": "https://pmjay.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Government health insurance that covers hospital treatment for poor and vulnerable families, with cashless treatment at empanelled hospitals.",
+   "eligibility": "Families identified through the SECC 2011 database and occupational categories. All senior citizens aged 70 years and above are eligible under the Vay Vandana extension, regardless of income.",
+   "benefits": "Health cover of up to ₹5 lakh per family per year for secondary and tertiary hospitalisation, including surgery, ICU, medicines and diagnostics, with no cash payment at the hospital."
+  },
+  "documents": [
+   "Aadhaar",
+   "Ration card",
+   "Ayushman card or eligibility check"
+  ]
+ },
+ {
+  "id": "pmmvy",
+  "name": "PM Matru Vandana Yojana (Maternity Benefit)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Women & Child",
+  "lang": "hi",
+  "url": "https://pmmvy.wcd.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 19
+  },
+  "text": {
+   "overview": "प्रधानमंत्री मातृ वंदना योजना: गर्भवती और स्तनपान कराने वाली महिलाओं को पोषण और आराम के लिए नकद सहायता।",
+   "eligibility": "19 वर्ष या अधिक आयु की गर्भवती महिलाएं, पहले जीवित बच्चे के लिए। दूसरी संतान के लिए केवल बेटी होने पर लाभ मिलता है। केंद्र या राज्य सरकार की नौकरी में महिलाएं पात्र नहीं हैं।",
+   "benefits": "पहले बच्चे पर ₹5,000 तीन किस्तों में, और दूसरी संतान बेटी होने पर ₹6,000 एक बार में, सीधे बैंक खाते में।"
+  },
+  "documents": [
+   "Aadhaar",
+   "MCP card",
+   "Bank account",
+   "Husband's Aadhaar"
+  ]
+ },
+ {
+  "id": "jsy",
+  "name": "Janani Suraksha Yojana",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Women & Child",
+  "lang": "en",
+  "url": "https://nhm.gov.in",
+  "rules": {
+   "gender": "female"
+  },
+  "text": {
+   "overview": "Safe motherhood scheme that gives cash assistance to poor pregnant women who deliver in a government or accredited health facility.",
+   "eligibility": "Pregnant women from below-poverty-line, SC and ST households. In low performing states all pregnant women are eligible for institutional delivery.",
+   "benefits": "Cash incentive after delivery in a health facility (about ₹1,400 in rural areas and ₹1,000 in urban areas in low performing states), plus free transport and care through the ASHA worker."
+  },
+  "documents": [
+   "Aadhaar",
+   "JSY card",
+   "BPL certificate where needed",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ssy",
+  "name": "Sukanya Samriddhi Yojana (Girl Child Savings)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Women & Child",
+  "lang": "en",
+  "url": "https://www.indiapost.gov.in",
+  "rules": {
+   "gender": "female",
+   "max_age": 10
+  },
+  "text": {
+   "overview": "Small savings scheme for the future education and marriage expenses of a girl child, with high interest and tax benefits.",
+   "eligibility": "A girl child below 10 years of age. The account is opened by a parent or legal guardian. Maximum two accounts per family, three in case of twins.",
+   "benefits": "High government-set interest rate, reviewed every quarter, and tax-free maturity. Deposit from ₹250 up to ₹1.5 lakh a year. The account matures after 21 years."
+  },
+  "documents": [
+   "Girl's birth certificate",
+   "Parent's Aadhaar and PAN",
+   "Address proof"
+  ]
+ },
+ {
+  "id": "pmuy",
+  "name": "PM Ujjwala Yojana (Free LPG Connection)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Housing & Utilities",
+  "lang": "hi",
+  "url": "https://www.pmuy.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 18
+  },
+  "text": {
+   "overview": "प्रधानमंत्री उज्ज्वला योजना: गरीब परिवारों की महिलाओं को मुफ्त एलपीजी गैस कनेक्शन, ताकि वे चूल्हे के धुएं से बचें।",
+   "eligibility": "18 वर्ष से अधिक आयु की महिला, गरीबी रेखा से नीचे (बीपीएल) परिवार की सदस्य, जिसके घर में पहले से एलपीजी कनेक्शन न हो।",
+   "benefits": "नए गैस कनेक्शन पर सरकारी सहायता, पहला सिलेंडर और चूल्हा सहित, और रिफिल पर सब्सिडी।"
+  },
+  "documents": [
+   "Aadhaar",
+   "BPL ration card",
+   "Bank account",
+   "Passport photo"
+  ]
+ },
+ {
+  "id": "pmay-g",
+  "name": "PM Awas Yojana – Gramin (Rural Housing)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Housing & Utilities",
+  "lang": "hi",
+  "url": "https://pmayg.nic.in",
+  "rules": {},
+  "text": {
+   "overview": "प्रधानमंत्री आवास योजना ग्रामीण: ग्रामीण क्षेत्रों के बेघर और कच्चे मकान में रहने वाले परिवारों को पक्का घर बनाने के लिए सहायता।",
+   "eligibility": "ग्रामीण क्षेत्र के वे परिवार जिनके पास पक्का मकान नहीं है, SECC 2011 सूची में चयनित। अनुसूचित जाति, जनजाति, अल्पसंख्यक और विकलांग परिवारों को प्राथमिकता।",
+   "benefits": "मैदानी क्षेत्रों में ₹1.20 लाख और पहाड़ी क्षेत्रों में ₹1.30 लाख तक की सहायता। शौचालय के लिए ₹12,000 और मनरेगा के तहत 90 दिन की मजदूरी अलग से।"
+  },
+  "documents": [
+   "Aadhaar",
+   "Job card",
+   "Bank account",
+   "SECC listing"
+  ]
+ },
+ {
+  "id": "pmsuryaghar",
+  "name": "PM Surya Ghar Muft Bijli Yojana",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Housing & Utilities",
+  "lang": "en",
+  "url": "https://pmsuryaghar.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Rooftop solar scheme that gives subsidy to households to install solar panels and get up to 300 units of free electricity a month.",
+   "eligibility": "Any Indian household that owns a house with a suitable roof and a valid electricity connection, and has not claimed another solar subsidy.",
+   "benefits": "Central subsidy of ₹30,000 per kW for up to 2 kW and ₹18,000 for the third kW, so up to ₹78,000 in total, plus lower electricity bills and bank loans at low interest."
+  },
+  "documents": [
+   "Electricity bill",
+   "Aadhaar",
+   "Bank account",
+   "Roof ownership proof"
+  ]
+ },
+ {
+  "id": "mudra",
+  "name": "PM Mudra Yojana (Business Loan)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Business & Finance",
+  "lang": "en",
+  "url": "https://www.mudra.org.in",
+  "rules": {
+   "min_age": 18
+  },
+  "text": {
+   "overview": "Collateral-free loans for small businesses, shopkeepers, artisans and micro-entrepreneurs who want to start or expand a business.",
+   "eligibility": "Any Indian citizen with a business plan for a non-farm income-generating activity in manufacturing, trading or services. No collateral is required.",
+   "benefits": "Loans up to ₹10 lakh in three categories: Shishu (up to ₹50,000), Kishore (₹50,000 to ₹5 lakh) and Tarun (₹5 lakh to ₹10 lakh)."
+  },
+  "documents": [
+   "Aadhaar",
+   "PAN",
+   "Business proof or plan",
+   "Bank statements"
+  ]
+ },
+ {
+  "id": "standup-india",
+  "name": "Stand-Up India (Loans for SC/ST and Women Entrepreneurs)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Business & Finance",
+  "lang": "en",
+  "url": "https://www.standupmitra.in",
+  "rules": {},
+  "text": {
+   "overview": "Bank loans for Scheduled Caste, Scheduled Tribe and women entrepreneurs to set up a new enterprise in manufacturing, services or trading.",
+   "eligibility": "SC/ST and/or women entrepreneurs above 18 years, setting up a first-time (greenfield) enterprise. The applicant should not be in default to any bank.",
+   "benefits": "Composite loan between ₹10 lakh and ₹1 crore from a scheduled commercial bank, covering up to 75% of the project cost."
+  },
+  "documents": [
+   "Aadhaar",
+   "Caste certificate if applicable",
+   "Business plan",
+   "Address proof"
+  ]
+ },
+ {
+  "id": "pm-svanidhi",
+  "name": "PM SVANidhi (Street Vendor Loan)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Business & Finance",
+  "lang": "en",
+  "url": "https://pmsvanidhi.mohua.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Affordable working capital loan for street vendors, hawkers and thela and rehri owners to restart or grow their business.",
+   "eligibility": "Street vendors in urban areas who were vending before the cut-off date and hold a certificate of vending or letter of recommendation from the urban local body.",
+   "benefits": "Collateral-free loan starting at ₹10,000, with higher loans after timely repayment, interest subsidy of 7% and a cash-back reward for digital payments."
+  },
+  "documents": [
+   "Vending certificate or ULB recommendation",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pm-vishwakarma",
+  "name": "PM Vishwakarma Yojana (Artisans and Craftspeople)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Business & Finance",
+  "lang": "en",
+  "url": "https://pmvishwakarma.gov.in",
+  "rules": {
+   "min_age": 18
+  },
+  "text": {
+   "overview": "Support for traditional artisans and craftspeople such as carpenters, blacksmiths, potters, tailors, barbers, cobblers and masons, through training, tools and credit.",
+   "eligibility": "Artisans and craftspeople aged 18 or above working with their hands in one of the 18 listed trades, registered through the Common Service Centre. One family member per family.",
+   "benefits": "Skill training with a stipend of ₹500 per day, a toolkit grant of ₹15,000, and collateral-free loans of up to ₹1 lakh and then ₹2 lakh at 5% interest."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account",
+   "Mobile number linked to Aadhaar"
+  ]
+ },
+ {
+  "id": "pmjdy",
+  "name": "PM Jan Dhan Yojana (Zero-Balance Bank Account)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Business & Finance",
+  "lang": "en",
+  "url": "https://pmjdy.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Scheme to give every household a basic bank account with no minimum balance, so people can receive subsidies and benefits directly.",
+   "eligibility": "Any Indian citizen who does not have a bank account, aged 10 years or above.",
+   "benefits": "Zero-balance savings account, free RuPay debit card with ₹2 lakh accident insurance, and an overdraft facility of up to ₹10,000 after satisfactory use."
+  },
+  "documents": [
+   "Aadhaar or other officially valid ID"
+  ]
+ },
+ {
+  "id": "apy",
+  "name": "Atal Pension Yojana",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://www.npscra.nsdl.co.in",
+  "rules": {
+   "min_age": 18,
+   "max_age": 40
+  },
+  "text": {
+   "overview": "Pension scheme mainly for workers in the unorganised sector to get a guaranteed monthly pension after retirement.",
+   "eligibility": "Indian citizens aged 18 to 40 years with a savings bank account. Income tax payers are not eligible.",
+   "benefits": "Guaranteed monthly pension of ₹1,000 to ₹5,000 after age 60, depending on the contribution, and the same pension goes to the spouse, then a lump sum goes to the nominee."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account",
+   "Mobile number"
+  ]
+ },
+ {
+  "id": "pm-sym",
+  "name": "PM Shram Yogi Maandhan (Pension for Unorganised Workers)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://maandhan.in",
+  "rules": {
+   "min_age": 18,
+   "max_age": 40,
+   "max_income": 180000
+  },
+  "text": {
+   "overview": "Pension scheme for unorganised workers such as street vendors, rickshaw pullers, domestic workers, construction workers and agricultural labourers.",
+   "eligibility": "Unorganised workers aged 18 to 40 with monthly income up to ₹15,000, who are not members of EPFO, NPS or ESIC and do not pay income tax.",
+   "benefits": "Assured monthly pension of ₹3,000 after age 60. Worker and government each pay equal monthly contributions."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account or IFSC"
+  ]
+ },
+ {
+  "id": "pmvvy",
+  "name": "PM Vaya Vandana Yojana (Senior Citizen Pension)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://www.licindia.in",
+  "rules": {
+   "min_age": 60
+  },
+  "text": {
+   "overview": "Pension scheme for senior citizens that gives a steady assured return on a lump-sum investment.",
+   "eligibility": "Senior citizens aged 60 years and above. Maximum purchase price of ₹15 lakh per person.",
+   "benefits": "Assured pension at about 7.4% a year for 10 years, payable monthly, quarterly, half-yearly or yearly. The purchase price is returned at the end of the term."
+  },
+  "documents": [
+   "Aadhaar",
+   "PAN",
+   "Age proof",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ignoaps",
+  "name": "Indira Gandhi National Old Age Pension",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://nsap.nic.in",
+  "rules": {
+   "min_age": 60
+  },
+  "text": {
+   "overview": "Monthly pension for elderly people from poor households under the National Social Assistance Programme.",
+   "eligibility": "Citizens aged 60 years or above who belong to a below-poverty-line household.",
+   "benefits": "Monthly pension of about ₹200 for ages 60 to 79 and ₹500 for ages 80 and above from the Centre, topped up by most states."
+  },
+  "documents": [
+   "Aadhaar",
+   "BPL card",
+   "Age proof",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pmjjby",
+  "name": "PM Jeevan Jyoti Bima Yojana (Life Insurance)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Insurance",
+  "lang": "en",
+  "url": "https://jansuraksha.gov.in",
+  "rules": {
+   "min_age": 18,
+   "max_age": 50
+  },
+  "text": {
+   "overview": "Low-cost life insurance for people with a bank account, to support the family in case of death.",
+   "eligibility": "Bank account holders aged 18 to 50 years who give consent to auto-debit of the premium.",
+   "benefits": "Life cover of ₹2 lakh in case of death for any reason, at a premium of ₹436 a year debited from the bank account."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pmsby",
+  "name": "PM Suraksha Bima Yojana (Accident Insurance)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Insurance",
+  "lang": "en",
+  "url": "https://jansuraksha.gov.in",
+  "rules": {
+   "min_age": 18,
+   "max_age": 70
+  },
+  "text": {
+   "overview": "Very low-cost accident insurance for death or disability caused by an accident.",
+   "eligibility": "Bank account holders aged 18 to 70 years who give auto-debit consent.",
+   "benefits": "₹2 lakh for accidental death or total permanent disability and ₹1 lakh for partial disability, at a premium of only ₹20 a year."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "mgnrega",
+  "name": "MGNREGA (Rural Employment Guarantee)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Employment & Skills",
+  "lang": "en",
+  "url": "https://nrega.nic.in",
+  "rules": {
+   "min_age": 18
+  },
+  "text": {
+   "overview": "Law that guarantees unskilled manual wage work to rural households, such as road building, pond digging and land development.",
+   "eligibility": "Adult members of any rural household who are willing to do unskilled manual work. Register with the gram panchayat and get a job card.",
+   "benefits": "At least 100 days of paid work per household per year at the notified state wage. If work is not provided within 15 days, an unemployment allowance is due."
+  },
+  "documents": [
+   "Aadhaar",
+   "Job card",
+   "Bank account",
+   "Passport photo"
+  ]
+ },
+ {
+  "id": "pmkvy",
+  "name": "PM Kaushal Vikas Yojana (Free Skill Training)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Employment & Skills",
+  "lang": "en",
+  "url": "https://www.skillindia.gov.in",
+  "rules": {
+   "min_age": 15
+  },
+  "text": {
+   "overview": "Free short-term skill training for young people to get a job or start work, with an industry-recognised certificate.",
+   "eligibility": "Indian youth who are school or college dropouts or unemployed. Training centres are spread across districts.",
+   "benefits": "Free training, assessment and certification, and placement support. Some courses also include a small reward on certification."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account",
+   "Education certificate if any"
+  ]
+ },
+ {
+  "id": "pm-internship",
+  "name": "PM Internship Scheme",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Employment & Skills",
+  "lang": "en",
+  "url": "https://pminternship.mca.gov.in",
+  "rules": {
+   "min_age": 21,
+   "max_age": 24
+  },
+  "text": {
+   "overview": "A 12-month paid internship at top companies for young people to gain real work experience.",
+   "eligibility": "Indians aged 21 to 24 who are not in full-time education or employment. Those with a family member in a government job or with a high family income are not eligible.",
+   "benefits": "Monthly stipend of ₹5,000 for 12 months (₹4,500 from the Centre and ₹500 from the company) and a one-time grant of ₹6,000, plus insurance cover."
+  },
+  "documents": [
+   "Aadhaar",
+   "Educational qualification",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "post-matric-sc",
+  "name": "Post Matric Scholarship for SC Students",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Education",
+  "lang": "en",
+  "url": "https://scholarships.gov.in",
+  "rules": {
+   "social": [
+    "SC"
+   ],
+   "max_income": 250000
+  },
+  "text": {
+   "overview": "Scholarship for Scheduled Caste students studying after class 10, to help pay tuition fees and maintenance.",
+   "eligibility": "Scheduled Caste students studying at the post-matriculation level, with a family income of up to ₹2.5 lakh a year.",
+   "benefits": "Payment of compulsory fees plus a monthly maintenance allowance directly to the student's bank account for the full course period."
+  },
+  "documents": [
+   "Caste certificate",
+   "Income certificate",
+   "Marksheet",
+   "Admission proof",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pm-poshan",
+  "name": "PM POSHAN (Mid-Day Meal)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Education",
+  "lang": "en",
+  "url": "https://pmposhan.education.gov.in",
+  "rules": {
+   "max_age": 14
+  },
+  "text": {
+   "overview": "Free hot cooked meals every school day to improve nutrition and attendance of school children.",
+   "eligibility": "Children studying in classes 1 to 8 in government and government-aided schools.",
+   "benefits": "A nutritious hot cooked meal daily, with the prescribed calories and protein, at no cost to the child."
+  },
+  "documents": [
+   "School enrolment"
+  ]
+ },
+ {
+  "id": "adip",
+  "name": "ADIP Scheme (Aids for Persons with Disabilities)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Disability",
+  "lang": "en",
+  "url": "https://disabilityaffairs.gov.in",
+  "rules": {
+   "max_income": 360000
+  },
+  "text": {
+   "overview": "Free or subsidised assistive devices such as wheelchairs, hearing aids, artificial limbs and tricycles for persons with disabilities.",
+   "eligibility": "Indian citizens with at least 40% disability certified by a medical authority, with monthly income up to ₹30,000.",
+   "benefits": "Aids and appliances free of cost, or with 50% subsidy for those with higher income in the permitted range."
+  },
+  "documents": [
+   "Disability certificate",
+   "Aadhaar",
+   "Income proof",
+   "Passport photo"
+  ]
+ },
+ {
+  "id": "pmgkay",
+  "name": "PM Garib Kalyan Anna Yojana (Free Foodgrain)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Food Security",
+  "lang": "en",
+  "url": "https://dfpd.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Free ration for poor families so that no one goes hungry, distributed through the public distribution system (ration shops).",
+   "eligibility": "Households holding a ration card under the National Food Security Act, including Antyodaya Anna Yojana and priority households.",
+   "benefits": "5 kg of foodgrain (rice or wheat) free per person per month, in addition to subsidised entitlements."
+  },
+  "documents": [
+   "Ration card",
+   "Aadhaar"
+  ]
+ },
+ {
+  "id": "nrlm",
+  "name": "DAY-NRLM (Self-Help Group Loans for Rural Women)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Women & Child",
+  "lang": "en",
+  "url": "https://aajeevika.gov.in",
+  "rules": {
+   "gender": "female"
+  },
+  "text": {
+   "overview": "Mission that helps poor rural women form self-help groups, access bank credit and start livelihood activities.",
+   "eligibility": "Women from poor rural households who join a self-help group in their village.",
+   "benefits": "Revolving fund and community investment support, bank loans at low interest (interest subvention), training and market linkage, including the Lakhpati Didi initiative."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account",
+   "SHG membership"
+  ]
+ },
+ {
+  "id": "mh-ladki-bahin",
+  "name": "Mukhyamantri Majhi Ladki Bahin Yojana (Maharashtra)",
+  "level": "State",
+  "state": "Maharashtra",
+  "category": "Women & Child",
+  "lang": "mr",
+  "url": "https://ladakibahin.maharashtra.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 21,
+   "max_age": 65,
+   "max_income": 250000
+  },
+  "text": {
+   "overview": "मुख्यमंत्री माझी लाडकी बहीण योजना: महाराष्ट्रातील पात्र महिलांना दरमहा आर्थिक मदत देणारी राज्य सरकारची योजना.",
+   "eligibility": "महाराष्ट्राच्या रहिवासी महिला, वय २१ ते ६५ वर्षे, कुटुंबाचे वार्षिक उत्पन्न ₹२.५ लाखांपेक्षा कमी, आणि आधारशी जोडलेले बँक खाते असावे.",
+   "benefits": "दरमहा ₹१,५०० थेट बँक खात्यात (DBT) जमा केले जातात."
+  },
+  "documents": [
+   "Aadhaar",
+   "Domicile or ration card",
+   "Income certificate",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "tn-kmut",
+  "name": "Kalaignar Magalir Urimai Thogai (Tamil Nadu)",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Women & Child",
+  "lang": "ta",
+  "url": "https://www.tn.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 21,
+   "max_income": 250000
+  },
+  "text": {
+   "overview": "கலைஞர் மகளிர் உரிமைத் தொகை திட்டம்: தமிழ்நாட்டில் குடும்பத் தலைவியாக உள்ள தகுதியுள்ள பெண்களுக்கு மாதந்தோறும் உரிமைத் தொகை வழங்கும் திட்டம்.",
+   "eligibility": "தமிழ்நாட்டில் வசிக்கும், குடும்ப அட்டையில் குடும்பத் தலைவியாக உள்ள 21 வயதுக்கு மேற்பட்ட பெண்கள். குடும்ப ஆண்டு வருமானம் ரூ.2.5 லட்சத்துக்கு மிகாமல் இருக்க வேண்டும்.",
+   "benefits": "தகுதியுள்ள பெண்களின் வங்கிக் கணக்கில் மாதம் ரூ.1,000 நேரடியாக செலுத்தப்படும்."
+  },
+  "documents": [
+   "Family (ration) card",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "tn-pudhumai-penn",
+  "name": "Pudhumai Penn Scheme (Tamil Nadu)",
+  "level": "State",
+  "state": "Tamil Nadu",
+  "category": "Education",
+  "lang": "ta",
+  "url": "https://www.tn.gov.in",
+  "rules": {
+   "gender": "female"
+  },
+  "text": {
+   "overview": "புதுமைப் பெண் திட்டம்: அரசுப் பள்ளியில் படித்து உயர்கல்வியில் சேரும் மாணவிகளுக்கு மாதாந்திர உதவித்தொகை வழங்கும் திட்டம்.",
+   "eligibility": "அரசுப் பள்ளியில் 6 முதல் 12 ஆம் வகுப்பு வரை படித்த மாணவிகள், கல்லூரி, டிப்ளமோ, ஐடிஐ போன்ற உயர்கல்வியில் சேர்ந்திருக்க வேண்டும்.",
+   "benefits": "படிப்பு முடியும் வரை மாதம் ரூ.1,000 மாணவியின் வங்கிக் கணக்கில் செலுத்தப்படும்."
+  },
+  "documents": [
+   "School certificate",
+   "College admission proof",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ka-gruha-lakshmi",
+  "name": "Gruha Lakshmi (Karnataka)",
+  "level": "State",
+  "state": "Karnataka",
+  "category": "Women & Child",
+  "lang": "kn",
+  "url": "https://sevasindhu.karnataka.gov.in",
+  "rules": {
+   "gender": "female"
+  },
+  "text": {
+   "overview": "ಗೃಹ ಲಕ್ಷ್ಮಿ ಯೋಜನೆ: ಕರ್ನಾಟಕದ ಕುಟುಂಬದ ಯಜಮಾನಿ ಮಹಿಳೆಗೆ ಪ್ರತಿ ತಿಂಗಳು ಆರ್ಥಿಕ ನೆರವು ನೀಡುವ ಯೋಜನೆ.",
+   "eligibility": "ಪಡಿತರ ಚೀಟಿಯಲ್ಲಿ ಕುಟುಂಬದ ಯಜಮಾನಿ ಎಂದು ನಮೂದಾಗಿರುವ ಮಹಿಳೆ. ಆದಾಯ ತೆರಿಗೆ ಅಥವಾ ಜಿಎಸ್‌ಟಿ ಪಾವತಿದಾರರು ಅರ್ಹರಲ್ಲ.",
+   "benefits": "ತಿಂಗಳಿಗೆ ರೂ. 2,000 ನೇರವಾಗಿ ಬ್ಯಾಂಕ್ ಖಾತೆಗೆ ಜಮೆ ಆಗುತ್ತದೆ."
+  },
+  "documents": [
+   "Ration card",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ka-gruha-jyothi",
+  "name": "Gruha Jyothi – Free Electricity (Karnataka)",
+  "level": "State",
+  "state": "Karnataka",
+  "category": "Housing & Utilities",
+  "lang": "kn",
+  "url": "https://sevasindhu.karnataka.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "ಗೃಹ ಜ್ಯೋತಿ ಯೋಜನೆ: ಕರ್ನಾಟಕದ ಗೃಹ ಬಳಕೆದಾರರಿಗೆ ಉಚಿತ ವಿದ್ಯುತ್ ನೀಡುವ ಯೋಜನೆ.",
+   "eligibility": "ಕರ್ನಾಟಕದ ಬಾಡಿಗೆದಾರರು ಸೇರಿದಂತೆ ಮನೆ ವಿದ್ಯುತ್ ಸಂಪರ್ಕ ಹೊಂದಿರುವ ಕುಟುಂಬಗಳು. ವಾರ್ಷಿಕ ಸರಾಸರಿ ಬಳಕೆಯ ಆಧಾರದ ಮೇಲೆ ಅನ್ವಯಿಸುತ್ತದೆ.",
+   "benefits": "ತಿಂಗಳಿಗೆ 200 ಯೂನಿಟ್ ವರೆಗೆ ಉಚಿತ ವಿದ್ಯುತ್, ವಿದ್ಯುತ್ ಬಿಲ್ ಶೂನ್ಯ."
+  },
+  "documents": [
+   "Electricity account number",
+   "Aadhaar"
+  ]
+ },
+ {
+  "id": "wb-lakshmir-bhandar",
+  "name": "Lakshmir Bhandar (West Bengal)",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Women & Child",
+  "lang": "bn",
+  "url": "https://www.wb.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 25,
+   "max_age": 60
+  },
+  "text": {
+   "overview": "লক্ষ্মীর ভাণ্ডার প্রকল্প: পশ্চিমবঙ্গের মহিলাদের জন্য মাসিক আর্থিক সহায়তা প্রকল্প।",
+   "eligibility": "পশ্চিমবঙ্গের বাসিন্দা, বয়স ২৫ থেকে ৬০ বছর, স্বাস্থ্যসাথী কার্ড আছে এমন মহিলারা। সরকারি চাকরিজীবী পরিবার যোগ্য নয়।",
+   "benefits": "সাধারণ শ্রেণির জন্য মাসে ₹১,২০০ এবং তফসিলি জাতি ও উপজাতি পরিবারের জন্য মাসে ₹১,৫০০।"
+  },
+  "documents": [
+   "Swasthya Sathi card",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "wb-kanyashree",
+  "name": "Kanyashree Prakalpa (West Bengal)",
+  "level": "State",
+  "state": "West Bengal",
+  "category": "Education",
+  "lang": "bn",
+  "url": "https://www.wb.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 13,
+   "max_age": 18
+  },
+  "text": {
+   "overview": "কন্যাশ্রী প্রকল্প: ১৩ থেকে ১৮ বছর বয়সী অবিবাহিত ছাত্রীদের পড়াশোনা চালিয়ে যেতে ও বাল্যবিবাহ রোধে আর্থিক সহায়তা।",
+   "eligibility": "পশ্চিমবঙ্গের অবিবাহিত মেয়ে, বয়স ১৩ থেকে ১৮ বছর, স্কুল বা সমতুল্য শিক্ষায় পড়াশোনা করছে।",
+   "benefits": "প্রতি বছর ₹১,০০০ এবং ১৮ বছর বয়সে অবিবাহিত থাকলে ও পড়াশোনা চালিয়ে গেলে এককালীন ₹২৫,০০০।"
+  },
+  "documents": [
+   "School certificate",
+   "Age proof",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "tg-rythu-bharosa",
+  "name": "Rythu Bharosa (Telangana)",
+  "level": "State",
+  "state": "Telangana",
+  "category": "Agriculture",
+  "lang": "te",
+  "url": "https://www.telangana.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "రైతు భరోసా పథకం: తెలంగాణ రైతులకు పంట పెట్టుబడి కోసం ఎకరానికి ఏటా ఆర్థిక సాయం అందించే పథకం.",
+   "eligibility": "తెలంగాణలో వ్యవసాయ భూమి కలిగిన రైతులు. పట్టాదార్ పాస్‌బుక్ ఉండాలి.",
+   "benefits": "వానాకాలం, యాసంగి సీజన్లలో రెండు విడతలుగా ఎకరానికి నిర్ణీత మొత్తం రైతు బ్యాంకు ఖాతాలో జమ అవుతుంది."
+  },
+  "documents": [
+   "Pattadar passbook",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ap-thalliki-vandanam",
+  "name": "Thalliki Vandanam (Andhra Pradesh)",
+  "level": "State",
+  "state": "Andhra Pradesh",
+  "category": "Education",
+  "lang": "te",
+  "url": "https://www.ap.gov.in",
+  "rules": {
+   "gender": "female"
+  },
+  "text": {
+   "overview": "తల్లికి వందనం పథకం: పాఠశాలకు వెళ్లే పిల్లల తల్లులకు ఏటా ఆర్థిక సాయం అందించే ఆంధ్రప్రదేశ్ ప్రభుత్వ పథకం.",
+   "eligibility": "ఆంధ్రప్రదేశ్‌లో 1వ తరగతి నుంచి ఇంటర్ వరకు చదువుతున్న పిల్లల తల్లులు. పిల్లలకు కనీసం 75% హాజరు ఉండాలి.",
+   "benefits": "ప్రతి విద్యార్థికి ఏటా రూ.15,000 తల్లి బ్యాంకు ఖాతాలో జమ అవుతుంది."
+  },
+  "documents": [
+   "Ration card",
+   "Child's school record",
+   "Mother's Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "gj-vahali-dikri",
+  "name": "Vahli Dikri Yojana (Gujarat)",
+  "level": "State",
+  "state": "Gujarat",
+  "category": "Women & Child",
+  "lang": "gu",
+  "url": "https://www.gujaratindia.gov.in",
+  "rules": {
+   "gender": "female",
+   "max_age": 18,
+   "max_income": 200000
+  },
+  "text": {
+   "overview": "વહાલી દીકરી યોજના: ગુજરાતમાં દીકરીના જન્મ પછી તબક્કાવાર નાણાકીય સહાય આપતી રાજ્ય સરકારની યોજના.",
+   "eligibility": "૨ ઓગસ્ટ ૨૦૧૯ પછી જન્મેલી પરિવારની પ્રથમ બે દીકરીઓ. પરિવારની વાર્ષિક આવક ₹૨ લાખ સુધી હોવી જોઈએ.",
+   "benefits": "ધોરણ ૧માં પ્રવેશ સમયે ₹૪,૦૦૦, ધોરણ ૯માં ₹૬,૦૦૦ અને ૧૮ વર્ષની ઉંમરે ₹૧ લાખની સહાય."
+  },
+  "documents": [
+   "Girl's birth certificate",
+   "Parents' Aadhaar",
+   "Income certificate",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "mp-ladli-behna",
+  "name": "Ladli Behna Yojana (Madhya Pradesh)",
+  "level": "State",
+  "state": "Madhya Pradesh",
+  "category": "Women & Child",
+  "lang": "hi",
+  "url": "https://www.mp.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 21,
+   "max_age": 60,
+   "max_income": 250000
+  },
+  "text": {
+   "overview": "लाडली बहना योजना: मध्य प्रदेश की पात्र महिलाओं को हर महीने आर्थिक सहायता देने वाली राज्य सरकार की योजना।",
+   "eligibility": "मध्य प्रदेश की स्थायी निवासी विवाहित महिलाएं, आयु 21 से 60 वर्ष, परिवार की वार्षिक आय ₹2.5 लाख से कम। आयकर दाता परिवार पात्र नहीं।",
+   "benefits": "हर महीने ₹1,250 सीधे बैंक खाते में।"
+  },
+  "documents": [
+   "Samagra ID",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "jh-maiyan-samman",
+  "name": "Mukhyamantri Maiyan Samman Yojana (Jharkhand)",
+  "level": "State",
+  "state": "Jharkhand",
+  "category": "Women & Child",
+  "lang": "hi",
+  "url": "https://www.jharkhand.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 18,
+   "max_age": 50
+  },
+  "text": {
+   "overview": "मुख्यमंत्री मईयां सम्मान योजना: झारखंड की महिलाओं को हर महीने आर्थिक सहायता देने की योजना।",
+   "eligibility": "झारखंड की स्थायी निवासी महिलाएं, आयु 18 से 50 वर्ष। आयकर दाता और सरकारी नौकरी वाले परिवार की महिलाएं पात्र नहीं।",
+   "benefits": "हर महीने ₹2,500 सीधे लाभार्थी के बैंक खाते में।"
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account",
+   "Residence proof"
+  ]
+ },
+ {
+  "id": "od-subhadra",
+  "name": "Subhadra Yojana (Odisha)",
+  "level": "State",
+  "state": "Odisha",
+  "category": "Women & Child",
+  "lang": "en",
+  "url": "https://www.odisha.gov.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 21,
+   "max_age": 60
+  },
+  "text": {
+   "overview": "Odisha scheme that gives yearly cash assistance to women to support their needs and economic independence.",
+   "eligibility": "Women of Odisha aged 21 to 60 years, covered under the National Food Security Act or the state food security scheme. Government employees and income tax payers are not eligible.",
+   "benefits": "₹10,000 per year in two instalments of ₹5,000, paid directly into the woman's bank account."
+  },
+  "documents": [
+   "Aadhaar",
+   "Ration card",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ignwps",
+  "name": "Indira Gandhi National Widow Pension",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://nsap.nic.in",
+  "rules": {
+   "gender": "female",
+   "min_age": 40
+  },
+  "text": {
+   "overview": "Monthly pension for widows from poor households under the National Social Assistance Programme.",
+   "eligibility": "Widows aged 40 to 79 years belonging to a below-poverty-line household.",
+   "benefits": "Monthly pension of about ₹300 from the Centre (₹500 from age 80), usually topped up by the state."
+  },
+  "documents": [
+   "Husband's death certificate",
+   "Aadhaar",
+   "BPL card",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "igndps",
+  "name": "Indira Gandhi National Disability Pension",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Disability",
+  "lang": "en",
+  "url": "https://nsap.nic.in",
+  "rules": {
+   "min_age": 18
+  },
+  "text": {
+   "overview": "Monthly pension for persons with severe or multiple disabilities from poor households.",
+   "eligibility": "Persons aged 18 to 79 with 80% or more disability, belonging to a below-poverty-line household.",
+   "benefits": "Monthly pension of about ₹300 from the Centre (₹500 from age 80), usually topped up by the state."
+  },
+  "documents": [
+   "Disability certificate",
+   "Aadhaar",
+   "BPL card",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "nfbs",
+  "name": "National Family Benefit Scheme",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://nsap.nic.in",
+  "rules": {},
+  "text": {
+   "overview": "One-time cash help to a poor family when its main earning member dies.",
+   "eligibility": "Below-poverty-line households whose primary breadwinner, aged 18 to 59, has died.",
+   "benefits": "Lump-sum assistance of ₹20,000 to the surviving head of the household."
+  },
+  "documents": [
+   "Death certificate",
+   "BPL card",
+   "Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pmegp",
+  "name": "PM Employment Generation Programme (PMEGP)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Business & Finance",
+  "lang": "en",
+  "url": "https://www.kviconline.gov.in",
+  "rules": {
+   "min_age": 18
+  },
+  "text": {
+   "overview": "Credit-linked subsidy for setting up new micro enterprises in manufacturing or services, in rural and urban areas.",
+   "eligibility": "Individuals above 18 years. For projects above ₹10 lakh in manufacturing or ₹5 lakh in services, the applicant must have passed class 8. Only new units.",
+   "benefits": "Margin money subsidy of 15% to 35% of the project cost (higher for rural areas, SC/ST, women and other special categories), on projects up to ₹50 lakh in manufacturing and ₹20 lakh in services."
+  },
+  "documents": [
+   "Aadhaar",
+   "Project report",
+   "Education certificate",
+   "Caste certificate if applicable"
+  ]
+ },
+ {
+  "id": "eshram",
+  "name": "e-Shram Card (Unorganised Workers Registration)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Employment & Skills",
+  "lang": "en",
+  "url": "https://eshram.gov.in",
+  "rules": {
+   "min_age": 16,
+   "max_age": 59
+  },
+  "text": {
+   "overview": "National registration of unorganised workers such as construction workers, domestic workers, gig workers, farm labourers and street vendors.",
+   "eligibility": "Unorganised workers aged 16 to 59 who are not members of EPFO or ESIC and do not pay income tax.",
+   "benefits": "A Universal Account Number (UAN) card, access to social security schemes, and accident insurance cover of ₹2 lakh for death or permanent disability."
+  },
+  "documents": [
+   "Aadhaar",
+   "Mobile number linked to Aadhaar",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "jan-aushadhi",
+  "name": "PM Bhartiya Janaushadhi Pariyojana (Cheap Generic Medicines)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Health",
+  "lang": "en",
+  "url": "https://janaushadhi.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Quality generic medicines sold at much lower prices through Jan Aushadhi Kendras across the country.",
+   "eligibility": "Anyone can buy medicines at a Jan Aushadhi Kendra. No card or registration is needed.",
+   "benefits": "Generic medicines that cost about 50% to 90% less than branded ones, plus low-cost sanitary pads."
+  },
+  "documents": [
+   "Doctor's prescription"
+  ]
+ },
+ {
+  "id": "pmmsy",
+  "name": "PM Matsya Sampada Yojana (Fisheries)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Agriculture",
+  "lang": "en",
+  "url": "https://pmmsy.dof.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Support for fishers and fish farmers to build ponds, buy boats and nets, set up cold storage and improve fish farming.",
+   "eligibility": "Fishers, fish farmers, fish workers, self-help groups, fisheries cooperatives and entrepreneurs in the fisheries sector.",
+   "benefits": "Financial assistance of 40% of the project cost for general beneficiaries and 60% for SC, ST and women beneficiaries."
+  },
+  "documents": [
+   "Aadhaar",
+   "Project proposal",
+   "Land or lease papers",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "naps",
+  "name": "National Apprenticeship Promotion Scheme (NAPS)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Employment & Skills",
+  "lang": "en",
+  "url": "https://www.apprenticeshipindia.gov.in",
+  "rules": {
+   "min_age": 14
+  },
+  "text": {
+   "overview": "On-the-job apprenticeship training in companies, with a monthly stipend, for youth after school, ITI, diploma or degree.",
+   "eligibility": "Youth aged 14 and above who have completed the minimum education for the trade, registered on the apprenticeship portal.",
+   "benefits": "Monthly stipend paid by the company, of which the government shares 25%, up to ₹1,500 a month, plus an apprenticeship certificate."
+  },
+  "documents": [
+   "Aadhaar",
+   "Education certificates",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "ddu-gky",
+  "name": "Deen Dayal Upadhyaya Grameen Kaushalya Yojana (DDU-GKY)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Employment & Skills",
+  "lang": "en",
+  "url": "https://ddugky.gov.in",
+  "rules": {
+   "min_age": 15,
+   "max_age": 35
+  },
+  "text": {
+   "overview": "Free placement-linked skill training for rural youth from poor families, often residential, with jobs after training.",
+   "eligibility": "Rural youth aged 15 to 35 years from poor households. The upper age is 45 for women, SC/ST and persons with disabilities.",
+   "benefits": "Free training, food and stay during residential courses, uniform and study material, and placement in a job with a minimum salary."
+  },
+  "documents": [
+   "Aadhaar",
+   "BPL card or job card",
+   "Education certificate"
+  ]
+ },
+ {
+  "id": "pre-matric-sc",
+  "name": "Pre-Matric Scholarship for SC Students",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Education",
+  "lang": "en",
+  "url": "https://scholarships.gov.in",
+  "rules": {
+   "social": [
+    "SC"
+   ],
+   "max_income": 250000
+  },
+  "text": {
+   "overview": "Scholarship for Scheduled Caste students in classes 9 and 10 so that they do not drop out of school.",
+   "eligibility": "Scheduled Caste students studying in class 9 or 10, with a family income of up to ₹2.5 lakh a year.",
+   "benefits": "Yearly scholarship for day scholars and hostellers, paid into the student's bank account."
+  },
+  "documents": [
+   "Caste certificate",
+   "Income certificate",
+   "School certificate",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "nmmss",
+  "name": "National Means-cum-Merit Scholarship (NMMSS)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Education",
+  "lang": "en",
+  "url": "https://scholarships.gov.in",
+  "rules": {
+   "max_income": 350000
+  },
+  "text": {
+   "overview": "Merit scholarship for bright students from low-income families to continue school after class 8.",
+   "eligibility": "Students who pass the state NMMS exam in class 8 and study in a government or aided school, with family income up to ₹3.5 lakh a year.",
+   "benefits": "₹12,000 a year from class 9 to class 12."
+  },
+  "documents": [
+   "NMMS exam result",
+   "Income certificate",
+   "School certificate",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "pm-yasasvi",
+  "name": "PM YASASVI Scholarship (OBC, EBC, DNT Students)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Education",
+  "lang": "en",
+  "url": "https://scholarships.gov.in",
+  "rules": {
+   "max_income": 250000
+  },
+  "text": {
+   "overview": "Pre-matric and post-matric scholarships for students from Other Backward Classes, Economically Backward Classes and De-notified Tribes.",
+   "eligibility": "OBC, EBC and DNT students with family income up to ₹2.5 lakh a year.",
+   "benefits": "Scholarship for school and college studies, paid directly into the student's bank account."
+  },
+  "documents": [
+   "Caste certificate",
+   "Income certificate",
+   "Marksheet",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "sbm-g",
+  "name": "Swachh Bharat Mission (Gramin) – Toilet Incentive",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Housing & Utilities",
+  "lang": "en",
+  "url": "https://swachhbharatmission.ddws.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Money to rural households to build a toilet at home and end open defecation.",
+   "eligibility": "Rural households without a toilet: BPL families, SC/ST families, small and marginal farmers, landless labourers, women-headed households and persons with disabilities.",
+   "benefits": "Incentive of ₹12,000 to build an individual household toilet."
+  },
+  "documents": [
+   "Aadhaar",
+   "Bank account",
+   "Photo of toilet after construction"
+  ]
+ },
+ {
+  "id": "pmay-u",
+  "name": "PM Awas Yojana – Urban 2.0 (City Housing)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Housing & Utilities",
+  "lang": "en",
+  "url": "https://pmay-urban.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Help for poor and middle-income families in towns and cities to build, buy or rent a pucca house.",
+   "eligibility": "Urban families from EWS, LIG and MIG groups who do not own a pucca house anywhere in India. EWS means annual income up to ₹3 lakh.",
+   "benefits": "Assistance of up to ₹2.5 lakh per house for construction or purchase, and interest subsidy on home loans."
+  },
+  "documents": [
+   "Aadhaar",
+   "Income certificate",
+   "Property or land documents",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "aay",
+  "name": "Antyodaya Anna Yojana (AAY)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Food Security",
+  "lang": "en",
+  "url": "https://dfpd.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "Ration for the poorest of the poor families so that they get enough food every month.",
+   "eligibility": "The poorest households identified by the state, such as landless labourers, widows, old people without support and primitive tribal groups.",
+   "benefits": "35 kg of foodgrain per family per month, free of cost, through the ration shop."
+  },
+  "documents": [
+   "AAY ration card",
+   "Aadhaar"
+  ]
+ },
+ {
+  "id": "pm-vidyalaxmi",
+  "name": "PM Vidyalaxmi (Education Loan)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Education",
+  "lang": "en",
+  "url": "https://pmvidyalaxmi.co.in",
+  "rules": {},
+  "text": {
+   "overview": "Collateral-free education loans for students who get admission into top higher education institutions.",
+   "eligibility": "Students admitted to quality higher education institutions. Interest subvention is for families with income up to ₹8 lakh a year.",
+   "benefits": "Education loan without collateral or guarantor for full fees, with 3% interest subvention on loans up to ₹10 lakh for eligible students."
+  },
+  "documents": [
+   "Admission letter",
+   "Aadhaar",
+   "Income certificate",
+   "Fee structure"
+  ]
+ },
+ {
+  "id": "nps-vatsalya",
+  "name": "NPS Vatsalya (Pension Account for Children)",
+  "level": "Central",
+  "state": "ALL",
+  "category": "Pension",
+  "lang": "en",
+  "url": "https://npstrust.org.in",
+  "rules": {
+   "max_age": 18
+  },
+  "text": {
+   "overview": "Pension savings account that parents open for their child, which turns into a regular pension account at 18.",
+   "eligibility": "Any Indian child below 18 years. The account is opened and run by a parent or guardian.",
+   "benefits": "Long-term market-linked savings with a minimum contribution of ₹1,000 a year, and partial withdrawal for education or illness."
+  },
+  "documents": [
+   "Child's birth certificate",
+   "Parent's Aadhaar and PAN",
+   "Bank account"
+  ]
+ },
+ {
+  "id": "kl-kasp",
+  "name": "Karunya Arogya Suraksha Padhathi (Kerala)",
+  "level": "State",
+  "state": "Kerala",
+  "category": "Health",
+  "lang": "ml",
+  "url": "https://sha.kerala.gov.in",
+  "rules": {},
+  "text": {
+   "overview": "കാരുണ്യ ആരോഗ്യ സുരക്ഷാ പദ്ധതി: കേരളത്തിലെ അർഹരായ കുടുംബങ്ങൾക്ക് സൗജന്യ ആശുപത്രി ചികിത്സ നൽകുന്ന ആരോഗ്യ ഇൻഷുറൻസ് പദ്ധതി.",
+   "eligibility": "കേരളത്തിലെ ദരിദ്രരും ദുർബലരുമായ കുടുംബങ്ങൾ, ആയുഷ്മാൻ ഭാരത് പട്ടികയിലും സംസ്ഥാന പട്ടികയിലും ഉള്ളവർ.",
+   "benefits": "എംപാനൽ ചെയ്ത ആശുപത്രികളിൽ ഒരു കുടുംബത്തിന് പ്രതിവർഷം ₹5 ലക്ഷം വരെ പണരഹിത ചികിത്സ."
+  },
+  "documents": [
+   "Ration card",
+   "Aadhaar",
+   "KASP card"
+  ]
+ }
+]

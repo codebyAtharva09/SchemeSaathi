@@ -1,0 +1,143 @@
+"""Retrieval evaluation. Run from src/: python evaluate.py  (uses cached vectors; no API needed after build_index.py)
+
+Two query sets:
+  dev      evaluation/queries.json (+ out_of_scope.json): written first; used to choose the instruction and the threshold.
+  held-out evaluation/heldout_queries.json (+ heldout_out_of_scope.json): written later, harder (situations, not scheme
+           names), more languages, never used to choose anything.
+Hit@k = a correct scheme is in the top k.  Recall@5 = share of the correct schemes in the top 5.
+MRR = mean of 1/rank of the first correct scheme.  Cross-lingual = query language differs from the scheme's language.
+"""
+import json
+import time
+from collections import defaultdict
+from pathlib import Path
+
+import numpy as np
+
+import embed_client as E
+import search as S
+
+ROOT = Path(__file__).parent
+EV = ROOT.parent / "evaluation"
+KS = (1, 3, 5)
+
+
+def load(name):
+    return json.loads((EV / f"{name}.json").read_text("utf-8"))
+
+
+DEV, HELD = load("queries"), load("heldout_queries")
+OOS_DEV, OOS_HELD = load("out_of_scope"), load("heldout_out_of_scope")
+SCRIPT = {"hinglish": "hi", "te-roman": "te", "bn-roman": "bn"}
+
+
+def is_cross(it):
+    return SCRIPT.get(it["lang"], it["lang"]) not in {S.BY_ID[s]["lang"] for s in it["rel"]}
+
+
+def run(qs, mode="dense", dims=None, instruction="default"):
+    rows = []
+    for it in qs:
+        ranked, _ = S.rank(it["q"], mode, dims, instruction)
+        ids = [s for s, _, _ in ranked]
+        ranks = [ids.index(s) + 1 for s in it["rel"]]
+        first = min(ranks)
+        rows.append({"q": it["q"], "lang": it["lang"], "rel": it["rel"], "first_rank": first, "top3": ids[:3],
+                     "top_score": ranked[0][1], "cross": is_cross(it),
+                     "recall@5": sum(r <= 5 for r in ranks) / len(ranks),
+                     **{f"hit@{k}": first <= k for k in KS}, "rr": 1 / first})
+    return rows
+
+
+def agg(rs):
+    if not rs:
+        return None
+    n = len(rs)
+    return {"n": n, "MRR": sum(r["rr"] for r in rs) / n, "recall@5": sum(r["recall@5"] for r in rs) / n,
+            **{f"hit@{k}": sum(r[f"hit@{k}"] for r in rs) / n for k in KS}}
+
+
+HDR = "| {} | Queries | Hit@1 | Hit@3 | Recall@5 | MRR |\n|---|---|---|---|---|---|"
+
+
+def line(name, a):
+    if not a:
+        return f"| {name} | 0 | – | – | – | – |"
+    return f"| {name} | {a['n']} | {a['hit@1']:.2f} | {a['hit@3']:.2f} | {a['recall@5']:.2f} | {a['MRR']:.2f} |"
+
+
+def cached(qs, instr="default"):
+    return all(E.is_cached(q["q"], "query", instr) for q in qs)
+
+
+def top1(qs):
+    return [S.rank(q["q"], "dense")[0][0][1] for q in qs]
+
+
+def main():
+    out = {}
+    nlang = len({q["lang"] for q in DEV + HELD})
+    md = [f"Corpus: {len(S.SCHEMES)} schemes ({sum(s['level'] == 'State' for s in S.SCHEMES)} state schemes written only in their own language), "
+          f"{len(S.CHUNKS)} chunks. Queries: {len(DEV)} dev + {len(HELD)} held-out in {nlang} languages/scripts, "
+          f"plus {len(OOS_DEV)} + {len(OOS_HELD)} off-topic queries.", ""]
+    if not (cached(DEV) and cached(HELD)):
+        md.append("_Param 2 vectors missing: run `python build_index.py` with the API key first._")
+        (EV / "results.md").write_text("\n".join(md), "utf-8"); print("\n".join(md)); return
+
+    md += ["### 1. Keyword search vs Param 2 Embedding", "", HDR.format("Method / query set")]
+    for qname, qs in (("held-out", HELD), ("dev", DEV)):
+        for name, m in (("BM25 keywords (no model)", "bm25"), ("**Param 2 Embedding**", "dense"), ("Hybrid Param 2 + BM25", "hybrid")):
+            rows = run(qs, m)
+            out[f"{qname}:{m}"] = {"all": agg(rows), "cross": agg([r for r in rows if r["cross"]])}
+            md += [line(f"{name} — {qname}, all", agg(rows)),
+                   line(f"{name} — {qname}, cross-lingual only", agg([r for r in rows if r["cross"]]))]
+
+    held_rows = run(HELD)
+    dev_rows = run(DEV)
+    groups = defaultdict(list)
+    for r in held_rows + dev_rows:
+        groups[r["lang"]].append(r)
+    md += ["", "### 2. Param 2 Embedding by query language (dev + held-out)", "", HDR.format("Query language")]
+    md += [line(k, agg(v)) for k, v in sorted(groups.items())]
+
+    md += ["", "### 3. Smaller vectors (Matryoshka; first N numbers of the same 2048-d vector)", "",
+           "| Dimensions | Index size | Held-out Hit@1 | Held-out Hit@3 | Held-out MRR |", "|---|---|---|---|---|"]
+    for d in (2048, 1024, 512, 256):
+        a = agg(run(HELD, dims=d)); out[f"dims{d}"] = a
+        md.append(f"| {d} | {len(S.CHUNKS) * d * 4 / 1024:.0f} KB | {a['hit@1']:.2f} | {a['hit@3']:.2f} | {a['MRR']:.2f} |")
+
+    md += ["", "### 4. Query instruction (chosen on dev)", "", "| Instruction | Dev Hit@1 | Dev MRR | Held-out Hit@1 | Held-out MRR |", "|---|---|---|---|---|"]
+    for name, ins in ((f"Ours: “{E.QUERY_INSTRUCTION}”", "default"), (f"Generic: “{E.GENERIC_INSTRUCTION}”", E.GENERIC_INSTRUCTION), ("None", None)):
+        if cached(DEV, ins) and cached(HELD, ins):
+            a, b = agg(run(DEV, instruction=ins)), agg(run(HELD, instruction=ins))
+            md.append(f"| {name} | {a['hit@1']:.2f} | {a['MRR']:.2f} | {b['hit@1']:.2f} | {b['MRR']:.2f} |")
+
+    if cached(OOS_DEV) and cached(OOS_HELD):
+        din, dout = [r["top_score"] for r in dev_rows], top1(OOS_DEV)
+        thr = (min(din) + max(dout)) / 2 if min(din) > max(dout) else float(np.median(din + dout))
+        S.CONFIG_FILE.write_text(json.dumps({"dense_threshold": thr}), "utf-8")
+        hin, hout = [r["top_score"] for r in held_rows], top1(OOS_HELD)
+        md += ["", "### 5. “No matching scheme” guard (a similarity threshold, no model)", "",
+               f"Threshold {thr:.3f} = midpoint between the lowest real dev query ({min(din):.3f}) and the highest off-topic dev query ({max(dout):.3f}).",
+               "", "| Set | Off-topic correctly refused | Real queries wrongly refused |", "|---|---|---|",
+               f"| Dev (used to set it) | {sum(s < thr for s in dout)}/{len(dout)} | {sum(s < thr for s in din)}/{len(din)} |",
+               f"| **Held-out** | **{sum(s < thr for s in hout)}/{len(hout)}** | **{sum(s < thr for s in hin)}/{len(hin)}** |"]
+        wrong = [(q["q"], s) for q, s in zip(OOS_HELD, hout) if s >= thr] + [(r["q"], r["top_score"]) for r in held_rows if r["top_score"] < thr]
+        md += [f"- Misjudged: “{q}” (top score {s:.3f})" for q, s in wrong]
+
+    t = time.perf_counter()
+    for _ in range(200):
+        S.rank(HELD[0]["q"], "dense")
+    md += ["", f"Search time once the query is embedded: {(time.perf_counter() - t) / 200 * 1000:.2f} ms per query (laptop CPU, NumPy)."]
+
+    fails = [r for r in held_rows + dev_rows if r["first_rank"] > 1]
+    md += ["", f"### 6. Every query where the top result was not a correct scheme ({len(fails)})", ""]
+    md += [f"- `{r['lang']}` “{r['q']}” → expected {r['rel']}; correct at rank {r['first_rank']}; top 3: {r['top3']}" for r in fails] or ["None."]
+    md += ["", "Per-query outputs (top 3 for every query, both sets): `evaluation/results.json`."]
+    (EV / "results.md").write_text("\n".join(md), "utf-8")
+    (EV / "results.json").write_text(json.dumps({"summary": out, "dev": dev_rows, "heldout": held_rows}, ensure_ascii=False, indent=1), "utf-8")
+    print("done")
+
+
+if __name__ == "__main__":
+    main()

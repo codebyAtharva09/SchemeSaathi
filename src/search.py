@@ -1,0 +1,171 @@
+"""Scheme search: Param 2 Embedding (dense), a keyword BM25 baseline (no model), and their fusion.
+Eligibility filtering is plain Python rules. The only model call is embed_client.embed_texts."""
+import json
+import math
+import re
+from collections import Counter
+from pathlib import Path
+
+import numpy as np
+
+import embed_client as E
+
+ROOT = Path(__file__).parent
+SCHEMES = json.loads((ROOT / "data" / "schemes.json").read_text("utf-8"))
+BY_ID = {s["id"]: s for s in SCHEMES}
+INDEX_FILE = ROOT / "cache" / "index.npz"
+CONFIG_FILE = ROOT / "cache" / "config.json"
+CHUNK_KINDS = ["overview", "eligibility", "benefits"]
+DEFAULT_MODE = "dense"
+
+
+def chunk_list():
+    return [{"scheme": s["id"], "kind": k, "text": f'{s["name"]}. {s["text"][k]}'}
+            for s in SCHEMES for k in CHUNK_KINDS]
+
+
+CHUNKS = chunk_list()
+
+
+# ---------- dense (Param 2 Embedding) ----------
+def build_index():
+    vecs = E.embed_texts([c["text"] for c in CHUNKS], kind="doc")
+    np.savez_compressed(INDEX_FILE, vecs=vecs)
+    return len(CHUNKS)
+
+
+_vecs = None
+
+
+def doc_vecs(dims=None):
+    global _vecs
+    if _vecs is None:
+        _vecs = np.load(INDEX_FILE)["vecs"]
+        assert len(_vecs) == len(CHUNKS), "index is stale: run python build_index.py"
+    v = _vecs[:, :dims] if dims else _vecs
+    return v / (np.linalg.norm(v, axis=1, keepdims=True) + 1e-12)
+
+
+def dense_chunk_scores(query, dims=None, instruction="default", qvec=None):
+    if qvec is None:
+        qvec = E.embed_texts([query], kind="query", instruction=instruction, dims=dims)[0]
+    return doc_vecs(dims) @ qvec
+
+
+# ---------- BM25 keyword baseline (no model) ----------
+_TOK = re.compile(r"\w+", re.UNICODE)
+
+
+def tokenize(t):
+    return [w for w in _TOK.findall(t.lower()) if len(w) > 1]
+
+
+class BM25:
+    def __init__(self, docs, k1=1.5, b=0.75):
+        self.docs = [Counter(tokenize(d)) for d in docs]
+        self.len = [sum(d.values()) for d in self.docs]
+        self.avg = sum(self.len) / len(self.len)
+        df = Counter(w for d in self.docs for w in d)
+        n = len(docs)
+        self.idf = {w: math.log(1 + (n - f + 0.5) / (f + 0.5)) for w, f in df.items()}
+        self.k1, self.b = k1, b
+
+    def scores(self, q):
+        qt = tokenize(q)
+        out = np.zeros(len(self.docs), dtype=np.float32)
+        for i, (d, L) in enumerate(zip(self.docs, self.len)):
+            s = 0.0
+            for w in qt:
+                f = d.get(w)
+                if f:
+                    s += self.idf[w] * f * (self.k1 + 1) / (f + self.k1 * (1 - self.b + self.b * L / self.avg))
+            out[i] = s
+        return out
+
+
+_bm25 = BM25([c["text"] for c in CHUNKS])
+
+
+# ---------- scheme-level ranking ----------
+def _best_per_scheme(chunk_scores):
+    best = {}
+    for sc, c in zip(chunk_scores, CHUNKS):
+        if c["scheme"] not in best or sc > best[c["scheme"]][0]:
+            best[c["scheme"]] = (float(sc), c["kind"])
+    return best
+
+
+def rank(query, mode=DEFAULT_MODE, dims=None, instruction="default", qvec=None):
+    """Return [(scheme_id, score, matched_kind)] best first, plus the mode actually used."""
+    if mode in ("dense", "hybrid"):
+        try:
+            dense = _best_per_scheme(dense_chunk_scores(query, dims, instruction, qvec))
+        except E.EmbeddingUnavailable:
+            dense, mode = None, "bm25-fallback"
+    bm = _best_per_scheme(_bm25.scores(query))
+    if mode == "dense":
+        best = dense
+    elif mode == "hybrid":   # reciprocal rank fusion, k=60
+        rd = {s: i for i, (s, _) in enumerate(sorted(dense.items(), key=lambda kv: -kv[1][0]))}
+        rb = {s: i for i, (s, _) in enumerate(sorted(bm.items(), key=lambda kv: -kv[1][0]))}
+        best = {s: (1 / (60 + rd[s]) + 1 / (60 + rb[s]), dense[s][1]) for s in dense}
+    else:
+        best = bm
+    ordered = sorted(best.items(), key=lambda kv: -kv[1][0])
+    return [(s, sc, k) for s, (sc, k) in ordered], mode
+
+
+def eligible(s, profile):
+    """(ok, reasons). Unknown profile fields never exclude a scheme."""
+    r, why = s.get("rules", {}), []
+    st = profile.get("state")
+    if st and s["state"] not in ("ALL", st):
+        why.append(f'only for {s["state"]}')
+    g = profile.get("gender")
+    if g and r.get("gender") and r["gender"] != g:
+        why.append(f'for {r["gender"]} applicants')
+    a = profile.get("age")
+    if a is not None:
+        if r.get("min_age") is not None and a < r["min_age"]:
+            why.append(f'minimum age {r["min_age"]}')
+        if r.get("max_age") is not None and a > r["max_age"]:
+            why.append(f'maximum age {r["max_age"]}')
+    inc = profile.get("income")
+    if inc is not None and r.get("max_income") is not None and inc > r["max_income"]:
+        why.append(f'income limit ₹{r["max_income"]:,}')
+    soc = profile.get("social")
+    if soc and r.get("social") and soc not in r["social"]:
+        why.append("for " + "/".join(r["social"]) + " only")
+    return (not why, why)
+
+
+def config():
+    return json.loads(CONFIG_FILE.read_text("utf-8")) if CONFIG_FILE.exists() else {}
+
+
+def search(query, profile=None, top_k=5, hide_ineligible=True, mode=DEFAULT_MODE, dims=None):
+    profile = profile or {}
+    ranked, used = rank(query, mode, dims)
+    results = []
+    for sid, sc, kind in ranked:
+        s = BY_ID[sid]
+        ok, why = eligible(s, profile)
+        if hide_ineligible and not ok:
+            continue
+        results.append({"scheme": s, "score": sc, "matched_section": kind,
+                        "matched_text": s["text"][kind], "eligible": ok, "why_not": why})
+        if len(results) >= top_k:
+            break
+    top = ranked[0][1] if ranked else 0.0
+    thr = config().get("dense_threshold")
+    confident = True if (used != "dense" or thr is None) else top >= thr
+    return {"results": results, "mode": used, "confident": confident, "top_score": top}
+
+
+def similar_schemes(scheme_id, top_k=3):
+    """Nearest schemes by stored overview vectors (no API call)."""
+    v = doc_vecs()
+    idx = {c["scheme"]: i for i, c in enumerate(CHUNKS) if c["kind"] == "overview"}
+    q = v[idx[scheme_id]]
+    sims = sorted(((float(v[i] @ q), sid) for sid, i in idx.items() if sid != scheme_id), reverse=True)
+    return [(BY_ID[sid], sim) for sim, sid in sims[:top_k]]
