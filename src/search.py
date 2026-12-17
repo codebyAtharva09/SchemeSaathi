@@ -185,6 +185,24 @@ def eligible(s, profile):
     return (not why, why)
 
 
+def eligibility_checks(s, profile):
+    """[(label, passed)] for each rule the scheme has AND the user answered. Plain comparisons, no model."""
+    r, out = s.get("rules", {}), []
+    if profile.get("state") and s["state"] != "ALL":
+        out.append((f"lives in {s['state']}", profile["state"] == s["state"]))
+    if profile.get("gender") and r.get("gender"):
+        out.append((f"{r['gender']}", profile["gender"] == r["gender"]))
+    a = profile.get("age")
+    if a is not None and (r.get("min_age") is not None or r.get("max_age") is not None):
+        lo, hi = r.get("min_age", 0), r.get("max_age", 200)
+        out.append((f"age {lo}–{hi}" if hi < 200 else f"age {lo}+", lo <= a <= hi))
+    if profile.get("income") is not None and r.get("max_income"):
+        out.append((f"income ≤ ₹{r['max_income']:,}", profile["income"] <= r["max_income"]))
+    if profile.get("social") and r.get("social"):
+        out.append(("/".join(r["social"]), profile["social"] in r["social"]))
+    return out
+
+
 def config():
     return json.loads(CONFIG_FILE.read_text("utf-8")) if CONFIG_FILE.exists() else {}
 

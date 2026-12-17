@@ -106,6 +106,9 @@ with tab_search:
                 if out["mode"] == "dense":
                     c2.metric("Similarity", f"{r['score']:.2f}")
                 st.caption(("Source: myScheme data (CC-BY-4.0)  |  " if s.get("source") else "") + "  |  ".join([s["level"] + (f" · {s['state']}" if s["state"] != "ALL" else ""), s["category"], f"Written in: {LANGS.get(s['lang'], s['lang'])}"]))
+                checks = S.eligibility_checks(s, profile)
+                if checks:
+                    st.markdown("**Your eligibility:** " + " · ".join(("✅ " if ok else "❌ ") + label for label, ok in checks))
                 if not r["eligible"]:
                     st.warning("You may not qualify: " + ", ".join(r["why_not"]))
                 st.markdown(f"**{T['get']}:** {short(s['text']['benefits'])}")
