@@ -80,6 +80,7 @@ cd src
 python prepare_dataset.py       # only if you re-download data/raw/Schemes.csv (already done: data/myscheme.json)
 python build_index.py           # embeds schemes and test queries (needs the API; vectors are already in src/cache/)
 python update_index.py          # after new data: re-embeds only new or changed schemes
+cd .. && python -m pytest -q tests   # 11 offline tests: search, rules, eligibility, guard, fallback, labels
 python evaluate.py              # writes evaluation/results.md and results.json
 streamlit run app.py            # opens the app in the browser
 ```
