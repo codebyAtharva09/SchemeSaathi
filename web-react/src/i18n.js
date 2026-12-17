@@ -218,4 +218,10 @@ export const TEXT = {
 
 // Pages the jury reads (the "How it works" tab) fall back to English strings for Hindi.
 import { UI } from "./ui.js";
-export const t = (lang) => ({ ...TEXT.en, ...UI.en, ...TEXT[lang], ...UI[lang] });
+import { TR } from "./translations/index.js";
+import { build, EN_BUILT } from "./translations/build.js";
+const BUILT = Object.fromEntries(Object.entries(TR).map(([c, f]) => [c, build(f)]));
+// English base, then the older hand-written Hindi (if Hindi), then the checked-in translation of the chosen language. Anything a language
+// does not have falls back to English, never to another language.
+export const t = (code) => ({ ...TEXT.en, ...UI.en, ...EN_BUILT, ...(code === "hi" ? { ...TEXT.hi, ...UI.hi } : {}), ...(BUILT[code] || {}) });
+export const hasUI = (code) => code === "en" || !!TR[code];

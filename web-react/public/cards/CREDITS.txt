@@ -1,0 +1,13 @@
+Card pictures: stand-in photos, chosen by topic (not photos of the schemes themselves). All are CC0 / public domain.
+Each was resized and cropped to 640x260.
+
+agri.jpg     Golden wheat field in Ballia, Uttar Pradesh. WordPress Photo Directory, CC0.        https://pd.w.org/2025/08/94868902cd42b5356.76260588-2048x1152.jpg
+health.jpg   Stethoscope with iphone. Flickr, CC0.                                               https://live.staticflickr.com/4349/36782688981_d9a5985382_b.jpg
+money.jpg    Five Indian currency coins. WordPress Photo Directory, CC0.                          https://pd.w.org/2025/06/8006856fef3362808.22694790-2048x1536.jpg
+edu.jpg      Sketchbook and pencils. rawpixel, CC0 (found through Openverse).
+village.jpg  Lebura village, Gaya. Wikimedia Commons, CC0.                                        https://commons.wikimedia.org/wiki/File:Lebura_village,_gaya.jpg
+weave.jpg    Traditional ikat style of weaving machine. Wikimedia Commons, CC0.                   https://commons.wikimedia.org/wiki/File:Traditional_ikat_style_of_weaving_machine.jpg
+sew.jpg      A close-up view of an Elna sewing machine needle. Wikimedia Commons, CC0.            https://commons.wikimedia.org/wiki/File:A_close-up_view_of_an_Elna_sewing_machine_needle.jpg
+rice.jpg     Mushqbudji rice grains close-up. Wikimedia Commons, CC0.                             https://commons.wikimedia.org/wiki/File:Mushqbudji_rice_grains_close-up.jpg
+
+Which picture goes on which card is decided by the scheme's category (src/components/ResultsBand.jsx, PIC).

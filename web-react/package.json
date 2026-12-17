@@ -7,7 +7,7 @@
     "dev": "vite",
     "build": "vite build",
     "preview": "vite preview",
-    "test": "node --test src/logic.test.js"
+    "test": "node --test src/logic.test.js src/translations/check.test.js"
   },
   "dependencies": {
     "@fontsource/libre-baskerville": "^5.3.1",

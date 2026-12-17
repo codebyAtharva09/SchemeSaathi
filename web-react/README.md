@@ -48,6 +48,14 @@ cd .. && python server/app.py        # http://127.0.0.1:8000
 - Hosted as plain files (Netlify, GitHub Pages) there is no server: `/api/health` fails and the page shows the 260 saved questions only.
 - `npm run dev` proxies `/api` to port 8000, so run the server in a second terminal.
 
+## Languages
+
+The language menu lists only the languages whose page text really changes: **English plus 10 languages:** Hindi, Marathi, Bengali, Tamil, Telugu, Kannada, Malayalam, Gujarati, Punjabi, Odia (`src/translations/`). Translated: the header, search box, results, "Do I qualify?" form, scheme detail, WhatsApp text and footer links. **Still English in every language:** the "why it exists" story, the examples band, and the Evidence section for the jury (it describes model calls, so it stays exactly as written).
+
+The other 12 scheduled languages (Assamese, Bodo, Dogri, Kashmiri, Konkani, Maithili, Manipuri, Nepali, Sanskrit, Santali, Sindhi, Urdu) are not in the menu because their page text is not translated yet. Wrong text about benefits can mislead people, so we did not fill them in with guesses. You can still type a question in any of them: Param 2 Embedding reads it.
+
+How the text was made, for the README model-call rule: the translations are fixed strings in the source, written at build time with an AI coding assistant. **No model translates anything while the product runs**, and the only model call is still Param 2 Embedding. **No native speaker has reviewed these 10 drafts yet.** Each translated page says so in its own language and tells the person to confirm on the official website. `TRANSLATION_REVIEW.md` (English next to each language, one row per string) is made for reviewers; regenerate it with `node scripts/review.mjs`. `npm test` checks that every language has all keys, keeps the `{n}` `{a}` `{b}` `{x}` placeholders, and is written in its own script. It cannot check that the meaning is right.
+
 ## Production notes
 
 - Static build, about 206 kB JS (65 kB gzip) and 37 kB CSS, plus the bundled font files. No third-party requests.

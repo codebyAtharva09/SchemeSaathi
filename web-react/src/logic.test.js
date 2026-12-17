@@ -73,3 +73,17 @@ test("evaluation code wins over detection; same-language logic", () => {
   assert.equal(sameLanguage("Hindi / Marathi", "Marathi"), true);
   assert.equal(sameLanguage("Kannada", "English"), false);
 });
+
+import { LANGUAGES, matchesLanguage } from "./languages.js";
+test("22 scheduled languages plus English, each once", () => {
+  assert.equal(LANGUAGES.length, 23);
+  assert.equal(new Set(LANGUAGES.map((l) => l.code)).size, 23);
+});
+test("saved questions are matched to a language by its code or script, never guessed", () => {
+  assert.equal(matchesLanguage({ lang: "hi", q: "x" }, "hi"), true);
+  assert.equal(matchesLanguage({ lang: "en-kcc", q: "x" }, "en"), true);
+  assert.equal(matchesLanguage({ lang: "", q: "ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ" }, "kn"), true);
+  assert.equal(matchesLanguage({ lang: "", q: "मछली पालन" }, "ne"), false);   // Devanagari is not assumed to be Nepali
+  assert.equal(matchesLanguage({ lang: "hinglish", q: "ghar mein toilet" }, "hi"), false);
+  assert.equal(matchesLanguage({ lang: "bn-roman", q: "ami" }, "bn"), false);
+});

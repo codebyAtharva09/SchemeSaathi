@@ -7,17 +7,17 @@ export function checks(r, p, lang = "en") {
   const ru = r.rules || {};
   const inr = (n) => n.toLocaleString("en-IN");
   if (p.state && r.state !== "ALL")
-    out.push({ ok: r.state === p.state, label: (hi ? "राज्य: " : "State: ") + r.state, why: `only for ${r.state}` });
+    out.push({ ok: r.state === p.state, label: (hi ? "राज्य: " : "State: ") + r.state, why: `only for ${r.state}`, k: "state", v: r.state });
   if (ru.gender && p.gender)
-    out.push({ ok: ru.gender.toLowerCase() === p.gender.toLowerCase(), label: (hi ? "लिंग: " : "Gender: ") + ru.gender, why: `for ${ru.gender} applicants` });
+    out.push({ ok: ru.gender.toLowerCase() === p.gender.toLowerCase(), label: (hi ? "लिंग: " : "Gender: ") + ru.gender, why: `for ${ru.gender} applicants`, k: "gender", v: ru.gender.toLowerCase() });
   if (p.age != null && ru.min_age != null)
-    out.push({ ok: p.age >= ru.min_age, label: (hi ? "न्यूनतम उम्र " : "Min age ") + ru.min_age, why: `minimum age ${ru.min_age}` });
+    out.push({ ok: p.age >= ru.min_age, label: (hi ? "न्यूनतम उम्र " : "Min age ") + ru.min_age, why: `minimum age ${ru.min_age}`, k: "min", v: ru.min_age });
   if (p.age != null && ru.max_age != null)
-    out.push({ ok: p.age <= ru.max_age, label: (hi ? "अधिकतम उम्र " : "Max age ") + ru.max_age, why: `maximum age ${ru.max_age}` });
+    out.push({ ok: p.age <= ru.max_age, label: (hi ? "अधिकतम उम्र " : "Max age ") + ru.max_age, why: `maximum age ${ru.max_age}`, k: "max", v: ru.max_age });
   if (p.income != null && ru.max_income != null)
-    out.push({ ok: p.income <= ru.max_income, label: (hi ? "आय सीमा ₹" : "Income limit ₹") + inr(ru.max_income), why: `income limit ₹${inr(ru.max_income)}` });
+    out.push({ ok: p.income <= ru.max_income, label: (hi ? "आय सीमा ₹" : "Income limit ₹") + inr(ru.max_income), why: `income limit ₹${inr(ru.max_income)}`, k: "income", v: inr(ru.max_income) });
   if (ru.social && p.social)
-    out.push({ ok: ru.social.includes(p.social), label: (hi ? "वर्ग: " : "Category: ") + ru.social.join("/"), why: "for " + ru.social.join("/") + " only" });
+    out.push({ ok: ru.social.includes(p.social), label: (hi ? "वर्ग: " : "Category: ") + ru.social.join("/"), why: "for " + ru.social.join("/") + " only", k: "social", v: ru.social.join("/") });
   return out;
 }
 
@@ -51,12 +51,16 @@ export function statesOf(items) {
 export function verdict(cs) {
   if (!cs.length) return { kind: "unknown", reasons: [] };
   const bad = cs.filter((c) => !c.ok);
-  return bad.length ? { kind: "maybe-not", reasons: bad.map((b) => b.why) } : { kind: "likely", reasons: [] };
+  return bad.length ? { kind: "maybe-not", reasons: bad.map((b) => b.why), bad } : { kind: "likely", reasons: [], bad: [] };
 }
 
 // Text for "Send on WhatsApp": scheme name, what to bring, official link. Built in the browser; nothing is stored.
-export function shareText(r, lang = "en") {
+export function shareText(r, lang = "en", T = null) {
   const hi = lang === "hi";
+  if (T && T.shBring) {
+    const docs = (r.documents || []).slice(0, 6).map((d) => "• " + d).join("\n");
+    return [r.name, docs ? T.shBring + "\n" + docs : "", r.url ? T.shOfficial + " " + r.url : "", T.shFrom].filter(Boolean).join("\n\n");
+  }
   const docs = (r.documents || []).slice(0, 6).map((d) => "• " + d).join("\n");
   return [r.name, docs ? (hi ? "साथ ले जाएँ:\n" : "Bring:\n") + docs : "", r.url ? (hi ? "आधिकारिक वेबसाइट: " : "Official website: ") + r.url : "", hi ? "स्कीम साथी से" : "From Scheme Saathi"]
     .filter(Boolean)
@@ -67,3 +71,10 @@ export const whatsappUrl = (text) => "https://wa.me/?text=" + encodeURIComponent
 // Language codes used in the data → names shown to the person.
 export const LANG_NAMES = { en: "English", hi: "Hindi", mr: "Marathi", ta: "Tamil", te: "Telugu", bn: "Bengali", gu: "Gujarati", kn: "Kannada", ml: "Malayalam", pa: "Punjabi", or: "Odia", as: "Assamese", ur: "Urdu" };
 export const langName = (c) => LANG_NAMES[c] || c;
+
+// The reasons a scheme may not fit, written in the page language (templates live in src/translations, {x} is the value).
+export function reasonText(T, b) {
+  const g = b.k === "gender" ? (b.v === "female" ? T.rGenderF : b.v === "male" ? T.rGenderM : null) : null;
+  const tpl = { state: T.rState, min: T.rMin, max: T.rMax, income: T.rIncome, social: T.rSocial }[b.k];
+  return g || (tpl ? tpl.replace("{x}", b.v) : b.why);
+}

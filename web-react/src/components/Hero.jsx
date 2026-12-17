@@ -1,13 +1,19 @@
 import { useMemo } from "react";
 import Icon from "./Icon.jsx";
 import { filterItems } from "../logic.js";
+import { langByCode, matchesLanguage } from "../languages.js";
+import { hasUI } from "../i18n.js";
 
 const LIVE_URL = import.meta.env.VITE_LIVE_APP_URL || "";
 const shadow = "[text-shadow:0_2px_12px_rgba(0,0,0,0.75),0_1px_3px_rgba(0,0,0,0.85)]";
 
-export default function Hero({ T, items, draft, setDraft, onPick, live, onAsk, busy, askErr }) {
+export default function Hero({ T, choice, items, draft, setDraft, onPick, live, onAsk, busy, askErr }) {
   const typed = useMemo(() => (draft.trim() ? filterItems(items, { text: draft }).slice(0, 6) : []), [items, draft]);
   const examples = useMemo(() => items.filter((i) => i.src === "example"), [items]);
+  // the "saved questions" menu follows the chosen language: only questions really written in it
+  const L = langByCode(choice);
+  const inLang = useMemo(() => (choice === "en" ? examples : items.filter((i) => matchesLanguage(i, choice))), [items, examples, choice]);
+  const note = !L || choice === "en" ? "" : hasUI(choice) ? T.trNote : inLang.length ? T.langNoteSome(L.en, inLang.length) : T.langNoteNone(L.en);
   const empty = !draft.trim();
   const none = !empty && typed.length === 0 && !live;   // with the server running, any question can be searched
   const submit = (e) => {
@@ -72,15 +78,16 @@ export default function Hero({ T, items, draft, setDraft, onPick, live, onAsk, b
             </p>
           )}
 
+          {note && <p className="font-body text-body-md text-on-navy shadow-text max-w-3xl" role="status">{note}</p>}
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
             <p id="askhelp" className="font-body text-body-md text-on-navy shadow-text">{T.askHelp}</p>
-            {examples.length > 0 && (
+            {inLang.length > 0 && (
               <div className="flex items-center gap-2">
                 <label htmlFor="saved" className="font-label text-label-sm text-on-navy shadow-text">{T.savedLabel}</label>
                 <select id="saved" value="" onChange={(e) => { const i = items.find((x) => x.q === e.target.value); if (i) onPick(i); }}
                   className="min-h-[44px] max-w-[240px] rounded-input border border-on-navy/30 bg-navy-deep text-on-navy font-body text-label-lg px-3 py-1.5 focus:ring-4 focus:ring-amber focus:border-on-navy/30">
                   <option value="">{T.savedPh}</option>
-                  {examples.map((i) => <option key={i.q} value={i.q}>{i.label}</option>)}
+                  {inLang.map((i) => <option key={i.q} value={i.q} lang={choice}>{i.label || i.q}</option>)}
                 </select>
               </div>
             )}

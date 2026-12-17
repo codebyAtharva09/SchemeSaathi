@@ -1,8 +1,13 @@
 import Icon from "./Icon.jsx";
+import { LANGUAGES } from "../languages.js";
+import { hasUI } from "../i18n.js";
+
+// only languages whose page text really changes are offered
+const MENU = LANGUAGES.filter((l) => hasUI(l.code));
 
 const LINKS = [["home", "#top"], ["find", "#results"], ["examples", "#examples"], ["how", "#evidence"], ["contact", "#team"]];
 
-export default function Header({ T, lang, setLang, active }) {
+export default function Header({ T, choice, setChoice, active }) {
   return (
     <>
       <a className="sr-only focus:not-sr-only focus:fixed focus:left-2 focus:top-2 focus:z-50 focus:bg-amber focus:text-on-amber focus:px-4 focus:py-2 focus:rounded-button font-label text-label-lg" href="#main">{T.skip}</a>
@@ -11,16 +16,12 @@ export default function Header({ T, lang, setLang, active }) {
       <div className="bg-light-surface text-navy border-b border-light-outline-variant">
         <div className="max-w-7xl mx-auto px-4 md:px-6 py-1.5 flex items-center justify-between gap-3">
           <p className="font-body text-[13px] leading-5 font-normal tracking-normal text-navy">{T.topNote}</p>
-          <div className="flex items-center gap-1 shrink-0" role="group" aria-label="Language">
-            {[["en", "English"], ["hi", "हिन्दी"]].map(([code, label], i) => (
-              <span key={code} className="flex items-center gap-1">
-                {i > 0 && <span className="text-light-outline" aria-hidden="true">|</span>}
-                <button type="button" lang={code} aria-pressed={lang === code} onClick={() => setLang(code)}
-                  className={"font-label text-[13px] font-semibold tracking-normal px-2 py-1 rounded-button ring-focus cursor-pointer " + (lang === code ? "text-navy underline underline-offset-4" : "text-light-on-surface-variant hover:text-navy")}>
-                  {label}
-                </button>
-              </span>
-            ))}
+          <div className="flex items-center gap-2 shrink-0">
+            <label htmlFor="langsel" className="sr-only">{T.langLabel}</label>
+            <select id="langsel" value={choice} onChange={(e) => setChoice(e.target.value)}
+              className="min-h-[36px] max-w-[190px] rounded-input border border-light-outline-variant bg-light-surface text-navy font-body text-[13px] font-semibold py-1 pl-2 pr-8 focus:ring-4 focus:ring-amber focus:border-light-outline">
+              {MENU.map((l) => <option key={l.code} value={l.code} lang={l.code}>{l.native}{l.native !== l.en ? " · " + l.en : ""}</option>)}
+            </select>
           </div>
         </div>
       </div>

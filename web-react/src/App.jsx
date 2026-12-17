@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useState } from "react";
-import { t } from "./i18n.js";
+import { t, hasUI } from "./i18n.js";
 import { statesOf } from "./logic.js";
 import { health, searchLive } from "./api.js";
 import Header from "./components/Header.jsx";
@@ -16,7 +16,8 @@ const fromHash = () => { try { return decodeURIComponent((location.hash.match(/#
 export default function App() {
   const [data, setData] = useState(null);
   const [err, setErr] = useState(false);
-  const [lang, setLang] = useState("en");
+  const [choice, setChoice] = useState("en");   // one of the 22 scheduled languages or English
+  const lang = choice === "hi" ? "hi" : "en";  // legacy flag for the few strings that are not in src/translations
   const [item, setItem] = useState(null);
   const [form, setForm] = useState(EMPTY);
   const [draft, setDraft] = useState("");
@@ -24,10 +25,10 @@ export default function App() {
   const [backend, setBackend] = useState(null);   // the Python server, when the page is served by it
   const [busy, setBusy] = useState(false);
   const [askErr, setAskErr] = useState("");
-  const T = t(lang);
+  const T = t(choice);
 
   useEffect(() => { fetch("data.json").then((r) => { if (!r.ok) throw 0; return r.json(); }).then(setData).catch(() => setErr(true)); }, []);
-  useEffect(() => { document.documentElement.lang = lang; }, [lang]);
+  useEffect(() => { document.documentElement.lang = hasUI(choice) ? choice : "en"; }, [choice]);
   useEffect(() => { health().then(setBackend); }, []);
 
   const items = useMemo(() => data?.items ?? [], [data]);
@@ -70,9 +71,9 @@ export default function App() {
 
   return (
     <>
-      <Header T={T} lang={lang} setLang={setLang} active={active} />
+      <Header T={T} choice={choice} setChoice={setChoice} active={active} />
       <main id="top">
-        <Hero T={T} items={items} draft={draft} setDraft={setDraft} onPick={pick} live={!!backend} onAsk={askLive} busy={busy} askErr={askErr} />
+        <Hero T={T} choice={choice} items={items} draft={draft} setDraft={setDraft} onPick={pick} live={!!backend} onAsk={askLive} busy={busy} askErr={askErr} />
         <ResultsBand T={T} lang={lang} item={item} form={form} setForm={setForm} states={states} count={data?.schemes} loading={!data && !err} error={err} />
         {data && (
           <>

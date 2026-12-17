@@ -1,10 +1,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import Icon from "./Icon.jsx";
 import LangFlow from "./LangFlow.jsx";
-import { checks, toProfile, verdict, shareText, whatsappUrl } from "../logic.js";
+import { checks, toProfile, verdict, shareText, whatsappUrl, reasonText } from "../logic.js";
 
 const cut = (s, n) => (s.length <= n ? s : s.slice(0, n).replace(/\s+\S*$/, "") + "…");
 const GRADS = ["from-royal-blue to-navy", "from-teal-accent to-navy", "from-purple-accent to-navy", "from-orange-accent to-navy-deep", "from-royal-blue to-navy-deep"];
+// A picture for the top of each card, by scheme category. Stand-in photos (CC0 / public domain, see public/cards/CREDITS.txt), not photos of the schemes.
+const PIC = [[/agri/i, "agri"], [/health|disab/i, "health"], [/bank|financ|business|insur|pension/i, "money"], [/educ|scien|sport/i, "edu"],
+  [/women|child/i, "weave"], [/skill|employ/i, "sew"], [/food/i, "rice"]];
+// different crops so cards that share a picture do not look identical
+const CROPS = ["15% 50%", "85% 30%", "50% 85%", "30% 10%", "75% 70%"];
+const picFor = (cat) => (PIC.find(([re]) => re.test(cat || "")) || [0, "village"])[1];
 const tag = (T, r) => (r.level === "Central" ? T.central : T.stateTag) + (r.state && r.state !== "ALL" ? " · " + r.state : "");
 
 /* ---------- "Do I qualify?" strip: optional answers, checked in the browser, never sent anywhere ---------- */
@@ -84,7 +90,7 @@ function Detail({ T, lang, item, j, onClose }) {
           )}
           {v.kind === "maybe-not" && (
             <div className="bg-caution-red-bg text-caution-red rounded-card p-4 flex items-start gap-3"><span className="shrink-0 mt-0.5"><Icon name="warning" size={22} /></span>
-              <p className="font-body text-body-md"><b>{T.verdict["maybe-not"].title}:</b> {v.reasons.join(", ")}.</p></div>
+              <p className="font-body text-body-md"><b>{T.verdict["maybe-not"].title}:</b> {v.bad.map((b) => reasonText(T, b)).join(", ")}.</p></div>
           )}
           {v.kind === "unknown" && <p className="bg-light-surface-variant rounded-card p-4 font-body text-body-md"><b>{T.verdict.unknown.title}</b> {T.verdict.unknown.note}</p>}
 
@@ -112,7 +118,7 @@ function Detail({ T, lang, item, j, onClose }) {
           )}
           <div className="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3 pt-4 border-t border-light-outline-variant">
             {r.url && <a className="min-h-[48px] sm:min-h-[44px] px-5 py-2.5 rounded-button bg-warm-red hover:bg-warm-red-hover text-on-navy font-label text-label-lg inline-flex items-center justify-center gap-2 ring-focus" href={r.url} target="_blank" rel="noopener noreferrer">{T.official} →</a>}
-            <a className="min-h-[48px] sm:min-h-[44px] px-5 py-2.5 rounded-button bg-qualify-green text-on-navy font-label text-label-lg inline-flex items-center justify-center gap-2 ring-focus" href={whatsappUrl(shareText(r, lang))} target="_blank" rel="noopener noreferrer"><Icon name="share" size={18} /> {T.whatsapp}</a>
+            <a className="min-h-[48px] sm:min-h-[44px] px-5 py-2.5 rounded-button bg-qualify-green text-on-navy font-label text-label-lg inline-flex items-center justify-center gap-2 ring-focus" href={whatsappUrl(shareText(r, lang, T))} target="_blank" rel="noopener noreferrer"><Icon name="share" size={18} /> {T.whatsapp}</a>
           </div>
         </div>
       </div>
@@ -200,12 +206,15 @@ export default function ResultsBand({ T, lang, item, form, setForm, states, coun
                 <li key={r.id} className="flex">
                   <article className="bg-light-surface rounded-card shadow-lg border border-light-outline-variant/60 overflow-hidden flex flex-col justify-between w-full">
                     <div>
-                      <div className={"bg-gradient-to-br p-3 md:p-4 text-on-navy flex items-start justify-between gap-2 min-h-[64px] md:min-h-[92px] " + GRADS[i % GRADS.length]}>
-                        <div className="flex flex-wrap gap-1.5 min-w-0">
+                      <div className="relative overflow-hidden bg-navy text-on-navy p-3 md:p-4 flex items-start justify-between gap-2 min-h-[96px] md:min-h-[128px]">
+                        <img src={"cards/" + picFor(r.category) + ".jpg"} alt="" loading="lazy" width="640" height="260" className="absolute inset-0 w-full h-full object-cover scale-150" style={{ objectPosition: CROPS[i % CROPS.length] }} onError={(e) => e.currentTarget.remove()} />
+                        <div className={"absolute inset-0 bg-gradient-to-br opacity-35 " + GRADS[i % GRADS.length]} aria-hidden="true" />
+                        <div className="absolute inset-x-0 top-0 h-3/5 bg-gradient-to-b from-navy/55 to-transparent" aria-hidden="true" />
+                        <div className="relative flex flex-wrap gap-1.5 min-w-0">
                           <span className="max-w-full truncate px-2 py-0.5 rounded-full bg-navy-deep/50 font-label text-label-sm" title={tag(T, r)}>{tag(T, r)}</span>
                           {r.category && <span className="hidden md:inline max-w-full truncate px-2 py-0.5 rounded-full bg-navy-deep/50 font-label text-label-sm" title={r.category}>{r.category}</span>}
                         </div>
-                        <span className="font-headline text-headline-md md:text-headline-lg text-on-navy" aria-hidden="true">{i + 1}</span>
+                        <span className="relative font-headline text-headline-md md:text-headline-lg text-on-navy [text-shadow:0_2px_8px_rgba(0,0,0,0.8)]" aria-hidden="true">{i + 1}</span>
                       </div>
                       <div className="p-3 md:p-4 flex flex-col gap-2 md:gap-2.5">
                         <div className="flex flex-wrap items-center justify-between gap-1">
