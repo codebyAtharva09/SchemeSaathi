@@ -7,3 +7,4 @@ TEAMMATE.md
 build2048.py
 tune_priors.py
 *.log
+src/cache/index.prev.npy

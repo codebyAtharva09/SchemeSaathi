@@ -14,7 +14,9 @@ csv.field_size_limit(10**8)
 DUPLICATES = {"pm-kisan", "pmfby", "kcc", "pmkmdy", "ab-pmjay", "pmmvy", "jsy1", "pmuy", "pmay-g", "pmsgmb", "pmmy", "sui",
               "pm-svanidhi", "pmv", "pmjdy", "apy", "pm-sym", "pmjjby", "pmsby", "mgnrega", "pm-gkay", "day-nrlm", "mmlby",
               "lbs-wb", "wbkanyashree", "vdy", "cmlby", "subhadra", "ignwps", "nfbs", "pmegp", "pmbjp", "pmmsy", "naps",
-              "ddugku", "nmmss", "pmvs", "npsvs", "pmay-u", "sadppfaa", "pmkvy-stt"}
+              "ddugku", "nmmss", "pmvs", "npsvs", "pmay-u", "sadppfaa", "pmkvy-stt",
+              # same schemes under another spelling, found by comparing names and vectors
+              "gls", "jmmsy", "pmsfss", "pre-sc", "pm-poshan", "igndps", "nsap-ignoaps", "pmis"}
 
 
 def clean(t, limit=None):
