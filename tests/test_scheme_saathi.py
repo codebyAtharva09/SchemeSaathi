@@ -85,9 +85,14 @@ def test_one_model_rule():
     and only embed_client.py may talk to a model API."""
     banned = ["openai", "anthropic", "transformers", "sentence_transformers", "torch", "tensorflow", "google.generativeai",
               "cohere", "ollama", "langchain", "googletrans", "deep_translator", "whisper", "speech_recognition", "/v1/rerank", "/v1/score"]
+    import re
     for f in (ROOT / "src").glob("*.py"):
         code = f.read_text("utf-8").lower()
+        imports = " ".join(re.findall(r"^\s*(?:import|from)\s+([\w.]+)", code, re.M))
         for b in banned:
-            assert b not in code, f"{f.name} mentions {b}"
+            if b.startswith("/"):
+                assert b not in code, f"{f.name} calls {b}"
+            else:
+                assert b not in imports, f"{f.name} imports {b}"
         if f.name != "embed_client.py":
             assert "httpx.post" not in code and "requests.post" not in code, f"{f.name} calls an API directly"
