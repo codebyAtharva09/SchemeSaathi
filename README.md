@@ -21,8 +21,10 @@ People who need welfare schemes most and are least able to find them: farmers, w
 **Languages tested:** English, Hindi, Hinglish (Roman script), Marathi, Gujarati, Bengali (and romanised Bengali), Tamil, Telugu (and romanised Telugu), Kannada, Malayalam, Punjabi, Odia.
 
 ## How it works
-1. **Data.** 62 schemes (48 central, 14 state) in `src/data/schemes.json`. Each state scheme is stored **only in its own state's language** (Tamil Nadu in Tamil, Karnataka in Kannada, West Bengal in Bengali, Maharashtra in Marathi, Kerala in Malayalam, and so on), as many official state documents are. Central schemes are in English or Hindi.
-2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 186 sections are embedded once **without an instruction**, as the model card says for documents.
+1. **Data: 4,714 central and state schemes from 36 states and UTs.**
+   - 4,652 come from a public dataset of myScheme.gov.in records ([smartduketech/indian-government-schemes-2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025), CC-BY-4.0), cleaned by `src/prepare_dataset.py` (plain text cleaning, no model). Its parsed eligibility fields (age, gender, caste, income, state) feed our eligibility check.
+   - 62 we wrote ourselves (`src/data/schemes.json`). Each of their 14 state schemes is stored **only in its own state's language** (Tamil Nadu in Tamil, Karnataka in Kannada, West Bengal in Bengali, Maharashtra in Marathi, Kerala in Malayalam…), as many official state documents are. Where the dataset had the same scheme, we kept ours and dropped the duplicate (41 rows).
+2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 14,142 sections are embedded once **without an instruction**, as the model card says for documents, and stored as 1,024 numbers each (our test showed 1,024 scores the same as 2,048, at half the memory).
 3. **Query.** The user's text is embedded **with a task instruction**, `Retrieve government welfare schemes that match the citizen's described need`, and compared with every section by dot product. A scheme scores by its best section, and that section is shown as "why it matched".
 4. **"No matching scheme".** If even the best match is below a similarity threshold, the app says so instead of showing an unrelated scheme.
 5. **Eligibility.** Optional state, gender, age, income and social category are checked against rules stored with each scheme (plain Python). Schemes you clearly don't qualify for are hidden, or flagged with the reason. A missing answer never hides a scheme.
@@ -34,7 +36,7 @@ All calls are `POST https://api-3cf4b59f.bharatgen.com/v1/embeddings` with `"mod
 
 | # | Called from | Text embedded | `instruction` field | When |
 |---|---|---|---|---|
-| 1 | `search.build_index()`, run by `src/build_index.py` | 186 scheme sections (62 schemes × 3) | none | once |
+| 1 | `search.build_index()`, run by `src/build_index.py` | 14,142 scheme sections (4,714 schemes × 3) | none | once |
 | 2 | `search.rank()`, used by `src/app.py` | the user's query | `Retrieve government welfare schemes that match the citizen's described need` | once per new query, then cached |
 | 3 | `src/build_index.py` | 6 example queries, 84 test queries, 18 off-topic queries | ours; for the test queries also the model card's generic one and none (instruction comparison) | once |
 
@@ -47,6 +49,7 @@ Not model calls, all plain Python in [src/search.py](src/search.py): dot product
 pip install -r requirements.txt
 copy .env.example .env          # set EMBED_API_URL and BHARATGEN_API_KEY
 cd src
+python prepare_dataset.py       # only if you re-download data/raw/Schemes.csv (already done: data/myscheme.json)
 python build_index.py           # embeds schemes and test queries (needs the API; vectors are already in src/cache/)
 python evaluate.py              # writes evaluation/results.md and results.json
 streamlit run app.py            # opens the app in the browser
@@ -69,11 +72,12 @@ What we found:
 - **The 3 held-out misses** all have the correct scheme at rank 2, behind a close neighbour (Kerala's health scheme before Ayushman Bharat for a 72-year-old; Tamil Nadu's girl-student scheme before the national merit scholarship). Telling the app your state fixes the first.
 
 ## Limitations (honest)
-- 62 schemes is a prototype corpus; the national catalogue has more than 1,000. The method does not change with size, the data entry does.
+- The dataset's eligibility fields were parsed automatically by its authors, so a filter can occasionally hide a scheme you qualify for; the app says why it hid something and lets you turn hiding off.
+- Dataset texts are in English; only our 62 hand-written entries are in regional languages.
 - Scheme summaries were written by our team from public government information and link to official sites. Amounts change: always check the official site.
 - Both query sets were written by our team. Held-out queries were written after the settings were fixed, but they are still not real users' words. Several languages have 1–2 queries.
 - Eligibility rules cover only state, gender, age, income and social category; the rest is shown as text.
 - No personal data is stored or sent anywhere except the query text to the embedding API.
 
 ## Credits
-Param 2 Embedding by BharatGen ([model card](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B)). Scheme information from official government portals linked in each entry, with myScheme.gov.in as the reference. Libraries: Streamlit, NumPy, httpx, python-dotenv.
+Param 2 Embedding by BharatGen ([model card](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B)). Scheme records: [Indian Government Schemes 2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025) by SmartDuke Technologies, CC-BY-4.0, built from myScheme.gov.in (National e-Governance Division). Our 62 hand-written entries link to their official portals. Libraries: Streamlit, NumPy, httpx, python-dotenv.

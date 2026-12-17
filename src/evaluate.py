@@ -28,6 +28,13 @@ def load(name):
 
 DEV, HELD = load("queries"), load("heldout_queries")
 OOS_DEV, OOS_HELD = load("out_of_scope"), load("heldout_out_of_scope")
+EQUIV = {k: v for k, v in load("equivalents").items() if not k.startswith("_")}
+
+
+def accepted(rel):
+    return list(dict.fromkeys(rel + [e for r in rel for e in EQUIV.get(r, []) if e in S.BY_ID]))
+
+
 SCRIPT = {"hinglish": "hi", "te-roman": "te", "bn-roman": "bn"}
 
 
@@ -41,7 +48,7 @@ def run(qs, mode="dense", dims=None, instruction="default"):
         ranked, _ = S.rank(it["q"], mode, dims, instruction)
         ids = [s for s, _, _ in ranked]
         ranks = [ids.index(s) + 1 for s in it["rel"]]
-        first = min(ranks)
+        first = min(ids.index(s) + 1 for s in accepted(it["rel"]))
         rows.append({"q": it["q"], "lang": it["lang"], "rel": it["rel"], "first_rank": first, "top3": ids[:3],
                      "top_score": ranked[0][1], "cross": is_cross(it),
                      "recall@5": sum(r <= 5 for r in ranks) / len(ranks),
@@ -78,7 +85,7 @@ def main():
     out = {}
     nlang = len({q["lang"] for q in DEV + HELD})
     md = [f"Corpus: {len(S.SCHEMES)} schemes ({sum(s['level'] == 'State' for s in S.SCHEMES)} state schemes written only in their own language), "
-          f"{len(S.CHUNKS)} chunks. Queries: {len(DEV)} dev + {len(HELD)} held-out in {nlang} languages/scripts, "
+          f"{len(S.CHUNKS)} chunks ({len(S.CURATED)} written by us, {len(S.SCHEMES) - len(S.CURATED)} from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: {len(DEV)} dev + {len(HELD)} held-out in {nlang} languages/scripts, "
           f"plus {len(OOS_DEV)} + {len(OOS_HELD)} off-topic queries.", ""]
     if not (cached(DEV) and cached(HELD)):
         md.append("_Param 2 vectors missing: run `python build_index.py` with the API key first._")
@@ -100,11 +107,11 @@ def main():
     md += ["", "### 2. Param 2 Embedding by query language (dev + held-out)", "", HDR.format("Query language")]
     md += [line(k, agg(v)) for k, v in sorted(groups.items())]
 
-    md += ["", "### 3. Smaller vectors (Matryoshka; first N numbers of the same 2048-d vector)", "",
+    md += ["", "### 3. Smaller vectors (Matryoshka; first N numbers of the same vector). The product stores 1024.", "",
            "| Dimensions | Index size | Held-out Hit@1 | Held-out Hit@3 | Held-out MRR |", "|---|---|---|---|---|"]
-    for d in (2048, 1024, 512, 256):
+    for d in (1024, 512, 256):
         a = agg(run(HELD, dims=d)); out[f"dims{d}"] = a
-        md.append(f"| {d} | {len(S.CHUNKS) * d * 4 / 1024:.0f} KB | {a['hit@1']:.2f} | {a['hit@3']:.2f} | {a['MRR']:.2f} |")
+        md.append(f"| {d} | {len(S.CHUNKS) * d * 2 / 1024 / 1024:.1f} MB | {a['hit@1']:.2f} | {a['hit@3']:.2f} | {a['MRR']:.2f} |")
 
     md += ["", "### 4. Query instruction (chosen on dev)", "", "| Instruction | Dev Hit@1 | Dev MRR | Held-out Hit@1 | Held-out MRR |", "|---|---|---|---|---|"]
     for name, ins in ((f"Ours: “{E.QUERY_INSTRUCTION}”", "default"), (f"Generic: “{E.GENERIC_INSTRUCTION}”", E.GENERIC_INSTRUCTION), ("None", None)):

@@ -1,0 +1,17 @@
+{
+ "_note": "Rows from the myScheme dataset that are the same scheme as one of our hand-written entries (a newer phase, or the same national scheme as run by one state). A query is also counted correct if one of these comes first. Nothing else is counted.",
+ "pmuy": ["ms-pmuy2"],
+ "pmkvy": ["ms-pmkvy-rpl", "ms-pmkvy-sp"],
+ "sbm-g": ["ms-sbm-g-i", "ms-sbm-g-ii"],
+ "pm-yasasvi": ["ms-pm-yasasvipmsobcebcdnts", "ms-pmyasasvipmsobcebcdnts", "ms-pm-yasasvitcceobcebcdnts", "ms-pm-yasasvitcseobcebcdnts"],
+ "pmay-g": ["ms-pmayguk"],
+ "pmay-u": ["ms-ihccblcuk", "ms-ahcppmay"],
+ "ignoaps": ["ms-ignoaps-sikkim", "ms-ignoapstn", "ms-ignoapsjak", "ms-igoapsm", "ms-ignoapsp"],
+ "ignwps": ["ms-ignwps-sikkim"],
+ "nfbs": ["ms-nfbsguj", "ms-nfbs-sikkim", "ms-nfbsup"],
+ "pmmsy": ["ms-pmmsyuk"],
+ "ddu-gky": ["ms-himayat"],
+ "pm-kusum": ["ms-pm-kusumuk"],
+ "nps-vatsalya": [],
+ "kcc": []
+}
