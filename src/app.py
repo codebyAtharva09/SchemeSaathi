@@ -49,41 +49,74 @@ profile = {"state": None if state == "Any" else ("__other__" if state.startswith
            "gender": {"Female": "female", "Male": "male"}.get(gender), "age": age, "income": income,
            "social": None if social == "Any" else social}
 
-examples = json.loads((ROOT / "data" / "examples.json").read_text("utf-8"))
-st.session_state.setdefault("query", "")
-st.write(f"**{T['examples']}:**")
-cols = st.columns(3)
-for i, e in enumerate(examples):
-    if cols[i % 3].button(e["label"], key=f"ex{i}", use_container_width=True):
-        st.session_state.query = e["q"]
-query = st.text_area(T["ask"], key="query", height=90, placeholder="मेरी बेटी की पढ़ाई के लिए योजना  ·  my mother is 65 and needs a pension  ·  விவசாயிகளுக்கு கடன்")
+tab_search, tab_eval, tab_calls = st.tabs(["🔎 Search", "📊 How well it works", "🧾 Model calls"])
+with tab_eval:
+    res = ROOT.parent / "evaluation" / "results.md"
+    st.markdown(res.read_text("utf-8") if res.exists() else "Run `python evaluate.py` first.")
+with tab_calls:
+    st.markdown(f"""**The only AI model in this product is Param 2 Embedding.** Every call goes through `embed_texts()` in `src/embed_client.py`:
+`POST {E.API_URL or "<EMBED_API_URL>"}` with `model = {E.MODEL}`.
 
-if query.strip():
-    q = query.strip()
-    if mode != "bm25" and not E.api_available() and not E.is_cached(q):
-        st.info("The Param 2 Embedding event API is offline, so this new query uses keyword search. The example queries above use stored Param 2 vectors.")
-    out = S.search(q, profile, top_k=top_k, hide_ineligible=hide, mode=mode, dims=None if dims == 2048 else dims)
-    if out["mode"] == "bm25-fallback":
-        st.caption("Search method: keyword fallback (Param 2 API unavailable for this new query).")
-    if not out["confident"]:
-        st.warning(T["none"])
-    elif not out["results"]:
-        st.warning("No schemes match these filters. Try turning off 'Hide schemes I don't qualify for'.")
-    for rank, r in enumerate(out["results"] if out["confident"] else [], 1):
-        s = r["scheme"]
-        with st.container(border=True):
-            c1, c2 = st.columns([6, 1])
-            c1.subheader(f"{rank}. {s['name']}")
-            if out["mode"] == "dense":
-                c2.metric("Similarity", f"{r['score']:.2f}")
-            st.caption("  |  ".join([s["level"] + (f" · {s['state']}" if s["state"] != "ALL" else ""), s["category"], f"Written in: {LANGS.get(s['lang'], s['lang'])}"]))
-            if not r["eligible"]:
-                st.warning("You may not qualify: " + ", ".join(r["why_not"]))
-            st.markdown(f"**{T['get']}:** {s['text']['benefits']}")
-            st.markdown(f"**{T['who']}:** {s['text']['eligibility']}")
-            st.markdown(f"**{T['docs']}:** {', '.join(s['documents'])}")
-            st.info(f"🔎 **{T['why']}** ({SECTION[r['matched_section']]}):\n\n> {r['matched_text']}")
-            st.caption(f"{T['also']}: " + " · ".join(x["name"] for x, _ in S.similar_schemes(s["id"], 3)))
-            st.link_button(T["official"], s["url"])
+| When | What is embedded | Instruction |
+|---|---|---|
+| Once, when the index is built | each scheme section (about / who can apply / what you get) | none |
+| Each new search | your query | `{E.QUERY_INSTRUCTION}` |
+
+No LLM, no other embedding model, no re-ranker, no translation or speech model. Similarity, keyword search, eligibility rules and the "no match" threshold are plain Python.""")
+    st.write("**Model calls made in this browser session:**", st.session_state.get("calls", 0))
+
+examples = json.loads((ROOT / "data" / "examples.json").read_text("utf-8"))
+if "query" not in st.session_state:
+    st.session_state.query = st.query_params.get("q", "")
+with tab_search:
+    st.write(f"**{T['examples']}:**")
+    cols = st.columns(3)
+    for i, e in enumerate(examples):
+        if cols[i % 3].button(e["label"], key=f"ex{i}", use_container_width=True):
+            st.session_state.query = e["q"]
+    query = st.text_area(T["ask"], key="query", height=90, placeholder="मेरी बेटी की पढ़ाई के लिए योजना  ·  my mother is 65 and needs a pension  ·  விவசாயிகளுக்கு கடன்")
+
+    if query.strip():
+        q = query.strip()
+        st.query_params["q"] = q
+        new_call = mode != "bm25" and E.api_available() and not E.is_cached(q)
+        if mode != "bm25" and not E.api_available() and not E.is_cached(q):
+            st.info("The Param 2 Embedding event API is offline, so this new query uses keyword search. The example queries above use stored Param 2 vectors.")
+        out = S.search(q, profile, top_k=top_k, hide_ineligible=hide, mode=mode, dims=None if dims == 2048 else dims)
+        if new_call and out["mode"] != "bm25-fallback":
+            st.session_state.calls = st.session_state.get("calls", 0) + 1
+        st.caption(("1 call to Param 2 Embedding for this search" if new_call else "0 model calls: this query's Param 2 vector was already stored")
+                   + f" · method: {out['mode']} · share this search: add ?q=… to the page address")
+        if out["mode"] == "bm25-fallback":
+            st.caption("Search method: keyword fallback (Param 2 API unavailable for this new query).")
+        if not out["confident"]:
+            st.warning(T["none"])
+        elif not out["results"]:
+            st.warning("No schemes match these filters. Try turning off 'Hide schemes I don't qualify for'.")
+        for rank, r in enumerate(out["results"] if out["confident"] else [], 1):
+            s = r["scheme"]
+            with st.container(border=True):
+                c1, c2 = st.columns([6, 1])
+                c1.subheader(f"{rank}. {s['name']}")
+                if out["mode"] == "dense":
+                    c2.metric("Similarity", f"{r['score']:.2f}")
+                st.caption("  |  ".join([s["level"] + (f" · {s['state']}" if s["state"] != "ALL" else ""), s["category"], f"Written in: {LANGS.get(s['lang'], s['lang'])}"]))
+                if not r["eligible"]:
+                    st.warning("You may not qualify: " + ", ".join(r["why_not"]))
+                st.markdown(f"**{T['get']}:** {s['text']['benefits']}")
+                st.markdown(f"**{T['who']}:** {s['text']['eligibility']}")
+                st.markdown(f"**{T['docs']}:** {', '.join(s['documents'])}")
+                st.info(f"🔎 **{T['why']}** ({SECTION[r['matched_section']]}):\n\n> {r['matched_text']}")
+                st.caption(f"{T['also']}: " + " · ".join(x["name"] for x, _ in S.similar_schemes(s["id"], 3)))
+                st.link_button(T["official"], s["url"])
+        if out["mode"] != "bm25" and out["confident"]:
+            with st.expander("Compare: what plain keyword search would show for the same words"):
+                kw = S.search(q, profile, top_k=top_k, hide_ineligible=hide, mode="bm25")["results"]
+                hits = [r for r in kw if r["score"] > 0]
+                if not hits:
+                    st.write("Keyword search finds **nothing**: your words do not appear in any scheme text (different language or script, or different words).")
+                for i, r in enumerate(hits, 1):
+                    st.write(f"{i}. {r['scheme']['name']}  (keyword score {r['score']:.1f})")
+
 st.divider()
 st.caption("A guide, not legal advice. Confirm amounts and eligibility on the official website before applying. Scheme text is shown exactly as written in its source language; nothing is machine-generated.")
