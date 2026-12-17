@@ -194,7 +194,8 @@ def rank(query, mode=DEFAULT_MODE, dims=None, instruction="default", qvec=None, 
             dense = _best_per_scheme(dense_chunk_scores(query, dims, instruction, qvec))
         except E.EmbeddingUnavailable:
             dense, mode = None, "bm25-fallback"
-    bm = _best_per_scheme(_bm25.scores(query))
+    # keyword scores are only needed for keyword, hybrid and fallback modes (skipping them saves ~80 ms per dense query)
+    bm = _best_per_scheme(_bm25.scores(query)) if mode != "dense" else None
     if mode == "dense":
         best = apply_priors(dense, query, profile_state) if priors else dense
     elif mode == "hybrid":   # reciprocal rank fusion, k=60
