@@ -41,6 +41,9 @@ for f, src in (("heldout_queries", "held-out"), ("queries", "dev"), ("catalogue_
     for it in json.load(open(EV / f"{f}.json", encoding="utf-8")): add(it["q"], "", it.get("lang", ""), src=src)
 for it in json.load(open(EV / "kcc/kcc_questions.json", encoding="utf-8")):
     if it.get("rel"): add(it["q"], "", "en", it.get("state"), "kcc")
+# The 400 random Kisan Call Centre questions of benchmark v2 (evaluation/kcc_v2), searched with the caller's state.
+# Includes the non-scheme ones, so the page also shows the "no matching scheme" guard on real calls.
+for it in json.load(open(EV / "kcc_v2/sample400_labelled.json", encoding="utf-8")): add(it["q"], "", "en", it.get("state"), "kcc")
 blob = json.dumps({"schemes": len(S.SCHEMES), "items": items}, ensure_ascii=False, separators=(",", ":"))
 (SRC / "web-react" / "public" / "data.json").write_text(blob, encoding="utf-8")
 print(len(items), "saved questions", len(S.SCHEMES), "schemes")
