@@ -75,18 +75,18 @@ text(s, 8.4, 1.6, 4.6, 5.5, [
 # 4. How it works
 s = prs.slides.add_slide(BLANK)
 title(s, "How it works: one model, every call listed", "Param 2 Embedding is the only AI model. Everything else is plain code.")
-steps = ["Question\n(any language)", "Clean-up\n(rules)", "Param 2\nquery + instruction", "Compare with 14,118\nscheme sections", "State / central rule\n+ eligibility rules", "Scheme's own text\n+ reason + ✅/❌"]
+steps = ["Question\n(any language)", "Clean-up\n(rules)", "Param 2\nquery + instruction", "Compare with 14,205\nscheme sections", "State / central rule\n+ eligibility rules", "Scheme's own text\n+ reason + ✅/❌"]
 for i, st in enumerate(steps):
     box(s, 0.4 + i * 2.13, 2.4, 1.95, 1.5, st, fill=RGBColor(0xDC, 0xE8, 0xFA) if i == 2 else LIGHT, size=14)
 text(s, 0.6, 4.4, 12, 2.6, [
-    "• 4,706 schemes: 4,644 from the public myScheme dataset (CC-BY-4.0) + 62 written by us, with state schemes in Tamil, Kannada, Bengali, Marathi, Telugu, Gujarati and Malayalam.",
+    "• 4,735 schemes: 4,673 from the public myScheme dataset (CC-BY-4.0) + 62 written by us, with state schemes in Tamil, Kannada, Bengali, Marathi, Telugu, Gujarati and Malayalam.",
     "• Schemes are embedded once, as documents with no instruction. Each question takes one call, with a task instruction (per the model card).",
     "• New or changed schemes: only those are re-embedded (update_index.py). No retraining, no LLM.",
 ], 17)
 
 # 5. Results
 s = prs.slides.add_slide(BLANK)
-title(s, "Results: questions never used for tuning, searched against all 4,706 schemes")
+title(s, "Results: questions never used for tuning, searched against all 4,735 schemes")
 s.shapes.add_picture(str(HERE / "results_chart.png"), Inches(0.4), Inches(1.5), width=Inches(7.4))
 text(s, 8.0, 1.6, 5.0, 5.6, [
     "Right scheme in top 5:",

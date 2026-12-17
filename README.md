@@ -19,7 +19,7 @@ The only AI model inside is **Param 2 Embedding**. Nothing is generated: every s
 ## Who it is for
 People who need welfare schemes most and are least able to find them: farmers, widows, elderly people, women heads of households, street vendors, artisans, daily-wage workers, students from poor families. They rarely know scheme names, and the official text is often in a language they don't read. It is also for the people who help them: CSC operators, ASHA and anganwadi workers, NGO volunteers.
 
-## Results: three test sets never used to tune anything, each question searched against all 4,706 schemes
+## Results: three test sets never used to tune anything, each question searched against all 4,735 schemes
 
 ![Right scheme ranked first: keyword search vs Scheme Saathi](extra/results_chart.png)
 
@@ -28,7 +28,7 @@ People who need welfare schemes most and are least able to find them: farmers, w
 | **Real farmers:** 44 specific scheme questions from India's Kisan Call Centre logs ("subsidy on sprinkler", "KALIA scheme"), searched with the caller's state | 50% / 64% | **73% / 89%** |
 | **Real farmers, common:** 84 more KCC questions that name a well-known scheme ("kisan credit card", "PMFBY") | 61% / 83% | **88% / 95%** |
 | **Held-out:** 40 situations ("my husband passed away last year and I am 45…") in 12 languages and 2 romanised scripts | 32% / 38% | **80% / 95%** |
-| **Catalogue:** 47 schemes drawn at random from the 4,706, one question each, mostly in Indian languages | 26% / 32% | **60% / 79%** |
+| **Catalogue:** 47 schemes drawn at random from the catalogue, one question each, mostly in Indian languages | 26% / 32% | **60% / 79%** |
 | Cross-language questions only (held-out) | 6% / 12% | **82% / 100%** |
 
 **Is the gain real?** Paired bootstrap, 95% intervals, 2,000 resamples of the questions. Every interval stays above zero:
@@ -48,10 +48,11 @@ People who need welfare schemes most and are least able to find them: farmers, w
 **Languages tested:** English, Hindi, Hinglish (Roman script), Marathi, Gujarati, Bengali (and romanised Bengali), Tamil (and romanised Tamil), Telugu (and romanised Telugu), Kannada, Malayalam, Punjabi, Odia.
 
 ## How it works
-1. **Data: 4,706 central and state schemes from 36 states and UTs.**
-   - 4,644 come from a public dataset of myScheme.gov.in records ([smartduketech/indian-government-schemes-2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025), CC-BY-4.0), cleaned by `src/prepare_dataset.py` (plain text cleaning, no model). Its parsed eligibility fields (age, gender, caste, income, state) feed our eligibility check.
+1. **Data: 4,735 central and state schemes from 36 states and UTs.**
+   - 4,673 come from a public dataset of myScheme.gov.in records ([smartduketech/indian-government-schemes-2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025), CC-BY-4.0), cleaned by `src/prepare_dataset.py` (plain text cleaning, no model). Its parsed eligibility fields (age, gender, caste, income, state) feed our eligibility check.
    - 62 we wrote ourselves (`src/data/schemes.json`). Each of their 14 state schemes is stored **only in its own state's language** (Tamil Nadu in Tamil, Karnataka in Kannada, West Bengal in Bengali, Maharashtra in Marathi, Kerala in Malayalam…), as many official state documents are. Where the dataset had the same scheme, we kept ours and dropped the duplicate (49 rows).
-2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 14,118 sections are embedded once **without an instruction**, as the model card says for documents, and stored at the full 2,048 numbers each (half-size vectors lost accuracy at this scale).
+   - 29 more schemes come from the newer [Indian Government Schemes Data – September 2026](https://www.kaggle.com/datasets/suyashbaoney/indian-government-schemes-data-september-2026) (Kaggle, Apache-2.0): the ones the first dataset lacked. Adding them re-embedded only their 87 sections (`update_index.py`), not all 14,205.
+2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 14,205 sections are embedded once **without an instruction**, as the model card says for documents, and stored at the full 2,048 numbers each (half-size vectors lost accuracy at this scale).
 3. **Query.** The user's text is embedded **with a task instruction**, `Retrieve government welfare schemes that match the citizen's described need`, and compared with every section by dot product. A scheme scores by its best section, and that section is shown as "why it matched".
 4. **State/central rule.** If no state is known, a central scheme (open to everyone) gets a small bonus (+0.06 similarity). If your question or the sidebar names a state ("Gujarat", "तमिलनाडु", "ಕರ್ನಾಟಕ"…, matched by a plain list of names in several scripts), that state's schemes get +0.02, so they compete equally with central ones. Both numbers were chosen by a grid search on the dev queries only.
 5. **"No matching scheme".** If even the best match is below a similarity threshold, the app says so instead of showing an unrelated scheme.
@@ -64,7 +65,7 @@ All calls are `POST https://api-3cf4b59f.bharatgen.com/v1/embeddings` with `"mod
 
 | # | Called from | Text embedded | `instruction` field | When |
 |---|---|---|---|---|
-| 1 | `search.build_index()`, run by `src/build_index.py` | 14,118 scheme sections (4,706 schemes × 3) | none | once |
+| 1 | `search.build_index()`, run by `src/build_index.py` | 14,205 scheme sections (4,735 schemes × 3) | none | once |
 | 2 | `search.rank()`, used by `src/app.py` | the user's query | `Retrieve government welfare schemes that match the citizen's described need` | once per new query, then cached |
 | 3 | `src/build_index.py` | 6 example queries, 279 test queries (incl. 148 Kisan Call Centre questions), 18 off-topic queries | ours; for the test queries also the model card's generic one and none (instruction comparison) | once |
 
@@ -99,7 +100,7 @@ Folder [evaluation/](evaluation/):
 - `results.md`: all tables. `results.json`: the top 3 schemes the product returned for every query.
 
 What we found:
-- **Scale is the real test.** On our first 62 schemes, Param 2 put the right scheme first 93% of the time. Among 4,706 it is 55%, because hundreds of state schemes look alike (a widow-pension question now finds widow pensions from several states). Param 2 still beats keyword search by far, and most across languages: in the top 5, 76% vs 12% for held-out cross-lingual queries.
+- **Scale is the real test.** On our first 62 schemes, Param 2 put the right scheme first 93% of the time. Among 4,735 it is 55%, because hundreds of state schemes look alike (a widow-pension question now finds widow pensions from several states). Param 2 still beats keyword search by far, and most across languages: in the top 5, 76% vs 12% for held-out cross-lingual queries.
 - **Knowing *where* fixes most of it.** The state/central rule lifts held-out first-place hits from 55% to 80% and top-5 hits from 75% to 95%. On the random catalogue set, where most answers are state schemes and the question names the state, it helps less (57% → 60%).
 - **Full-size vectors win at this scale:** first-place hits are 80% at 2,048 numbers, 75% at 1,024, 72% at 512 and 70% at 256 (held-out). The cost is 55 MB in memory.
 - **Our query instruction helps on dev** (93% vs 70% without one), **and ties on held-out** (80% both). We keep it because the model card recommends a query instruction.
@@ -120,4 +121,4 @@ A new scheme becomes searchable by embedding its three sections with Param 2 and
 - No personal data is stored or sent anywhere except the query text to the embedding API.
 
 ## Credits
-Param 2 Embedding by BharatGen ([model card](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B)). Scheme records: [Indian Government Schemes 2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025) by SmartDuke Technologies, CC-BY-4.0, built from myScheme.gov.in (National e-Governance Division). Our 62 hand-written entries link to their official portals. Libraries: Streamlit, NumPy, httpx, python-dotenv.
+Param 2 Embedding by BharatGen ([model card](https://huggingface.co/bharatgenai/Param2-Embedding-1.4B)). Scheme records: [Indian Government Schemes Data – September 2026](https://www.kaggle.com/datasets/suyashbaoney/indian-government-schemes-data-september-2026) by Suyash Baoney, Apache-2.0 (29 schemes); [Indian Government Schemes 2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025) by SmartDuke Technologies, CC-BY-4.0, built from myScheme.gov.in (National e-Governance Division). Our 62 hand-written entries link to their official portals. Libraries: Streamlit, NumPy, httpx, python-dotenv.
