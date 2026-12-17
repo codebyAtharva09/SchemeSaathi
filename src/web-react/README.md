@@ -9,7 +9,7 @@ npm test           # 12 tests for the eligibility, verdict and filter logic
 npm run build      # static folder dist/ for GitHub Pages / Netlify / Cloudflare Pages
 ```
 
-`dist/` must be served over http (not opened by double-click). The plain-HTML version in `../web/index.html` does open by double-click.
+`dist/` must be served over http (not opened by double-click). 
 
 Optional: `VITE_LIVE_APP_URL=https://… npm run build` adds an "Open the live app" link to the "we do not have that question saved" message.
 
@@ -37,8 +37,8 @@ Deep link: `index.html#q=<question>&open=1` opens that question with the first s
 `../server/app.py` (standard library only) serves this page and two JSON routes, and calls the team's own `src/search.py`:
 
 ```
-cd web-react && npm run build        # once
-cd .. && python server/app.py        # http://127.0.0.1:8000
+cd src/web-react && npm run build    # once
+cd .. && python server/app.py        # http://127.0.0.1:8000  (run from src/)
 ```
 
 - `GET /api/search?q=…&state=…` runs the real pipeline (Param 2 query vector → dot product over 14,205 sections → state/central/name rules → "no match" threshold) and returns five schemes in the same shape as `data.json`.
@@ -76,7 +76,7 @@ How the text was made, for the README model-call rule: the translations are fixe
 
 ## Data
 
-`public/data.json` comes from `../web/build_data.py` (reads the repo's own cache, no key needed). Re-run it and copy `../web/data.json` here after the index changes.
+`public/data.json` comes from `scripts/build_data.py` (`python scripts/build_data.py`; it reads the repo's own cache, needs no key and makes no model call). Re-run it after the index changes.
 
 ## Limits
 

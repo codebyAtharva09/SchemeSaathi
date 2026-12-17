@@ -1,5 +1,7 @@
 # Scheme Saathi — find government schemes by describing your life, in your language
 
+**Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Slides:** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx)
+
 [![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 offline tests run on a fresh checkout on every push, so the repo works as cloned.
 
 **Team Regnum Carya · BharatGen Embeddathon 2026 (Techfest, IIT Bombay) · Sample problem: Government schemes finder**
@@ -89,6 +91,12 @@ streamlit run app.py            # opens the app in the browser
 ```
 The repository includes the stored vectors in `src/cache/` (numbers only, no key), so `evaluate.py` and the app's example queries work without an API key.
 
+## Two front ends, one search backend
+Both live in `src/` and call the same `src/search.py`.
+- **React web page** (`src/web-react/`, designed in Google Stitch): **live demo at https://codebyatharva09.github.io/SchemeSaathi/**. Built and published by `.github/workflows/pages.yml`. It is a static site that shows the 260 saved Param 2 searches (examples, the held-out, catalogue and Kisan Call Centre questions), so it needs no server and no key, makes **no model call**, and keeps working after the event API closes. English and Hindi, a "Do I qualify?" strip (state, gender, category, age, income), a detail view with documents to carry and a WhatsApp share, and an "Evidence" section with every model call, results and limits. A question that is not saved needs the live search below.
+- **Live search** with the Param 2 API: the **Streamlit app** (`cd src && streamlit run app.py`), or the React page served by `src/server/app.py` (standard library only): `cd src/web-react && npm install && npm run build`, then `python src/server/app.py` and open http://127.0.0.1:8000. The server adds **no model call of its own**, never sends the API key to the browser, keeps new questions out of the stored cache, and limits each address to 20 searches a minute.
+- `src/web-react/scripts/build_data.py` creates the saved-search data for the React page (no key, no model call). 12 front-end tests run with `npm test` inside `src/web-react/`.
+
 ## Evaluation
 Folder [evaluation/](evaluation/):
 - `queries.json`: 44 **dev** queries in 9 languages, written first, used to pick the instruction, the vector size, the rule weights and the threshold.
@@ -108,6 +116,23 @@ What we found:
 - **Named schemes must win.** Real callers often name the scheme ("Kisan Maan-Dhan") and Param 2 sometimes put a similar one (PM-KISAN) first. A plain name-matching rule (+0.05 when the question names a scheme, `search.named_schemes`) fixed this: KCC first-place hits 64% → 73% and 70% → 88%. It was written after reading the KCC questions, so those two rows are partly tuned; on the other test sets it leaves first-place and top-5 results unchanged (held-out top-3 moves from 93% to 90%).
 - **CAPITALS break the model.** Helpline logs are often written in CAPITALS ("ASKED ABOUT TO SUBSIDY OF POWER TILLER"), which returned unrelated schemes. A plain rule now lower-cases text that is mostly capitals before searching (`search.normalize_query`).
 - **Hardest cases** (all in `evaluation/results.md`): romanised Indian-language text, a Goa ST student's fee scholarship (dozens of near-identical ST scholarships), and a Marathi construction worker asking how to register, where state welfare-board schemes outrank e-Shram.
+
+## Viability and scalability
+
+**Is it viable?** It needs no GPU and no LLM: one embedding call per new question, then plain NumPy. A phone-sized request path, a 58 MB index, and an offline mode that keeps working when the API is down.
+
+| Question | Measured answer |
+|---|---|
+| Cost to embed the whole catalogue | about 1.7 million tokens ≈ **173 credits** at the event rate (0.10 credits per 1,000 tokens), once |
+| Cost of one new scheme | 3 sections ≈ **0.1 credit**; `update_index.py` embeds only new or changed sections (29 schemes → 87 sections, 14,118 reused) |
+| Cost of one search | 1 embedding call (≈25 tokens ≈ 0.0025 credit, measured), cached afterwards |
+| Search speed on a laptop CPU | dot product over 14,205 sections: **2 ms**; whole ranking with rules: about **80 ms** |
+| Memory | 58 MB index at 2,048 numbers (float16); 7 MB at 256 numbers, which loses accuracy (70% vs 80% right-first on held-out) |
+| Without the API | stored vectors keep example and test questions working; new questions fall back to keyword search and the app says so |
+
+**Does it scale?** Brute-force search grows linearly: 10× more schemes (47,000) would mean about 20 ms for the dot product and 580 MB of vectors, still fine for one server. Beyond that, the same stored vectors can go into an approximate-nearest-neighbour index (HNSW) with no change to the model or the data. Truncating to 1,024 numbers halves memory for a small accuracy cost (75% vs 80%, measured).
+
+**What is not yet production-ready (honest):** the refresh workflow runs manually and needs a live API key, the app is a single Streamlit process, and eligibility fields come from a third-party dataset. The path to launch (WhatsApp/IVR access, helpline and CSC-operator mode, nightly refresh) is under "Next" in the slides.
 
 ## Keeping the data fresh (no retraining, no LLM)
 A new scheme becomes searchable by embedding its three sections with Param 2 and adding the vectors. `src/update_index.py` compares a SHA-1 fingerprint of every section with the stored index, sends **only new or changed sections** to Param 2, drops removed schemes, and keeps the previous index for rollback. One new scheme costs 3 API calls, not 14,000. `.github/workflows/refresh-schemes.yml` chains the steps (fetch the latest data → clean → compare and embed → publish). It runs manually for now, one line turns it into a nightly job, and it needs a live API key as a repository secret.

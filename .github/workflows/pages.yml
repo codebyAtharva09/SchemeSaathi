@@ -1,0 +1,40 @@
+# Publishes the React front end (web-react/) as a static site: a live demo that needs no server, no API key and no model call
+# (it shows the saved Param 2 Embedding searches). Enable once: repo Settings -> Pages -> Source: GitHub Actions.
+name: pages
+on:
+  workflow_dispatch:   # run it from the Actions tab after enabling Pages (a push trigger would show a red cross until then)
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: src/web-react/package-lock.json
+      - run: npm ci
+        working-directory: src/web-react
+      - run: npm test
+        working-directory: src/web-react
+      - run: npm run build
+        working-directory: src/web-react
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: src/web-react/dist
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

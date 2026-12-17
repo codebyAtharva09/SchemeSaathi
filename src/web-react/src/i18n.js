@@ -121,7 +121,7 @@ export const TEXT = {
       "Relevance labels for the farmer set were judged with an AI assistant while building, not inside the product. A team member should check them.",
       "Most test questions were written by the team, not collected from users. None was reviewed by a native speaker yet.",
       "Eligibility rules come from fields parsed automatically from myScheme, so a filter can hide a scheme you qualify for. That is why hiding can be switched off.",
-      "20 of 64 farmer questions have no answering scheme in our catalogue. That is a data gap, reported as one.",
+      "20 of 148 sampled farmer questions have no answering scheme in our catalogue. That is a data gap, reported as one.",
     ],
     dataTitle: "Data and credit",
     data: "4,644 schemes from the public myScheme dataset (smartduketech/indian-government-schemes-2025, CC-BY-4.0, built from myScheme.gov.in, National e-Governance Division), 29 newer ones from the September 2026 myScheme dataset on Kaggle (Apache-2.0), and 62 written by the team. Farmer questions: Kisan Call Centre logs, Government Open Data License – India. Model: Param 2 Embedding by BharatGen.",
