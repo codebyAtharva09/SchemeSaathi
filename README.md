@@ -21,10 +21,17 @@ A citizen describes their situation in their own words and language: *"my husban
 The only AI model inside is **Param 2 Embedding**. Nothing is generated: every sentence on screen is the scheme's own text.
 
 ## What it looks like
+Screens from the [live demo](https://codebyatharva09.github.io/SchemeSaathi/).
 
-| Kannada question → Karnataka scheme stored in Kannada, with the reason it matched | Hindi question → central fisheries scheme in English | Off-topic question → "no matching scheme" |
-|---|---|---|
-| ![Kannada](extra/screenshot_kannada_crosslingual.jpg) | ![Hindi](extra/screenshot_hindi_fisheries.jpg) | ![No match](extra/screenshot_no_match.jpg) |
+| Home: tell us what is happening in your life | A widow's question → widow pension first, out of 4,735 schemes |
+|---|---|
+| ![Home](extra/screen_home.jpg) | ![Widow pension results](extra/screen_widow_results.jpg) |
+| **A Kannada question → Gruha Lakshmi (Kannada) first, plus schemes written in English, Marathi and Tamil** | **"Do I qualify?": optional answers, checked in the browser, nothing sent** |
+| ![Kannada results](extra/screen_kannada_results.jpg) | ![Do I qualify](extra/screen_do_i_qualify.jpg) |
+
+**Evidence section for the jury** (pipeline, every model call, results, limits):
+
+![Evidence](extra/screen_evidence.jpg)
 
 ## Who it is for
 People who need welfare schemes most and are least able to find them: farmers, widows, elderly people, women heads of households, street vendors, artisans, daily-wage workers, students from poor families. They rarely know scheme names, and the official text is often in a language they don't read. It is also for the people who help them: CSC operators, ASHA and anganwadi workers, NGO volunteers.
