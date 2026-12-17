@@ -1,6 +1,6 @@
 # Scheme Saathi — find government schemes by describing your life, in your language
 
-**Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Narrated demo video (about 2 min, new front end):** [extra/SchemeSaathi_demo_narrated.mp4](extra/SchemeSaathi_demo_narrated.mp4) (voice: Windows text-to-speech, used only for this video, not in the product) · silent subtitled cut: [extra/SchemeSaathi_demo.mp4](extra/SchemeSaathi_demo.mp4) · **Slides:** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx)
+**Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Narrated demo video (about 2 min, new front end):** [extra/SchemeSaathi_demo_narrated.mp4](extra/SchemeSaathi_demo_narrated.mp4) (voice: Windows text-to-speech, used only for this video, not in the product) · **Slides:** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx)
 
 [![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 backend tests and 55 front-end tests run on a fresh checkout on every push, so the repo works as cloned.
 

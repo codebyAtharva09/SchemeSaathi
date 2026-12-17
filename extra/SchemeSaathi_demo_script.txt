@@ -1,8 +1,0 @@
-0:00  India has more than 4,700 welfare schemes. The people who need them most often never find them.
-0:09  Meena is 45. She lost her husband last year. She doesn't know a single scheme name. She just tells her story.
-0:22  Param 2 Embedding reads the meaning and searches 4,735 schemes. The widow pension comes first.
-0:36  Ask in Kannada, get Karnataka's Gruha Lakshmi, written in Kannada, with documents to carry and your eligibility.
-0:50  Ask in Hindi, and it finds the right central scheme, even when the scheme is written in English.
-0:59  Off-topic question? It says so honestly. No random answers, and nothing is generated.
-1:07  On real Kisan Call Centre questions: right scheme in the top 5, 89%. Keyword search: 64%. Across languages: 100% vs 12%.
-1:20  One model, every call logged, open on GitHub. Scheme Saathi: say it your way, find what's yours.
