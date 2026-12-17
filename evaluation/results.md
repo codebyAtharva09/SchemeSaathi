@@ -1,4 +1,4 @@
-Corpus: 4714 schemes (14 of our hand-written state schemes are stored only in their own language), 14142 chunks (62 written by us, 4652 from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: 44 dev + 40 held-out in 14 languages/scripts, plus 10 + 8 off-topic queries.
+Corpus: 4706 schemes (14 of our hand-written state schemes are stored only in their own language), 14118 chunks (62 written by us, 4644 from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: 44 dev + 40 held-out in 14 languages/scripts, plus 10 + 8 off-topic queries.
 
 ### 1. Keyword search vs Param 2 Embedding
 
@@ -22,10 +22,10 @@ Corpus: 4714 schemes (14 of our hand-written state schemes are stored only in th
 | Hybrid Param 2 + BM25 — catalogue, cross-lingual only | 27 | 0.11 | 0.19 | 0.24 | 0.21 |
 | BM25 keywords (no model) — dev, all | 44 | 0.27 | 0.36 | 0.33 | 0.34 |
 | BM25 keywords (no model) — dev, cross-lingual only | 27 | 0.04 | 0.07 | 0.07 | 0.10 |
-| Param 2 Embedding alone — dev, all | 44 | 0.68 | 0.91 | 0.84 | 0.80 |
-| Param 2 Embedding alone — dev, cross-lingual only | 27 | 0.74 | 0.93 | 0.89 | 0.84 |
-| **Scheme Saathi: Param 2 + state/central rule** — dev, all | 44 | 0.91 | 1.00 | 0.93 | 0.95 |
-| **Scheme Saathi: Param 2 + state/central rule** — dev, cross-lingual only | 27 | 0.89 | 1.00 | 0.96 | 0.94 |
+| Param 2 Embedding alone — dev, all | 44 | 0.70 | 0.91 | 0.84 | 0.81 |
+| Param 2 Embedding alone — dev, cross-lingual only | 27 | 0.78 | 0.93 | 0.89 | 0.86 |
+| **Scheme Saathi: Param 2 + state/central rule** — dev, all | 44 | 0.93 | 1.00 | 0.93 | 0.96 |
+| **Scheme Saathi: Param 2 + state/central rule** — dev, cross-lingual only | 27 | 0.93 | 1.00 | 0.96 | 0.96 |
 | Hybrid Param 2 + BM25 — dev, all | 44 | 0.64 | 0.80 | 0.77 | 0.73 |
 | Hybrid Param 2 + BM25 — dev, cross-lingual only | 27 | 0.56 | 0.78 | 0.76 | 0.67 |
 
@@ -39,7 +39,7 @@ The state/central rule (plain Python, `search.apply_priors`): a central scheme g
 | bn-roman | 1 | 0.00 | 0.00 | 0.00 | 0.04 |
 | en | 41 | 0.90 | 1.00 | 0.93 | 0.94 |
 | gu | 1 | 1.00 | 1.00 | 1.00 | 1.00 |
-| hi | 17 | 0.82 | 1.00 | 1.00 | 0.90 |
+| hi | 17 | 0.88 | 1.00 | 1.00 | 0.93 |
 | hinglish | 4 | 0.75 | 1.00 | 0.75 | 0.88 |
 | kn | 2 | 0.50 | 0.50 | 0.50 | 0.53 |
 | ml | 1 | 1.00 | 1.00 | 0.50 | 1.00 |
@@ -54,16 +54,16 @@ The state/central rule (plain Python, `search.apply_priors`): a central scheme g
 
 | Dimensions | Index size | Held-out Hit@1 | Held-out Hit@3 | Held-out MRR |
 |---|---|---|---|---|
-| 2048 | 55.2 MB | 0.80 | 0.93 | 0.86 |
+| 2048 | 55.1 MB | 0.80 | 0.93 | 0.86 |
 | 1024 | 27.6 MB | 0.75 | 0.95 | 0.84 |
 | 512 | 13.8 MB | 0.72 | 0.82 | 0.80 |
-| 256 | 6.9 MB | 0.70 | 0.82 | 0.78 |
+| 256 | 6.9 MB | 0.72 | 0.82 | 0.79 |
 
 ### 4. Query instruction (chosen on dev)
 
 | Instruction | Dev Hit@1 | Dev MRR | Held-out Hit@1 | Held-out MRR |
 |---|---|---|---|---|
-| Ours: “Retrieve government welfare schemes that match the citizen's described need” | 0.91 | 0.95 | 0.80 | 0.86 |
+| Ours: “Retrieve government welfare schemes that match the citizen's described need” | 0.93 | 0.96 | 0.80 | 0.86 |
 | Generic: “Retrieve text based on user query.” | 0.84 | 0.90 | 0.78 | 0.83 |
 | None | 0.70 | 0.81 | 0.80 | 0.84 |
 
@@ -76,9 +76,9 @@ Threshold 0.721 = midpoint between the lowest real dev query (0.750) and the hig
 | Dev (used to set it) | 10/10 | 0/44 |
 | **Held-out** | **8/8** | **0/40** |
 
-Search time once the query is embedded: 115.52 ms per query (laptop CPU, NumPy).
+Search time once the query is embedded: 189.35 ms per query (laptop CPU, NumPy).
 
-### 6. Every query where the top result was not a correct scheme (31)
+### 6. Every query where the top result was not a correct scheme (30)
 
 - `hi` “मेरे पति की मृत्यु हो गई, घर में कमाने वाला कोई नहीं बचा, एकमुश्त मदद चाहिए” → expected ['nfbs', 'ignwps']; correct at rank 2; top 3: ['ms-rpsy', 'ignwps', 'nfbs']
 - `mr` “मी बांधकाम मजूर आहे, सरकारकडे नोंदणी कशी करू” → expected ['eshram', 'pm-sym']; correct at rank 5; top 3: ['ms-lws-h', 'ms-mnskbhncsy', 'ms-msasy']
@@ -108,7 +108,6 @@ Search time once the query is embedded: 115.52 ms per query (laptop CPU, NumPy).
 - `mr` “महाराष्ट्रातील रस्त्याच्या कडेला बसणारे चर्मकार, स्टॉल मिळवण्यासाठी मदत” → expected ['ms-lgss']; correct at rank 18; top 3: ['ms-mgsvry', 'pm-svanidhi', 'ms-ptstgk']
 - `en` “Goa ST student in class 11-12, fee scholarship” → expected ['ms-bbmlsy']; correct at rank 48; top 3: ['ms-fasts-gbsy', 'ms-fwsscstsphe', 'ms-ptascsss1112ss']
 - `en` “I am a small farmer and want money support for seeds and fertiliser” → expected ['pm-kisan', 'kcc']; correct at rank 3; top 3: ['ms-ky-smsp', 'ms-smam', 'kcc']
-- `hi` “कर्नाटक में महिला मुखिया को हर महीने 2000 रुपये” → expected ['ka-gruha-lakshmi']; correct at rank 2; top 3: ['ms-gls', 'ka-gruha-lakshmi', 'ms-mrnmspy']
 - `ta` “மேற்கு வங்காளத்தில் பெண்களுக்கு மாதாந்திர உதவித் தொகை” → expected ['wb-lakshmir-bhandar']; correct at rank 2; top 3: ['ms-wpwb', 'wb-lakshmir-bhandar', 'ms-aywb']
 - `hinglish` “budhape mein pension kaise milegi” → expected ['apy', 'pmvvy', 'ignoaps', 'pm-sym']; correct at rank 2; top 3: ['ms-vpby', 'pmvvy', 'pm-sym']
 
