@@ -82,6 +82,16 @@ def line(name, a):
     return f"| {name} | {a['n']} | {a['hit@1']:.2f} | {a['hit@3']:.2f} | {a['recall@5']:.2f} | {a['MRR']:.2f} |"
 
 
+def paired_ci(a_rows, b_rows, k, n=2000, seed=0):
+    """Gain of a over b in hit@k, with a 95% paired bootstrap interval over questions (plain NumPy)."""
+    a = np.array([r["first_rank"] <= k for r in a_rows], float)
+    b = np.array([r["first_rank"] <= k for r in b_rows], float)
+    rng = np.random.default_rng(seed)
+    idx = rng.integers(0, len(a), (n, len(a)))
+    gains = (a[idx] - b[idx]).mean(axis=1)
+    return (a - b).mean(), np.percentile(gains, 2.5), np.percentile(gains, 97.5)
+
+
 def cached(qs, instr="default"):
     return all(E.is_cached(S.normalize_query(q["q"]), "query", instr) for q in qs)
 
@@ -156,6 +166,17 @@ def main():
 
     cat_rows = run(CAT)
     kcc_rows = run(KCC)
+    md += ["", "### 7. Is the gain over keyword search real? (95% paired bootstrap intervals, 2,000 resamples)", "",
+           "| Test set | Questions | Gain in 'right first' | Gain in 'right in top 5' |", "|---|---|---|---|"]
+    for qname, qs in (("Real farmers, specific (KCC)", KCC), ("Real farmers, scheme named (KCC)", KCC2), ("Held-out", HELD), ("Catalogue", CAT)):
+        ours, kw = run(qs), run(qs, "bm25", priors=False)
+        cells = []
+        for k in (1, 5):
+            g, lo, hi = paired_ci(ours, kw, k)
+            cells.append(f"+{g * 100:.0f} pts ({lo * 100:+.0f} to {hi * 100:+.0f})")
+        md.append(f"| {qname} | {len(qs)} | {cells[0]} | {cells[1]} |")
+    md.append("An interval that stays above 0 means the gain is very unlikely to be luck of the question sample.")
+
     fails = [r for r in held_rows + cat_rows + kcc_rows + dev_rows if r["first_rank"] > 1]
     md += ["", f"### 6. Every query where the top result was not a correct scheme ({len(fails)})", ""]
     md += [f"- `{r['lang']}` “{r['q']}” → expected {r['rel']}; correct at rank {r['first_rank']}; top 3: {r['top3']}" for r in fails] or ["None."]
