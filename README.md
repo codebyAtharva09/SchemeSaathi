@@ -1,6 +1,6 @@
 # Scheme Saathi — find government schemes by describing your life, in your language
 
-[![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 11 offline tests run on a fresh checkout on every push, so the repo works as cloned.
+[![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 offline tests run on a fresh checkout on every push, so the repo works as cloned.
 
 **Team Regnum Carya · BharatGen Embeddathon 2026 (Techfest, IIT Bombay) · Sample problem: Government schemes finder**
 
@@ -82,7 +82,7 @@ cd src
 python prepare_dataset.py       # only if you re-download data/raw/Schemes.csv (already done: data/myscheme.json)
 python build_index.py           # embeds schemes and test queries (needs the API; vectors are already in src/cache/)
 python update_index.py          # after new data: re-embeds only new or changed schemes
-cd .. && python -m pytest -q tests   # 11 offline tests: search, rules, eligibility, guard, fallback, labels
+cd .. && python -m pytest -q tests   # 12 offline tests: search, rules, eligibility, guard, fallback, labels
 python evaluate.py              # writes evaluation/results.md and results.json
 streamlit run app.py            # opens the app in the browser
 ```

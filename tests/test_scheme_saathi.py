@@ -78,3 +78,16 @@ def test_incremental_update_sees_no_change():
     import update_index
     meta = json.loads(update_index.META.read_text("utf-8"))
     assert meta == update_index.current_meta()
+
+
+def test_one_model_rule():
+    """No LLM, other embedding model, re-ranker, translation or speech library may appear in the product,
+    and only embed_client.py may talk to a model API."""
+    banned = ["openai", "anthropic", "transformers", "sentence_transformers", "torch", "tensorflow", "google.generativeai",
+              "cohere", "ollama", "langchain", "googletrans", "deep_translator", "whisper", "speech_recognition", "/v1/rerank", "/v1/score"]
+    for f in (ROOT / "src").glob("*.py"):
+        code = f.read_text("utf-8").lower()
+        for b in banned:
+            assert b not in code, f"{f.name} mentions {b}"
+        if f.name != "embed_client.py":
+            assert "httpx.post" not in code and "requests.post" not in code, f"{f.name} calls an API directly"
