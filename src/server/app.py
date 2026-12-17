@@ -82,6 +82,8 @@ class Handler(BaseHTTPRequestHandler):
         data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode("utf-8")
         self.send_response(code)
         self.send_header("Content-Type", ctype); self.send_header("Content-Length", str(len(data)))
+        if ctype.startswith("application/json"):    # the GitHub Pages copy of the page may ask this server (read-only GETs)
+            self.send_header("Access-Control-Allow-Origin", "https://codebyatharva09.github.io")
         self.send_header("X-Content-Type-Options", "nosniff"); self.send_header("Referrer-Policy", "no-referrer")
         self.send_header("Cache-Control", "no-store" if ctype.startswith("application/json") else "no-cache")
         for k, v in (extra or {}).items(): self.send_header(k, v)

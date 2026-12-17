@@ -10,7 +10,7 @@ const csp = {
     tag: "meta",
     attrs: {
       "http-equiv": "Content-Security-Policy",
-      content: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'",
+      content: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'" + (process.env.VITE_API_BASE ? " " + new URL(process.env.VITE_API_BASE).origin : "") + "; object-src 'none'; base-uri 'none'; form-action 'none'",
     },
     injectTo: "head-prepend",
   }],

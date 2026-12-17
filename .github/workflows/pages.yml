@@ -25,6 +25,9 @@ jobs:
       - run: npm test
         working-directory: src/web-react
       - run: npm run build
+        env:
+          # optional: the hosted live search server (e.g. Render). Empty = saved searches only.
+          VITE_API_BASE: ${{ vars.API_BASE }}
         working-directory: src/web-react
       - uses: actions/upload-pages-artifact@v3
         with:
