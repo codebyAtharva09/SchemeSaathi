@@ -9,14 +9,17 @@ The only AI model inside is **Param 2 Embedding**. Nothing is generated: every s
 ## Who it is for
 People who need welfare schemes most and are least able to find them: farmers, widows, elderly people, women heads of households, street vendors, artisans, daily-wage workers, students from poor families. They rarely know scheme names, and the official text is often in a language they don't read. It is also for the people who help them: CSC operators, ASHA and anganwadi workers, NGO volunteers.
 
-## Results in one table (held-out queries, never used to tune anything)
+## Results (held-out queries, never used to tune anything, searched against all 4,714 schemes)
 
-| Method | Hit@1 | Hit@3 | MRR | Cross-lingual Hit@1 |
+![Right scheme ranked first: keyword search vs Scheme Saathi](extra/results_chart.png)
+
+| Method | Right scheme first | Right scheme in top 3 | MRR | Cross-language: right first |
 |---|---|---|---|---|
-| Keyword search (BM25, no model) | 0.47 | 0.60 | 0.56 | 0.12 |
-| **Scheme Saathi (Param 2 Embedding)** | **0.93** | **1.00** | **0.96** | **0.94** |
+| Keyword search (BM25, no model) | 33% | 35% | 0.36 | 6% |
+| Param 2 Embedding alone | 55% | 70% | 0.65 | 59% |
+| **Scheme Saathi (Param 2 + state/central rule)** | **75%** | **90%** | **0.83** | **82%** |
 
-40 held-out queries describing situations, not scheme names, in 12 languages and 2 romanised scripts; 17 of them are cross-lingual (for example a Punjabi question answered by an English scheme, or a Kannada question answered by Marathi, Tamil and Bengali schemes). Full results, every query's output and every failure: [evaluation/results.md](evaluation/results.md).
+40 held-out queries describing situations, not scheme names, in 12 languages and 2 romanised scripts; 17 are cross-lingual (for example a Punjabi question answered by an English scheme, or a Kannada question answered by Marathi, Tamil and Bengali schemes). Each query is scored against **4,714 schemes**, and only the exact scheme (or the same scheme run by a state, listed in `evaluation/equivalents.json`) counts as right, even when another listed scheme would also help. The "no matching scheme" guard refused **8/8** held-out off-topic queries and **0/40** real ones. Full results, every query's output and every miss: [evaluation/results.md](evaluation/results.md).
 
 **Languages tested:** English, Hindi, Hinglish (Roman script), Marathi, Gujarati, Bengali (and romanised Bengali), Tamil, Telugu (and romanised Telugu), Kannada, Malayalam, Punjabi, Odia.
 
@@ -26,9 +29,10 @@ People who need welfare schemes most and are least able to find them: farmers, w
    - 62 we wrote ourselves (`src/data/schemes.json`). Each of their 14 state schemes is stored **only in its own state's language** (Tamil Nadu in Tamil, Karnataka in Kannada, West Bengal in Bengali, Maharashtra in Marathi, Kerala in Malayalam…), as many official state documents are. Where the dataset had the same scheme, we kept ours and dropped the duplicate (41 rows).
 2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 14,142 sections are embedded once **without an instruction**, as the model card says for documents, and stored as 1,024 numbers each (our test showed 1,024 scores the same as 2,048, at half the memory).
 3. **Query.** The user's text is embedded **with a task instruction**, `Retrieve government welfare schemes that match the citizen's described need`, and compared with every section by dot product. A scheme scores by its best section, and that section is shown as "why it matched".
-4. **"No matching scheme".** If even the best match is below a similarity threshold, the app says so instead of showing an unrelated scheme.
-5. **Eligibility.** Optional state, gender, age, income and social category are checked against rules stored with each scheme (plain Python). Schemes you clearly don't qualify for are hidden, or flagged with the reason. A missing answer never hides a scheme.
-6. **After the event API closes.** All example and test queries are stored as vectors in `src/cache/`, so the demo and the evaluation run without the API. A new query typed after the API closes falls back to keyword search, and the app says so on screen.
+4. **State/central rule.** Without knowing where you live, a central scheme (open to everyone) gets a small bonus (+0.04 similarity). If your question or the sidebar names a state ("Gujarat", "तमिलनाडु", "ಕರ್ನಾಟಕ"…, matched by a plain list of names in several scripts), that state's schemes get +0.02 and other states' −0.02. The three numbers were chosen on the dev queries only.
+5. **"No matching scheme".** If even the best match is below a similarity threshold, the app says so instead of showing an unrelated scheme.
+6. **Eligibility.** Optional state, gender, age, income and social category are checked against rules stored with each scheme (plain Python). Schemes you clearly don't qualify for are hidden, or flagged with the reason. A missing answer never hides a scheme.
+7. **After the event API closes.** All example and test queries are stored as vectors in `src/cache/`, so the demo and the evaluation run without the API. A new query typed after the API closes falls back to keyword search, and the app says so on screen.
 
 ## Every model call this product makes
 
@@ -64,12 +68,12 @@ Folder [evaluation/](evaluation/):
 - `results.md`: all tables. `results.json`: the top 3 schemes the product returned for every query.
 
 What we found:
-- **Cross-language is where meaning matters.** Keyword search finds the right scheme first for only 12% of held-out cross-lingual queries; Param 2 does for 94%.
-- **Mixing in keyword search makes it worse here** (held-out Hit@1 0.93 → 0.62), because keyword scores are near zero across scripts and only add noise. We keep it as the offline fallback only.
-- **Half-size vectors lose nothing:** 1024 numbers give the same held-out scores as 2048 (Hit@1 0.93), at half the memory; 256 still gives Hit@3 0.97.
-- **The task instruction helps:** without it, dev Hit@1 drops from 1.00 to 0.86 and held-out from 0.93 to 0.90.
-- **The "no matching scheme" guard** refuses 5 of 8 held-out off-topic queries and never refuses a real one. It misses topics close to everyday needs ("petrol price today", "cheapest mobile recharge", "best engineering college").
-- **The 3 held-out misses** all have the correct scheme at rank 2, behind a close neighbour (Kerala's health scheme before Ayushman Bharat for a 72-year-old; Tamil Nadu's girl-student scheme before the national merit scholarship). Telling the app your state fixes the first.
+- **Scale changes everything.** On our first 62 schemes, Param 2 put the right scheme first 93% of the time. Among 4,714 schemes it is 55%, because hundreds of state schemes look alike (a widow-pension question now finds widow pensions from several states first). Param 2 still beats keyword search by a wide margin, and by far more across languages (59% vs 6%).
+- **Knowing *where* fixes most of it.** A simple rule (prefer central schemes unless a state is named; prefer the named state) lifts held-out first-place hits from 55% to 75% and top-3 from 70% to 90%.
+- **The task instruction helps on dev, not clearly on held-out:** with the state rule, our instruction scores 86% vs 73% without one on dev, but 75% vs 78% on held-out. We keep it because the model card recommends a query instruction and it wins on dev, where we chose it; held-out says the gain is not reliable.
+- **Smaller vectors cost accuracy at this scale:** 1,024 numbers give 75% first-place hits, 512 give 70%, 256 give 68%.
+- **Mixing in keyword search does not help** first place (55% both) because keyword scores are near zero across scripts. It is kept only as the fallback when the API is unavailable.
+- **Misses** are listed in `evaluation/results.md`. The biggest: romanised Bengali ("Bengal e meyeder porashonar jonno taka") and a Marathi construction worker asking how to register, where several state welfare-board schemes outrank e-Shram.
 
 ## Limitations (honest)
 - The dataset's eligibility fields were parsed automatically by its authors, so a filter can occasionally hide a scheme you qualify for; the app says why it hid something and lets you turn hiding off.

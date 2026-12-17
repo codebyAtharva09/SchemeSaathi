@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 src/data/raw/
 build.log
+TEAMMATE.md
+build2048.py
+tune_priors.py
+*.log
