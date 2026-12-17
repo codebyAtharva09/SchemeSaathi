@@ -39,10 +39,10 @@
   "held-out:dense+rules": {
    "all": {
     "n": 40,
-    "MRR": 0.8573888888888888,
+    "MRR": 0.8553055555555555,
     "recall@5": 0.8916666666666666,
     "hit@1": 0.8,
-    "hit@3": 0.925,
+    "hit@3": 0.9,
     "hit@5": 0.95
    },
    "cross": {
@@ -169,11 +169,11 @@
   "KCC real farmers:dense+rules": {
    "all": {
     "n": 44,
-    "MRR": 0.7250859640275951,
-    "recall@5": 0.8295454545454546,
-    "hit@1": 0.6363636363636364,
-    "hit@3": 0.75,
-    "hit@5": 0.8409090909090909
+    "MRR": 0.7862331501747813,
+    "recall@5": 0.875,
+    "hit@1": 0.7272727272727273,
+    "hit@3": 0.7954545454545454,
+    "hit@5": 0.8863636363636364
    },
    "cross": null
   },
@@ -185,6 +185,50 @@
     "hit@1": 0.6363636363636364,
     "hit@3": 0.7727272727272727,
     "hit@5": 0.7954545454545454
+   },
+   "cross": null
+  },
+  "KCC common named schemes:bm25": {
+   "all": {
+    "n": 84,
+    "MRR": 0.7061277019077901,
+    "recall@5": 0.7023809523809523,
+    "hit@1": 0.6071428571428571,
+    "hit@3": 0.7738095238095238,
+    "hit@5": 0.8333333333333334
+   },
+   "cross": null
+  },
+  "KCC common named schemes:dense": {
+   "all": {
+    "n": 84,
+    "MRR": 0.8222832722832724,
+    "recall@5": 0.8253968253968254,
+    "hit@1": 0.7142857142857143,
+    "hit@3": 0.9285714285714286,
+    "hit@5": 0.9642857142857143
+   },
+   "cross": null
+  },
+  "KCC common named schemes:dense+rules": {
+   "all": {
+    "n": 84,
+    "MRR": 0.9127036896318811,
+    "recall@5": 0.8015873015873015,
+    "hit@1": 0.8809523809523809,
+    "hit@3": 0.9404761904761905,
+    "hit@5": 0.9523809523809523
+   },
+   "cross": null
+  },
+  "KCC common named schemes:hybrid": {
+   "all": {
+    "n": 84,
+    "MRR": 0.885138661285781,
+    "recall@5": 0.8234126984126985,
+    "hit@1": 0.8333333333333334,
+    "hit@3": 0.9285714285714286,
+    "hit@5": 0.9404761904761905
    },
    "cross": null
   },
@@ -262,18 +306,18 @@
   },
   "dims2048": {
    "n": 40,
-   "MRR": 0.8573888888888888,
+   "MRR": 0.8553055555555555,
    "recall@5": 0.8916666666666666,
    "hit@1": 0.8,
-   "hit@3": 0.925,
+   "hit@3": 0.9,
    "hit@5": 0.95
   },
   "dims1024": {
    "n": 40,
-   "MRR": 0.8389756944444444,
+   "MRR": 0.8368923611111111,
    "recall@5": 0.8958333333333334,
    "hit@1": 0.75,
-   "hit@3": 0.95,
+   "hit@3": 0.925,
    "hit@5": 0.95
   },
   "dims512": {
@@ -1419,19 +1463,19 @@
    "rel": [
     "pm-yasasvi"
    ],
-   "first_rank": 3,
+   "first_rank": 4,
    "top3": [
-    "ms-csspostmsossi",
     "ms-csspremsobcsi",
-    "pm-yasasvi"
+    "ms-dacssiselosobcebc",
+    "ms-csspostmsossi"
    ],
-   "top_score": 0.8423357582092286,
+   "top_score": 0.8903193330764771,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": false,
-   "hit@3": true,
+   "hit@3": false,
    "hit@5": true,
-   "rr": 0.3333333333333333
+   "rr": 0.25
   },
   {
    "q": "ghar mein toilet banwane ke liye sarkari paisa",
@@ -2978,19 +3022,19 @@
    "rel": [
     "ms-kalia"
    ],
-   "first_rank": 2,
+   "first_rank": 1,
    "top3": [
-    "ms-kalias",
     "ms-kalia",
+    "ms-kalias",
     "ms-kvny"
    ],
-   "top_score": 0.8061769199371338,
+   "top_score": 0.8158907961845399,
    "cross": false,
    "recall@5": 1.0,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 1.0
   },
   {
    "q": "Farmer wants to know information under Crop Insurance Scheme ?",
@@ -3047,7 +3091,7 @@
     "pm-kisan",
     "pmgkay"
    ],
-   "top_score": 0.7478028535842896,
+   "top_score": 0.7978028535842896,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -3067,7 +3111,7 @@
     "ms-kky",
     "ms-bsyrj"
    ],
-   "top_score": 0.7647560834884644,
+   "top_score": 0.8147560834884644,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,
@@ -3184,19 +3228,19 @@
    "rel": [
     "pm-kusum"
    ],
-   "first_rank": 6,
+   "first_rank": 1,
    "top3": [
+    "pm-kusum",
     "ms-sdvay",
-    "ms-cmdrsr",
-    "ms-sbsky"
+    "ms-cmdrsr"
    ],
-   "top_score": 0.6840738844871521,
+   "top_score": 0.7117575883865357,
    "cross": false,
-   "recall@5": 0.0,
-   "hit@1": false,
-   "hit@3": false,
-   "hit@5": false,
-   "rr": 0.16666666666666666
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
   },
   {
    "q": "query about seed subsidy",
@@ -3406,19 +3450,19 @@
    "rel": [
     "pm-kisan-maandhan"
    ],
-   "first_rank": 2,
+   "first_rank": 1,
    "top3": [
-    "pm-kisan",
     "pm-kisan-maandhan",
+    "pm-kisan",
     "ms-ky-smsp"
    ],
-   "top_score": 0.7674439549446106,
+   "top_score": 0.8119298100471497,
    "cross": false,
    "recall@5": 1.0,
-   "hit@1": false,
+   "hit@1": true,
    "hit@3": true,
    "hit@5": true,
-   "rr": 0.5
+   "rr": 1.0
   },
   {
    "q": "ASKING ABOUT SOLAR PUMP SCHEME ?",
@@ -3446,19 +3490,19 @@
    "rel": [
     "pm-sym"
    ],
-   "first_rank": 7,
+   "first_rank": 1,
    "top3": [
+    "pm-sym",
     "pmmvy",
-    "ms-cmdrsr",
-    "pm-kisan-maandhan"
+    "ms-cmdrsr"
    ],
-   "top_score": 0.6993073225021362,
+   "top_score": 0.7274800419807435,
    "cross": false,
-   "recall@5": 0.0,
-   "hit@1": false,
-   "hit@3": false,
-   "hit@5": false,
-   "rr": 0.14285714285714285
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
   },
   {
    "q": "TELL ME ABOUT SUBSIDY ON POLY HOUSE ?",
@@ -3492,7 +3536,7 @@
     "pmmvy",
     "pmay-g"
    ],
-   "top_score": 0.7688800692558289,
+   "top_score": 0.8188800692558289,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,

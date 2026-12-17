@@ -9,6 +9,8 @@
 4. For each question we pooled the top 5 from Scheme Saathi and from keyword search. Claude, the AI assistant used to build this project, judged which catalogue schemes answer the question in the caller's state or nationally, and searched the catalogue by name for answers that neither method found. This judging is **not part of the product**, and the labels are open in `kcc_questions.json` for anyone to check.
 5. 20 of the 64 questions have **no answering scheme in our catalogue**, so they are not scored. They are listed with `"no_answer_in_catalogue": true`. Examples are Bihar's diesel subsidy, MP's Jai Kisan loan waiver, Bangla Shasya Bima and Annadatha Sukhibhava. That is a data gap, and it is reported as one.
 
+6. **A second batch (`"set": "kcc-2"`, 84 questions)** takes the rest of the specific questions from the same 424, which are mostly common ones that name a well-known scheme ("Asked about kisan credit card", "PMFBY scheme", "Pradhan Mantri Kisan Maan-Dhan Yojana"). They were labelled by topic rules (credit card → KCC, fasal bima → PMFBY…), and every label was then read and checked. These are easier, because the scheme is named, so they are reported **separately** from the 44 specific-need questions.
+
 **How it is scored:** each question is searched with the caller's state from the KCC record, as if the farmer had picked it in the sidebar. A question is right if an answering scheme comes first, or is in the top 5.
 
 **Caveats:**

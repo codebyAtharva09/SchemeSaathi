@@ -5,7 +5,8 @@
   "kcc_state": "BIHAR",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "INFORMATION REGARDING THE SUBSIDY ON AGRICULTURAL MACHINERY",
@@ -14,7 +15,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-smam"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "KALIA scheme",
@@ -23,7 +25,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-kalia"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Farmer wants to know information under Crop Insurance Scheme ?",
@@ -34,7 +37,8 @@
    "ms-wbcism",
    "pmfby",
    "ms-nai"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO SUBSIDY OF POWER TILLER",
@@ -44,7 +48,8 @@
   "rel": [
    "ms-ky",
    "ms-smam"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKING PM FASAL BIMA YOJNA",
@@ -53,7 +58,8 @@
   "lang": "en-kcc",
   "rel": [
    "pmfby"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO KISAN CREDIT CARD ?",
@@ -62,7 +68,8 @@
   "lang": "en-kcc",
   "rel": [
    "kcc"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO SUBSIDY ON SOLAR PLANT ?",
@@ -73,7 +80,8 @@
    "pmsuryaghar",
    "pm-kusum",
    "ms-gcrsp-p2"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "farmer want to information about jai kisan rin mafi yojna?",
@@ -81,7 +89,8 @@
   "kcc_state": "MADHYA PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "--ASKED ABOUT TO SUBSIDY OF BARBED WIRE FANCING ?",
@@ -90,7 +99,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-kkt"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO SUBSIDY ON VERMICOMPOST UNIT ?",
@@ -99,7 +109,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-vi"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO SUBSIDY OF Plastic Tunnel / Law-Tunnel ?",
@@ -109,7 +120,8 @@
   "rel": [
    "ms-ptlt",
    "ms-wit"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "FARMER ASKED INFORMATION ON CROP LOANS",
@@ -118,7 +130,8 @@
   "lang": "en-kcc",
   "rel": [
    "kcc"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Asked about Raithavidyanidhi",
@@ -126,7 +139,8 @@
   "kcc_state": "KARNATAKA",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "Information about subsidy on fencing?",
@@ -134,7 +148,8 @@
   "kcc_state": "UTTAR PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO SUBSIDY ON KUSUM YOJANA ?",
@@ -143,7 +158,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-kusum"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "farmer want to know information about mukhymantri kisan jankalyan scheme ?",
@@ -151,7 +167,8 @@
   "kcc_state": "MADHYA PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "query about seed subsidy",
@@ -160,7 +177,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-ky-smsp"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "How to get the benefit of drought..?",
@@ -169,7 +187,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-cmdrs"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Asking about solar pump information..?",
@@ -178,7 +197,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-kusum"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "How is a farmer producer organization formed?",
@@ -186,7 +206,8 @@
   "kcc_state": "UTTAR PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "Information about loan waiver of Kisan Credit Card.?",
@@ -194,7 +215,8 @@
   "kcc_state": "UTTAR PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "FARMER ASKED ABOUT SUBSIDY ON PIPELINE ?",
@@ -203,7 +225,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-spk"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "query about mukhymantri Sukhkad Rahat Yojana",
@@ -212,7 +235,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-cmdrs"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Ask about government scheme PM Tractor",
@@ -223,7 +247,8 @@
    "ms-afphfe",
    "ms-agr50s-apt",
    "ms-afmtptfm"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKING ABOUT BANGLA SHASYA BIMA YOJONA",
@@ -231,7 +256,8 @@
   "kcc_state": "WEST BENGAL",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "TELL ME ABOUT SUBSIDY OF AONLA",
@@ -240,7 +266,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-nfbks"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Gehu ke beez ki subsidy ki jankari ...?",
@@ -249,7 +276,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-ky-smsp"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Provide information for government scheme in sub-mission on agricultural mechanisation (SMAM) ?",
@@ -258,7 +286,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-smam"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "TELL ME ABOUT PEARL FARMING TRANING ?",
@@ -266,7 +295,8 @@
   "kcc_state": "RAJASTHAN",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "Farmer asked about Wire fencing scheme of GOG.",
@@ -275,7 +305,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-wfafcp"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Information about registration process of Meri Fasal Mera Byora ?",
@@ -283,7 +314,8 @@
   "kcc_state": "HARYANA",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "INFORMATION REGARDING KISAN MAN DHAN YOJNA ?",
@@ -292,7 +324,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-kisan-maandhan"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKING ABOUT SOLAR PUMP SCHEME ?",
@@ -301,7 +334,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-kusum"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Tell me about of PMSYM Scheme ?",
@@ -310,7 +344,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-sym"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "TELL ME ABOUT SUBSIDY ON POLY HOUSE ?",
@@ -319,7 +354,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-gh"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Pradhan mantri shramyogi mandhan yojana ki jankari de?",
@@ -328,7 +364,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-sym"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKING ABOUT THE KRISHI PENSION YOJANA.",
@@ -337,7 +374,8 @@
   "lang": "en-kcc",
   "rel": [
    "pm-kisan-maandhan"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO SUBSIDY ON SPRINKLER",
@@ -347,7 +385,8 @@
   "rel": [
    "ms-fsr",
    "ms-mss"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "FARMER ASKED ABOUT MAHA DBT SCHEME ?",
@@ -355,7 +394,8 @@
   "kcc_state": "MAHARASHTRA",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "farmer asked about the cm Prime Minister's Drought Relief Scheme?",
@@ -363,7 +403,8 @@
   "kcc_state": "MAHARASHTRA",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "DRIP IRRIGATION RELATED QUERY",
@@ -372,7 +413,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-pmksypdmc"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ASKED ABOUT TO RAJIV GANDHI KRISHAK SATHI YOJANA?",
@@ -381,7 +423,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-rgkssy"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Agricultural Input Grant Scheme (2019-20)",
@@ -390,7 +433,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-kiay"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Khat talab yojna kee jankari de ?",
@@ -398,7 +442,8 @@
   "kcc_state": "UTTAR PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "TELL ME ABOUT SUBSIDY ON DAIRY MILCH ANIMALS BY NABARD BANK",
@@ -406,7 +451,8 @@
   "kcc_state": "RAJASTHAN",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "ask about krushi sahay package",
@@ -416,7 +462,8 @@
   "rel": [
    "ms-mksy",
    "ms-cisfnc"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "bore well subsidy details",
@@ -424,7 +471,8 @@
   "kcc_state": "TAMILNADU",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "Ask about Document for Indigenous cow based natural farming",
@@ -434,7 +482,8 @@
   "rel": [
    "ms-smpacmetf",
    "ms-tpfafnfd"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Ask for Tractor Subsidy",
@@ -445,7 +494,8 @@
    "ms-afphfe",
    "ms-afmtptfm",
    "ms-agr50s-apt"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Ask about government announced any help for non seasonal rainfall",
@@ -454,7 +504,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-cisfnc"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "ANNADATHA SUKHIBHAVA SCHEME",
@@ -462,7 +513,8 @@
   "kcc_state": "ANDHRA PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "asked about pantpradhan rojgar nirmiti karyakram scheme",
@@ -471,7 +523,8 @@
   "lang": "en-kcc",
   "rel": [
    "pmegp"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "farmer want to know information about Bhavantar Yojna ?",
@@ -479,7 +532,8 @@
   "kcc_state": "MADHYA PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "Pashu Palan hatu pangikaran ki jankari den.........?",
@@ -487,7 +541,8 @@
   "kcc_state": "UTTAR PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "NALKOOP YOJANA",
@@ -496,7 +551,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-mnny"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "GOAT FARMING SUBSIDY ?",
@@ -506,7 +562,8 @@
   "rel": [
    "ms-gsgos",
    "ms-eebdsrs"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Laser Land Leveler ki jankari..?",
@@ -515,7 +572,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-smam"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Phasal avashesh prabandhan Yojana information.......?",
@@ -523,7 +581,8 @@
   "kcc_state": "UTTAR PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "TELL ME ABOUT THE SUBSIDY ON DIGGI ?",
@@ -532,7 +591,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-dr"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Fasal wale khet me baadh aa gai hai,fasal nasht ho gai hai?",
@@ -541,7 +601,8 @@
   "lang": "en-kcc",
   "rel": [
    "pmfby"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "Information regarding subsidy assistance on Borewell ?",
@@ -549,7 +610,8 @@
   "kcc_state": "HIMACHAL PRADESH",
   "lang": "en-kcc",
   "rel": [],
-  "no_answer_in_catalogue": true
+  "no_answer_in_catalogue": true,
+  "set": "kcc-1"
  },
  {
   "q": "subcidy for farm pond",
@@ -558,7 +620,8 @@
   "lang": "en-kcc",
   "rel": [
    "ms-chief-minister-sustainable-agriculture-irrigation-scheme"
-  ]
+  ],
+  "set": "kcc-1"
  },
  {
   "q": "FARMER ASKED ABOUT TO SUBSIDY ON ROTAVATOR ?",
@@ -568,6 +631,898 @@
   "rel": [
    "ms-ky",
    "ms-smam"
-  ]
+  ],
+  "set": "kcc-1"
+ },
+ {
+  "q": "farmer wants to know information about agriculture insurance?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Query Related to Pradhan Mantri fasal Bima Yojana",
+  "state": "Jharkhand",
+  "kcc_state": "JHARKAND",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer wants to know information about crop insurance scheme ?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TELL ME KISAN CREDIT CARD INFORMATION ?",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information about related to solar pump subsidy..?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Tell me about subsidy of barbed wire fencing ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kkt"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information about in kisan credit card related ?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer wants to know information about Subsidy on Agriculture Machinery?",
+  "state": "Chhattisgarh",
+  "kcc_state": "CHHATTISGARH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam",
+   "ms-ky"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about kisan credit card.",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asking about Kisan Credit Card",
+  "state": "Assam",
+  "kcc_state": "ASSAM",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information about Kisan credit card..?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about FASAL BHIMA yojana",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information about kisan credit card ?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Rajasthan subsidy on solar power plant",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "FARMER ASKED ABOUT KISAN CREDIT CARD ?",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer wants to know information related to Prime Minister Crop Insurance Scheme?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "--TELL ME ABOUT SUBSIDY ON SUBSIDY ON MULTI CROP THRESHER",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam",
+   "ms-ky"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about kisan Credit card scheme.",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY ON PIPE LINE ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-spk"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TEKK ME ABOUT OF SUBSIDY IN THRESHAR ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam",
+   "ms-ky"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "goverment scheme of pradhanmantri kisan maandhan yojna",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "ASKED ABOUT Pradhan MANTRI KISAN MAAN DHAN YOJANA",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer need information & eligibility criteria for enrollment in Pradhan Mantri Kisan Maan-Dhan Yojna (PM-KMY)?",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Pradhan Mantri Kisan Maan Dhan Yojna releted query",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "farmer want to know about Prime Minister Shram Yogi Maandhan Yojana?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Tell about information of Pradhan Mantri Shram Yogi Maan Dhan Scheme?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "1) What is Pradhan Mantri Kisan Maan-dhan Yojana (PM-KMY) ?",
+  "state": "Jharkhand",
+  "kcc_state": "JHARKAND",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about kisan Maan Dhan Yojan",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "tell me about Pradhan Mantri Shram Yogi Maan-dhan (PMSYM)",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Ask about pradhanmantri kisan man dhan yojna",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about pradhan mantri fasal bima yojana",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Fasal bima youjana query",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Fasal Bima Yojna",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "PMFBY scheme",
+  "state": "Odisha",
+  "kcc_state": "ODISHA",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about Pradhan Mantri Kisan mandan yojana(PM-KMY)",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "ASKING ABOUT PM KISAM MANDHAN YOJANA",
+  "state": "Assam",
+  "kcc_state": "ASSAM",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Pradhan Mantri Shram Yogi Mandhan Yojana Informetion ?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "How to apply for Pradhan Mantri Shram Yogi Man-Dhan Pension Scheme?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about pradhan shram yogi mandhan pension yojana.",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "asked about Pradhan Mantri Kisan Maan-Dhan Yojana",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Provide information regarding crop insurance. ?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Tell me about subsidy on sprinkler system ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-fsr",
+   "ms-mss",
+   "ms-pmksypdmc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information regarding subsidies on Solar pump?",
+  "state": "Haryana",
+  "kcc_state": "HARYANA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Query of Pradhan Mantri Fasal Bima Yojana.....?",
+  "state": "Jharkhand",
+  "kcc_state": "JHARKAND",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information regarding Prime Minister Crop Insurance Scheme...?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information about Kisan Credit Card?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "ask about crop insurance",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Want to know seed subsidy",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ky-smsp"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer need information regarding registration for seed drill purchasing on subsidy.",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam",
+   "ms-ky"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer want to know information about agriculture machinery under Government subsidy scheme ?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam",
+   "ms-ky"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Ask about Pradhan Mantri Fasal Bima Yojana",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "INFORMATION REGARDING SUBSIDY ON WHEAT SEED 2022 ?",
+  "state": "Punjab",
+  "kcc_state": "PUNJAB",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ky-smsp"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "ASKING ABOUT KISAN CREDIT CARD.",
+  "state": "West Bengal",
+  "kcc_state": "WEST BENGAL",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Kisan Credit Card Query",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information regarding kisan credit card ?",
+  "state": "Punjab",
+  "kcc_state": "PUNJAB",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TELL ME ABOUT KISAN CREDIT CARD",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY OF LEMON ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-nfbks"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about PM Fasal Bhima Yojana",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer needs information regarding kisan credit card?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information About in Bank Kisan Credit Card",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "want to know about input subsidy scheme",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kiay"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "AGRICULTURE INPUT SUBSIDY",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kiay"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY ON SOLAR PLANT ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Tell Me About Pradhan Mantri Fasal Bima Yojana ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "information regarding Pradhan Mantri Fasal bima yojana ?",
+  "state": "Haryana",
+  "kcc_state": "HARYANA",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer asked pradhanmantri kisan man dhan yojna Information",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "KALIA SCHEME.",
+  "state": "Odisha",
+  "kcc_state": "ODISHA",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kalia"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Information about rotavator subsidy...?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam",
+   "ms-ky"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "ABOUT KALIA SCHEME",
+  "state": "Odisha",
+  "kcc_state": "ODISHA",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kalia"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer asked information of Kisan credit card",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked about pradhan mantri kisan mandhan yojana (PM-KMY)",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Ask about kisan pension yojana",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Pradhan Mantri Kisan Pension Yojna ( Mandhan Yojna)",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "What is Pradhan Mantri Kisan Maan-dhan Yojana (PM-KMY) ?",
+  "state": "Jharkhand",
+  "kcc_state": "JHARKAND",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "TELL ME ABOUT SOLAR PALNT SUBSIDY",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "FASAL BIMA YOJANA",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "pm mandhan yojna related information",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Tell Me About Prime Minister Shram Yogi Maandhan Pension Scheme ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Farmer want to know information about solar pump scheme ?",
+  "state": null,
+  "kcc_state": "NA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "ASK ABOUT THE CROP LOAN",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "tell me about kcc",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "solar pump ke bare me jankari chahiye",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "WANT TO KNOW ABOUT KISAN CREDIT CARD",
+  "state": "West Bengal",
+  "kcc_state": "WEST BENGAL",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
+ },
+ {
+  "q": "Asked query related to Kisan credit card scheme",
+  "state": "Kerala",
+  "kcc_state": "KERALA",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ],
+  "set": "kcc-2"
  }
 ]
