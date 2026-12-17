@@ -126,10 +126,46 @@ STATE_BONUS = 0.02
 OTHER_STATE_PENALTY = 0.0
 
 
+# Scheme names people actually say or type (plain string matching, no model). When a question names a scheme,
+# that scheme should not lose to a similar-sounding one (e.g. "Kisan Maan-Dhan" vs "PM-KISAN").
+NAME_BONUS = 0.05
+EXTRA_ALIASES = {
+    "pm-kisan-maandhan": ["kisan maandhan", "kisan maan dhan", "kisan man dhan", "kisan mandhan", "pm-kmy", "pmkmy", "kisan pension"],
+    "pm-sym": ["shram yogi", "shramyogi", "pmsym", "pm-sym", "shram maan dhan", "shram maandhan"],
+    "pmfby": ["fasal bima", "fasal bhima", "fasal beema", "pmfby"], "kcc": ["kisan credit card", "kcc"],
+    "ms-kalia": ["kalia"], "pm-kisan": ["kisan samman nidhi", "pm-kisan", "pm kisan"], "pm-kusum": ["kusum"],
+    "pmuy": ["ujjwala"], "pmjay": ["ayushman"], "mgnrega": ["mgnrega", "nrega", "manrega"], "pmay-g": ["awas yojana gramin"],
+}
+
+
+def _squash(x):
+    return re.sub(r"[^a-z0-9\u0900-\u0DFF]+", "", x.lower())
+
+
+def _aliases():
+    out = {}
+    for s in SCHEMES:
+        names = [m.strip() for m in re.findall(r"\(([^)]{3,15})\)", s["name"]) if re.search(r"[A-Z]{3,}", m)]
+        names += EXTRA_ALIASES.get(s["id"], [])
+        out[s["id"]] = {_squash(n) for n in names if len(_squash(n)) >= 3}
+    return out
+
+
+ALIASES = _aliases()
+
+
+def named_schemes(query):
+    q = _squash(query)
+    return {sid for sid, al in ALIASES.items() if any(a in q for a in al)}
+
+
 def apply_priors(best, query, profile_state=None):
     named = states_in(query) | ({profile_state} if profile_state else set())
+    called = named_schemes(query)
     out = {}
     for sid, (sc, k) in best.items():
+        if sid in called:
+            sc += NAME_BONUS
         st = BY_ID[sid]["state"]
         if not named:
             sc += CENTRAL_BONUS if st == "ALL" else 0.0
