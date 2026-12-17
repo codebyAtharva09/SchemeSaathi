@@ -1,5 +1,7 @@
 # Scheme Saathi — find government schemes by describing your life, in your language
 
+[![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 11 offline tests run on a fresh checkout on every push, so the repo works as cloned.
+
 **Team Regnum Carya · BharatGen Embeddathon 2026 (Techfest, IIT Bombay) · Sample problem: Government schemes finder**
 
 **Slides:** [extra/SchemeSaathi_slides.pptx](extra/SchemeSaathi_slides.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
