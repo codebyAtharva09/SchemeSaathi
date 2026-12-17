@@ -92,7 +92,17 @@ Threshold 0.721 = midpoint between the lowest real dev query (0.750) and the hig
 | Dev (used to set it) | 10/10 | 0/44 |
 | **Held-out** | **8/8** | **0/40** |
 
-Search time once the query is embedded: 97.59 ms per query (laptop CPU, NumPy).
+Search time once the query is embedded: 109.39 ms per query (laptop CPU, NumPy).
+
+### 7. Is the gain over keyword search real? (95% paired bootstrap intervals, 2,000 resamples)
+
+| Test set | Questions | Gain in 'right first' | Gain in 'right in top 5' |
+|---|---|---|---|
+| Real farmers, specific (KCC) | 44 | +23 pts (+7 to +41) | +25 pts (+14 to +39) |
+| Real farmers, scheme named (KCC) | 84 | +27 pts (+15 to +38) | +12 pts (+5 to +20) |
+| Held-out | 40 | +48 pts (+28 to +65) | +57 pts (+40 to +72) |
+| Catalogue | 47 | +34 pts (+19 to +49) | +47 pts (+32 to +62) |
+An interval that stays above 0 means the gain is very unlikely to be luck of the question sample.
 
 ### 6. Every query where the top result was not a correct scheme (42)
 
