@@ -1,6 +1,6 @@
 import { useMemo } from "react";
 import Icon from "./Icon.jsx";
-import { filterItems } from "../logic.js";
+import { filterItems, closestItems } from "../logic.js";
 import { langByCode, matchesLanguage } from "../languages.js";
 import { hasUI } from "../i18n.js";
 
@@ -8,20 +8,23 @@ const LIVE_URL = import.meta.env.VITE_LIVE_APP_URL || "";
 const shadow = "[text-shadow:0_2px_12px_rgba(0,0,0,0.75),0_1px_3px_rgba(0,0,0,0.85)]";
 
 export default function Hero({ T, choice, items, draft, setDraft, onPick, live, onAsk, busy, askErr }) {
-  const typed = useMemo(() => (draft.trim() ? filterItems(items, { text: draft }).slice(0, 6) : []), [items, draft]);
+  const hits = useMemo(() => (draft.trim() ? filterItems(items, { text: draft }).slice(0, 6) : []), [items, draft]);
+  // no saved question contains the text: offer the saved questions sharing the most words, but never pick one on Enter
+  const near = useMemo(() => (draft.trim() && !hits.length && !live ? closestItems(items, draft) : []), [items, draft, hits, live]);
+  const typed = hits.length ? hits : near;
   const examples = useMemo(() => items.filter((i) => i.src === "example"), [items]);
   // the "saved questions" menu follows the chosen language: only questions really written in it
   const L = langByCode(choice);
   const inLang = useMemo(() => (choice === "en" ? examples : items.filter((i) => matchesLanguage(i, choice))), [items, examples, choice]);
   const note = !L || choice === "en" ? "" : hasUI(choice) ? T.trNote : inLang.length ? T.langNoteSome(L.en, inLang.length) : T.langNoteNone(L.en);
   const empty = !draft.trim();
-  const none = !empty && typed.length === 0 && !live;   // with the server running, any question can be searched
+  const none = !empty && hits.length === 0 && !live;   // with the server running, any question can be searched
   const submit = (e) => {
     e.preventDefault();
     const exact = items.find((i) => i.q.trim().toLowerCase() === draft.trim().toLowerCase());
     if (exact) return onPick(exact);                    // already stored: show it at once
     if (live) return onAsk(draft);
-    if (typed[0]) onPick(typed[0]);
+    if (hits[0]) onPick(hits[0]);
   };
 
   return (

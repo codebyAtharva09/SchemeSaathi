@@ -87,3 +87,15 @@ test("saved questions are matched to a language by its code or script, never gue
   assert.equal(matchesLanguage({ lang: "hinglish", q: "ghar mein toilet" }, "hi"), false);
   assert.equal(matchesLanguage({ lang: "bn-roman", q: "ami" }, "bn"), false);
 });
+
+test("closestItems suggests saved questions sharing typed words", async () => {
+  const { closestItems } = await import("./logic.js");
+  const items = [
+    { q: "subsidy on sprinkler irrigation", label: "" },
+    { q: "pension for old farmers", label: "" },
+    { q: "ਪੈਨਸ਼ਨ ਸਕੀਮ", label: "" },
+  ];
+  assert.equal(closestItems(items, "old age pension please")[0].q, "pension for old farmers");
+  assert.equal(closestItems(items, "ਪੈਨਸ਼ਨ")[0].q, "ਪੈਨਸ਼ਨ ਸਕੀਮ");
+  assert.equal(closestItems(items, "zz").length, 0);
+});

@@ -33,6 +33,23 @@ export function filterItems(items, { text = "", src = "", lang = "" }) {
   );
 }
 
+// When no saved question contains the typed text, rank saved questions by the typed words they share, rare words
+// counting more (IDF), so "घर" outweighs "मुझे". Plain word overlap in the browser: no model call. Only suggests saved searches.
+const wordsOf = (t) => new Set(t.toLowerCase().split(/[^\p{L}\p{M}\p{N}]+/u).filter((w) => w.length > 1));
+export function closestItems(items, text, n = 6) {
+  const qw = wordsOf(text);
+  if (!qw.size) return [];
+  const sets = items.map((i) => wordsOf(i.q + " " + (i.label || "")));
+  const df = {};
+  for (const w of qw) df[w] = sets.reduce((c, s) => c + (s.has(w) ? 1 : 0), 0);
+  return items
+    .map((i, k) => { let sc = 0; for (const w of qw) if (sets[k].has(w)) sc += Math.log(1 + items.length / df[w]); return [sc / Math.sqrt(sets[k].size || 1), sc, i]; })
+    .filter(([, sc]) => sc > 0)
+    .sort((x, y) => y[0] - x[0])
+    .slice(0, n)
+    .map(([, , i]) => i);
+}
+
 export const scorePct = (score) => Math.max(0, Math.min(100, Math.round(((score - 0.4) / 0.5) * 100)));
 
 export function statesOf(items) {
