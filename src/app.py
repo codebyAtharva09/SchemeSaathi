@@ -84,8 +84,8 @@ with tab_search:
     if query.strip():
         q = query.strip()
         st.query_params["q"] = q
-        new_call = mode != "bm25" and E.api_available() and not E.is_cached(q)
-        if mode != "bm25" and not E.api_available() and not E.is_cached(q):
+        new_call = mode != "bm25" and E.api_available() and not E.is_cached(S.normalize_query(q))
+        if mode != "bm25" and not E.api_available() and not E.is_cached(S.normalize_query(q)):
             st.info("The Param 2 Embedding event API is offline, so this new query uses keyword search. The example queries above use stored Param 2 vectors.")
         out = S.search(q, profile, top_k=top_k, hide_ineligible=hide, mode=mode, dims=None if dims == 2048 else dims)
         if new_call and out["mode"] != "bm25-fallback":

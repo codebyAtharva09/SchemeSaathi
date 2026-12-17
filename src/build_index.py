@@ -17,9 +17,10 @@ if __name__ == "__main__":
     print(f"indexed {build_index()} scheme chunks (documents: no instruction)")
     from update_index import write_meta
     write_meta()   # fingerprints, so update_index.py can later re-embed only what changed
-    evalq = [q["q"] for f in ("queries", "out_of_scope", "heldout_queries", "heldout_out_of_scope")
-             for q in load(f"../evaluation/{f}.json")]
-    demo = [e["q"] for e in load("data/examples.json")]
+    from search import normalize_query
+    evalq = [normalize_query(q["q"]) for f in ("queries", "out_of_scope", "heldout_queries", "heldout_out_of_scope",
+                                               "catalogue_queries", "kcc/kcc_questions") for q in load(f"../evaluation/{f}.json")]
+    demo = [normalize_query(e["q"]) for e in load("data/examples.json")]
     E.embed_texts(evalq + demo, kind="query")                              # product instruction
     E.embed_texts(evalq, kind="query", instruction=E.GENERIC_INSTRUCTION)  # ablation: model card's generic one
     E.embed_texts(evalq, kind="query", instruction=None)                   # ablation: no instruction

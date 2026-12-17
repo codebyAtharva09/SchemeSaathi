@@ -141,8 +141,18 @@ def apply_priors(best, query, profile_state=None):
     return out
 
 
+def normalize_query(q):
+    """Plain text clean-up, no model: helpline logs and SMS are often typed in CAPITALS, which the model reads badly."""
+    q = " ".join(q.split()).strip(" -–—.?!")
+    letters = [c for c in q if c.isascii() and c.isalpha()]
+    if letters and sum(c.isupper() for c in letters) / len(letters) > 0.6:
+        q = q.lower()
+    return q
+
+
 def rank(query, mode=DEFAULT_MODE, dims=None, instruction="default", qvec=None, priors=True, profile_state=None):
     """Return [(scheme_id, score, matched_kind)] best first, plus the mode actually used."""
+    query = normalize_query(query)
     if mode in ("dense", "hybrid"):
         try:
             dense = _best_per_scheme(dense_chunk_scores(query, dims, instruction, qvec))
