@@ -29,6 +29,15 @@ People who need welfare schemes most and are least able to find them: farmers, w
 | **Catalogue:** 47 schemes drawn at random from the 4,706, one question each, mostly in Indian languages | 26% / 32% | **60% / 79%** |
 | Cross-language questions only (held-out) | 6% / 12% | **82% / 100%** |
 
+**Is the gain real?** Paired bootstrap, 95% intervals, 2,000 resamples of the questions. Every interval stays above zero:
+
+| Test set | Gain over keyword search: right first | Right in top 5 |
+|---|---|---|
+| Real farmers, specific (44) | +23 pts (+7 to +41) | +25 pts (+14 to +39) |
+| Real farmers, scheme named (84) | +27 pts (+15 to +38) | +12 pts (+5 to +20) |
+| Held-out situations (40) | +48 pts (+28 to +65) | +57 pts (+40 to +72) |
+| Random catalogue schemes (47) | +34 pts (+19 to +49) | +47 pts (+32 to +62) |
+
 - **Real questions.** Farmers call the Kisan Call Centre about government schemes all the time: 106,066 of 1,000,000 logged calls in the public KCC data. From a random sample we kept 148 specific questions. 128 have an answering scheme in our catalogue and are scored above; the 20 without one are listed as a data gap. Method and caveats: [evaluation/kcc/README.md](evaluation/kcc/README.md).
 - **Strict scoring.** Only the scheme(s) we labelled count, even when another listed scheme would also help.
 - **"No matching scheme" guard.** It refused **8/8** held-out off-topic queries and **0/40** real ones.
