@@ -11,7 +11,7 @@
 |---|---|
 | **Useful, serves India** | 4,735 central and state schemes (essentially the whole myScheme catalogue); questions in 12 Indian languages; 106,066 of 1,000,000 public Kisan Call Centre calls are about schemes |
 | **Works end to end** | [Live demo](https://codebyatharva09.github.io/SchemeSaathi/) with no install or key; live search via the Streamlit app or `src/server/app.py`; 67 automated tests; audit log of every model call |
-| **Quality of results** | Right scheme in the top 5: 95% on held-out questions (keyword search 38%), 89% on real Kisan Call Centre questions (64%), 100% across languages (12%), with 95% confidence intervals ([results](evaluation/results.md)) |
+| **Quality of results** | Right scheme in the top 5: **94.6% on 239 real Kisan Call Centre questions from a random draw of 400, labelled and locked before a single run** (keyword search 81%; [details](evaluation/kcc_v2/RESULTS_V2.md)), 95% on held-out questions (38%), 100% across languages (12%), 79% on schemes drawn at random from the catalogue (32%), all with 95% confidence intervals ([results](evaluation/results.md)) |
 | **Clearly explained** | Every model call listed below, every test question and output in `evaluation/`, every miss and limit published |
 
 **Slides (interactive, open in PowerPoint):** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
@@ -47,6 +47,7 @@ People who need welfare schemes most and are least able to find them: farmers, w
 | **Held-out:** 40 situations ("my husband passed away last year and I am 45…") in 12 languages and 2 romanised scripts | 32% / 38% | **80% / 95%** |
 | **Catalogue:** 47 schemes drawn at random from the catalogue, one question each, mostly in Indian languages | 26% / 32% | **60% / 79%** |
 | Cross-language questions only (held-out) | 6% / 12% | **82% / 100%** |
+| **Real farmers, large random test (added after the freeze):** 239 answerable questions from a random draw of 400 KCC questions, labels locked before one run | 65% / 81% | **82% / 95%** |
 
 **Is the gain real?** Paired bootstrap, 95% intervals, 2,000 resamples of the questions. Every interval stays above zero:
 
