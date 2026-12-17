@@ -99,7 +99,46 @@ def _best_per_scheme(chunk_scores):
     return best
 
 
-def rank(query, mode=DEFAULT_MODE, dims=None, instruction="default", qvec=None):
+# State names as people write them (English, Hindi and the state's own script). Plain string matching, no model.
+STATE_NAMES = {
+    "Maharashtra": ["maharashtra", "महाराष्ट्र", "மகாராஷ்டிர"], "Tamil Nadu": ["tamil nadu", "tamilnadu", "तमिलनाडु", "தமிழ்நாடு", "தமிழகம்"],
+    "Karnataka": ["karnataka", "कर्नाटक", "ಕರ್ನಾಟಕ"], "West Bengal": ["west bengal", "bengal", "बंगाल", "পশ্চিমবঙ্গ", "বাংলা", "மேற்கு வங்க"],
+    "Telangana": ["telangana", "तेलंगाना", "తెలంగాణ"], "Andhra Pradesh": ["andhra", "आंध्र", "ఆంధ్ర"],
+    "Gujarat": ["gujarat", "गुजरात", "ગુજરાત"], "Madhya Pradesh": ["madhya pradesh", "मध्य प्रदेश", "मध्यप्रदेश", "মধ্যপ্রদেশ"],
+    "Jharkhand": ["jharkhand", "झारखंड"], "Odisha": ["odisha", "orissa", "ओडिशा", "ଓଡ଼ିଶା"], "Kerala": ["kerala", "केरल", "കേരള"],
+    "Uttar Pradesh": ["uttar pradesh", "उत्तर प्रदेश"], "Bihar": ["bihar", "बिहार"], "Rajasthan": ["rajasthan", "राजस्थान"],
+    "Punjab": ["punjab", "पंजाब", "ਪੰਜਾਬ"], "Haryana": ["haryana", "हरियाणा"], "Uttarakhand": ["uttarakhand", "उत्तराखंड"],
+    "Assam": ["assam", "असम", "অসম"], "Goa": ["goa", "गोवा"], "Delhi": ["delhi", "दिल्ली"], "Chhattisgarh": ["chhattisgarh", "छत्तीसगढ़"],
+    "Himachal Pradesh": ["himachal", "हिमाचल"], "Puducherry": ["puducherry", "pondicherry", "புதுச்சேரி"],
+}
+
+
+def states_in(query):
+    q = query.lower()
+    return {s for s, names in STATE_NAMES.items() if any(n in q for n in names)}
+
+
+# Ranking priors, chosen on the dev queries only (see evaluate.py): a central scheme applies to everyone, a state
+# scheme only to that state's residents. If the query names a state, that state's schemes are preferred.
+CENTRAL_BONUS = 0.04
+STATE_BONUS = 0.02
+OTHER_STATE_PENALTY = 0.02
+
+
+def apply_priors(best, query, profile_state=None):
+    named = states_in(query) | ({profile_state} if profile_state else set())
+    out = {}
+    for sid, (sc, k) in best.items():
+        st = BY_ID[sid]["state"]
+        if st == "ALL":
+            sc += CENTRAL_BONUS
+        elif named:
+            sc += STATE_BONUS if st in named else -OTHER_STATE_PENALTY
+        out[sid] = (sc, k)
+    return out
+
+
+def rank(query, mode=DEFAULT_MODE, dims=None, instruction="default", qvec=None, priors=True, profile_state=None):
     """Return [(scheme_id, score, matched_kind)] best first, plus the mode actually used."""
     if mode in ("dense", "hybrid"):
         try:
@@ -108,7 +147,7 @@ def rank(query, mode=DEFAULT_MODE, dims=None, instruction="default", qvec=None):
             dense, mode = None, "bm25-fallback"
     bm = _best_per_scheme(_bm25.scores(query))
     if mode == "dense":
-        best = dense
+        best = apply_priors(dense, query, profile_state) if priors else dense
     elif mode == "hybrid":   # reciprocal rank fusion, k=60
         rd = {s: i for i, (s, _) in enumerate(sorted(dense.items(), key=lambda kv: -kv[1][0]))}
         rb = {s: i for i, (s, _) in enumerate(sorted(bm.items(), key=lambda kv: -kv[1][0]))}
@@ -149,7 +188,7 @@ def config():
 
 def search(query, profile=None, top_k=5, hide_ineligible=True, mode=DEFAULT_MODE, dims=None):
     profile = profile or {}
-    ranked, used = rank(query, mode, dims)
+    ranked, used = rank(query, mode, dims, profile_state=profile.get("state"))
     results = []
     for sid, sc, kind in ranked:
         s = BY_ID[sid]
