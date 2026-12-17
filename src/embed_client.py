@@ -134,3 +134,22 @@ def is_cached(text, kind="query", instruction="default"):
     elif instruction == "default":
         instruction = QUERY_INSTRUCTION
     return _key(text, instruction) in _load_cache()
+
+
+def embed_docs(texts, workers=6, batch=32, dims=1024, progress=None):
+    """Embed many documents (no instruction) without the JSON cache. Returns float16 (n, dims), L2-normalised."""
+    from concurrent.futures import ThreadPoolExecutor
+    batches = [texts[i:i + batch] for i in range(0, len(texts), batch)]
+    out = [None] * len(batches)
+
+    def work(i):
+        v = np.array(_call_api(batches[i], None), dtype=np.float32)[:, :dims]
+        v /= np.linalg.norm(v, axis=1, keepdims=True) + 1e-12
+        return i, v.astype(np.float16)
+
+    with ThreadPoolExecutor(workers) as ex:
+        for n, (i, v) in enumerate(ex.map(work, range(len(batches))), 1):
+            out[i] = v
+            if progress and n % 20 == 0:
+                progress(n, len(batches))
+    return np.concatenate(out)

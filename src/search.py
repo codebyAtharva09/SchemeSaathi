@@ -11,9 +11,12 @@ import numpy as np
 import embed_client as E
 
 ROOT = Path(__file__).parent
-SCHEMES = json.loads((ROOT / "data" / "schemes.json").read_text("utf-8"))
+CURATED = json.loads((ROOT / "data" / "schemes.json").read_text("utf-8"))
+_ms = ROOT / "data" / "myscheme.json"
+SCHEMES = CURATED + (json.loads(_ms.read_text("utf-8")) if _ms.exists() else [])
+DOC_DIMS = 1024  # Matryoshka: 1024 scored the same as 2048 in our test, at half the memory
 BY_ID = {s["id"]: s for s in SCHEMES}
-INDEX_FILE = ROOT / "cache" / "index.npz"
+INDEX_FILE = ROOT / "cache" / "index.npy"
 CONFIG_FILE = ROOT / "cache" / "config.json"
 CHUNK_KINDS = ["overview", "eligibility", "benefits"]
 DEFAULT_MODE = "dense"
@@ -29,8 +32,9 @@ CHUNKS = chunk_list()
 
 # ---------- dense (Param 2 Embedding) ----------
 def build_index():
-    vecs = E.embed_texts([c["text"] for c in CHUNKS], kind="doc")
-    np.savez_compressed(INDEX_FILE, vecs=vecs)
+    vecs = E.embed_docs([c["text"] for c in CHUNKS], dims=DOC_DIMS,
+                        progress=lambda n, t: print(f"  {n}/{t} batches", flush=True))
+    np.save(INDEX_FILE.with_suffix(".npy"), vecs)
     return len(CHUNKS)
 
 
@@ -40,7 +44,7 @@ _vecs = None
 def doc_vecs(dims=None):
     global _vecs
     if _vecs is None:
-        _vecs = np.load(INDEX_FILE)["vecs"]
+        _vecs = np.load(INDEX_FILE).astype(np.float32)
         assert len(_vecs) == len(CHUNKS), "index is stale: run python build_index.py"
     v = _vecs[:, :dims] if dims else _vecs
     return v / (np.linalg.norm(v, axis=1, keepdims=True) + 1e-12)
@@ -48,7 +52,7 @@ def doc_vecs(dims=None):
 
 def dense_chunk_scores(query, dims=None, instruction="default", qvec=None):
     if qvec is None:
-        qvec = E.embed_texts([query], kind="query", instruction=instruction, dims=dims)[0]
+        qvec = E.embed_texts([query], kind="query", instruction=instruction, dims=dims or DOC_DIMS)[0]
     return doc_vecs(dims) @ qvec
 
 

@@ -9,7 +9,7 @@ import search as S
 
 ROOT = Path(__file__).parent
 LANGS = {"en": "English", "hi": "हिन्दी", "ta": "தமிழ்", "te": "తెలుగు", "kn": "ಕನ್ನಡ", "bn": "বাংলা", "mr": "मराठी", "gu": "ગુજરાતી"}
-STATES = ["Andhra Pradesh", "Gujarat", "Jharkhand", "Karnataka", "Madhya Pradesh", "Maharashtra", "Odisha", "Tamil Nadu", "Telangana", "West Bengal", "Other state / UT"]
+STATES = sorted({s["state"] for s in S.SCHEMES if s["state"] != "ALL"})
 
 # Fixed interface text (hand-written, no model). Scheme text is always shown as written in the source.
 UI = {
@@ -22,6 +22,11 @@ UI = {
               "none": "कोई योजना साफ़ तौर पर मेल नहीं खाई। अपनी स्थिति थोड़ा और विस्तार से लिखें (आप कौन हैं, क्या मदद चाहिए)।",
               "official": "आधिकारिक वेबसाइट", "examples": "उदाहरण आज़माएँ", "also": "मिलती-जुलती योजनाएँ"},
 }
+def short(x, n=400):
+    x = " ".join(x.split())
+    return x if len(x) <= n else x[:n].rsplit(" ", 1)[0] + " …"
+
+
 SECTION = {"overview": "About", "eligibility": "Who can apply", "benefits": "What you get"}
 
 st.set_page_config(page_title="Scheme Saathi", page_icon="🇮🇳", layout="wide")
@@ -43,9 +48,9 @@ with st.sidebar:
         dims = st.select_slider("Vector size", [256, 512, 1024, 2048], value=2048)
 
 st.title("🇮🇳 Scheme Saathi")
-st.caption("Describe your need in your own words and language. Scheme Saathi finds government schemes by *meaning*, even when the scheme is written in another Indian language. Only AI model used: Param 2 Embedding (BharatGen).")
+st.caption(f"{len(S.SCHEMES):,} central and state schemes. Describe your need in your own words and language. Scheme Saathi finds government schemes by *meaning*, even when the scheme is written in another Indian language. Only AI model used: Param 2 Embedding (BharatGen).")
 
-profile = {"state": None if state == "Any" else ("__other__" if state.startswith("Other") else state),
+profile = {"state": None if state == "Any" else state,
            "gender": {"Female": "female", "Male": "male"}.get(gender), "age": age, "income": income,
            "social": None if social == "Any" else social}
 
@@ -100,13 +105,16 @@ with tab_search:
                 c1.subheader(f"{rank}. {s['name']}")
                 if out["mode"] == "dense":
                     c2.metric("Similarity", f"{r['score']:.2f}")
-                st.caption("  |  ".join([s["level"] + (f" · {s['state']}" if s["state"] != "ALL" else ""), s["category"], f"Written in: {LANGS.get(s['lang'], s['lang'])}"]))
+                st.caption(("Source: myScheme data (CC-BY-4.0)  |  " if s.get("source") else "") + "  |  ".join([s["level"] + (f" · {s['state']}" if s["state"] != "ALL" else ""), s["category"], f"Written in: {LANGS.get(s['lang'], s['lang'])}"]))
                 if not r["eligible"]:
                     st.warning("You may not qualify: " + ", ".join(r["why_not"]))
-                st.markdown(f"**{T['get']}:** {s['text']['benefits']}")
-                st.markdown(f"**{T['who']}:** {s['text']['eligibility']}")
+                st.markdown(f"**{T['get']}:** {short(s['text']['benefits'])}")
+                st.markdown(f"**{T['who']}:** {short(s['text']['eligibility'])}")
+                if len(s['text']['benefits']) > 400 or len(s['text']['eligibility']) > 400:
+                    with st.expander("Full text"):
+                        st.markdown(f"**{T['get']}:**\n\n{s['text']['benefits']}\n\n**{T['who']}:**\n\n{s['text']['eligibility']}")
                 st.markdown(f"**{T['docs']}:** {', '.join(s['documents'])}")
-                st.info(f"🔎 **{T['why']}** ({SECTION[r['matched_section']]}):\n\n> {r['matched_text']}")
+                st.info(f"🔎 **{T['why']}** ({SECTION[r['matched_section']]}):\n\n> {short(r['matched_text'], 300)}")
                 st.caption(f"{T['also']}: " + " · ".join(x["name"] for x, _ in S.similar_schemes(s["id"], 3)))
                 st.link_button(T["official"], s["url"])
         if out["mode"] != "bm25" and out["confident"]:
