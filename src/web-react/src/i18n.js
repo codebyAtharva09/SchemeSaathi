@@ -108,6 +108,7 @@ export const TEXT = {
     resultsTitleAbout: "Results (questions searched against all 4,735 schemes)",
     resHead: ["Question set", "Questions", "Right scheme first", "In top 5", "Keyword search, top 5"],
     res: [
+      ["Real farmers, large random test (400 drawn at random, 239 had a scheme in the catalogue; labels locked before one run)", "239", "82%", "95%", "81%"],
       ["Real farmers, specific (Kisan Call Centre, caller's state)", "44", "73%", "89%", "64%"],
       ["Real farmers naming a known scheme", "84", "88%", "95%", "83%"],
       ["Held-out situations, 12 languages", "40", "80%", "95%", "38%"],
@@ -117,7 +118,8 @@ export const TEXT = {
     ],
     honestTitle: "What we want you to know",
     honest: [
-      "The scheme-name rule was added after reading the Kisan Call Centre results, so the “naming a known scheme” row is the easy one. Lead with the “specific” row.",
+      "The scheme-name rule was added after reading the Kisan Call Centre results, so the “naming a known scheme” row is the easy one. The large random test and the “specific” row are the fair ones.",
+      "The 400-question test ran after the build was frozen, on the unchanged system. Its labels were drafted with an AI assistant and locked (SHA-256) before the run; a human check of a sample is still pending. 144 of the 400 were not scheme questions, and the “no matching scheme” guard refused 89 of them.",
       "Relevance labels for the farmer set were judged with an AI assistant while building, not inside the product. A team member should check them.",
       "Most test questions were written by the team, not collected from users. None was reviewed by a native speaker yet.",
       "Eligibility rules come from fields parsed automatically from myScheme, so a filter can hide a scheme you qualify for. That is why hiding can be switched off.",

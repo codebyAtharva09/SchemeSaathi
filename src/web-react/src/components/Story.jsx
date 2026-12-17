@@ -1,7 +1,7 @@
 import Icon from "./Icon.jsx";
 
 export default function Story({ T, count }) {
-  const stats = [[count.toLocaleString("en-IN") + "+", T.stat[0]], ["12", T.stat[1]], ["89%", T.stat[2]]];
+  const stats = [[count.toLocaleString("en-IN") + "+", T.stat[0]], ["12", T.stat[1]], ["95%", T.stat[2]]];
   return (
     <section className="relative bg-light-surface text-light-on-surface py-12 md:py-20 overflow-hidden" aria-labelledby="storyH">
       <p aria-hidden="true" className="pointer-events-none select-none font-headline text-[64px] sm:text-[110px] lg:text-[150px] leading-none uppercase text-light-surface-variant tracking-widest text-center mb-4">SCHEMES</p>
