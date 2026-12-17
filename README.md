@@ -58,6 +58,7 @@ People who need welfare schemes most and are least able to find them: farmers, w
 | Random catalogue schemes (47) | +34 pts (+19 to +49) | +47 pts (+32 to +62) |
 
 - **Real questions.** Farmers call the Kisan Call Centre about government schemes all the time: 106,066 of 1,000,000 logged calls in the public KCC data. From a random sample we kept 148 specific questions. 128 have an answering scheme in our catalogue and are scored above; the 20 without one are listed as a data gap. Method and caveats: [evaluation/kcc/README.md](evaluation/kcc/README.md).
+- **Larger random test (added after the build was frozen).** 400 more Kisan Call Centre questions drawn at random, labelled and locked (SHA-256 in [the plan](evaluation/BENCHMARK_V2_PLAN.md)) before one run of the unchanged system. Of the 400, 239 have an answering scheme. On those, Scheme Saathi gets **81.6% right first / 94.6% in the top 5** and keyword search gets 65.3% / 81.2%. Gain in the top 1: +16.3 points (+10.4 to +22.2). On the 75 harder questions it gets 54.7% / 86.7% and keyword search gets 38.7% / 57.3%. Labels were drafted with an AI assistant and a human check is pending. Caveats: [evaluation/kcc_v2/RESULTS_V2.md](evaluation/kcc_v2/RESULTS_V2.md).
 - **Strict scoring.** Only the scheme(s) we labelled count, even when another listed scheme would also help.
 - **"No matching scheme" guard.** It refused **8/8** held-out off-topic queries and **0/40** real ones.
 - **Full results.** Tables, every question's top 3 and every miss: [evaluation/results.md](evaluation/results.md).
