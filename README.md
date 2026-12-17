@@ -15,22 +15,21 @@ The only AI model inside is **Param 2 Embedding**. Nothing is generated: every s
 ## Who it is for
 People who need welfare schemes most and are least able to find them: farmers, widows, elderly people, women heads of households, street vendors, artisans, daily-wage workers, students from poor families. They rarely know scheme names, and the official text is often in a language they don't read. It is also for the people who help them: CSC operators, ASHA and anganwadi workers, NGO volunteers.
 
-## Results: two test sets never used to tune anything, each query searched against all 4,706 schemes
+## Results: three test sets never used to tune anything, each question searched against all 4,706 schemes
 
 ![Right scheme ranked first: keyword search vs Scheme Saathi](extra/results_chart.png)
 
-| Method | Held-out (40): right first | Held-out: in top 5 | Catalogue (47): right first | Catalogue: in top 5 | Cross-language held-out: in top 5 |
-|---|---|---|---|---|---|
-| Keyword search (BM25, no model) | 32% | 38% | 26% | 32% | 12% |
-| Param 2 Embedding alone | 55% | 75% | 57% | 77% | 76% |
-| **Scheme Saathi (Param 2 + state/central rule)** | **80%** | **95%** | **60%** | **79%** | **100%** |
+| Test set | Keyword search (BM25): right first / in top 5 | **Scheme Saathi: right first / in top 5** |
+|---|---|---|
+| **Real farmers:** 44 scheme questions from India's Kisan Call Centre logs, searched with the caller's state | 50% / 61% | **64% / 84%** |
+| **Held-out:** 40 situations ("my husband passed away last year and I am 45…") in 12 languages and 2 romanised scripts | 32% / 38% | **80% / 95%** |
+| **Catalogue:** 47 schemes drawn at random from the 4,706, one question each, mostly in Indian languages | 26% / 32% | **60% / 79%** |
+| Cross-language questions only (held-out) | 6% / 12% | **82% / 100%** |
 
-- **Held-out set:** 40 people's situations ("my husband passed away last year and I am 45…"), not scheme names, in 12 languages and 2 romanised scripts. 17 are cross-lingual, for example a Punjabi question answered by an English scheme.
-- **Catalogue set:** 47 schemes drawn **at random** from the 4,706 (seed 17), one question each, written after all settings were fixed. Mostly in Indian languages, about small state schemes such as a Meghalaya potato-seed subsidy or a Kerala barbershop grant.
-- **Strict scoring:** only the exact scheme counts (or the same scheme run by a state, listed in `evaluation/equivalents.json`), even when another listed scheme would also help the person.
-- **"No matching scheme" guard:** it refused **8/8** held-out off-topic queries and **0/40** real ones.
-
-Full tables, every query's top 3 and every miss: [evaluation/results.md](evaluation/results.md).
+- **Real questions.** Farmers call the Kisan Call Centre about government schemes all the time: 106,066 of 1,000,000 logged calls in the public KCC data. We took a random sample of those questions and kept 64 specific ones. 44 have an answering scheme in our catalogue and are scored above; the 20 without one are listed as a data gap. Method and caveats: [evaluation/kcc/README.md](evaluation/kcc/README.md).
+- **Strict scoring.** Only the scheme(s) we labelled count, even when another listed scheme would also help.
+- **"No matching scheme" guard.** It refused **8/8** held-out off-topic queries and **0/40** real ones.
+- **Full results.** Tables, every question's top 3 and every miss: [evaluation/results.md](evaluation/results.md).
 
 **Languages tested:** English, Hindi, Hinglish (Roman script), Marathi, Gujarati, Bengali (and romanised Bengali), Tamil (and romanised Tamil), Telugu (and romanised Telugu), Kannada, Malayalam, Punjabi, Odia.
 
@@ -88,6 +87,7 @@ What we found:
 - **Full-size vectors win at this scale:** first-place hits are 80% at 2,048 numbers, 75% at 1,024, 72% at 512 and 70% at 256 (held-out). The cost is 55 MB in memory.
 - **Our query instruction helps on dev** (93% vs 70% without one), **and ties on held-out** (80% both). We keep it because the model card recommends a query instruction.
 - **Mixing in keyword search hurts** (held-out 80% → 55% first-place hits; catalogue 60% → 32%), because keyword scores are near zero across scripts. It is used only as the fallback when the API is unavailable.
+- **CAPITALS break the model.** Helpline logs are often written in CAPITALS ("ASKED ABOUT TO SUBSIDY OF POWER TILLER"), which returned unrelated schemes. A plain rule now lower-cases text that is mostly capitals before searching (`search.normalize_query`).
 - **Hardest cases** (all in `evaluation/results.md`): romanised Indian-language text, a Goa ST student's fee scholarship (dozens of near-identical ST scholarships), and a Marathi construction worker asking how to register, where state welfare-board schemes outrank e-Shram.
 
 ## Keeping the data fresh (no retraining, no LLM)
