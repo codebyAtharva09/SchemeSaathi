@@ -1,0 +1,6 @@
+.env
+**/node_modules
+**/.git
+src/cache/embeddings_cache.json
+extra/
+evaluation/
