@@ -109,6 +109,23 @@ What we found:
 - **CAPITALS break the model.** Helpline logs are often written in CAPITALS ("ASKED ABOUT TO SUBSIDY OF POWER TILLER"), which returned unrelated schemes. A plain rule now lower-cases text that is mostly capitals before searching (`search.normalize_query`).
 - **Hardest cases** (all in `evaluation/results.md`): romanised Indian-language text, a Goa ST student's fee scholarship (dozens of near-identical ST scholarships), and a Marathi construction worker asking how to register, where state welfare-board schemes outrank e-Shram.
 
+## Viability and scalability
+
+**Is it viable?** It needs no GPU and no LLM: one embedding call per new question, then plain NumPy. A phone-sized request path, a 58 MB index, and an offline mode that keeps working when the API is down.
+
+| Question | Measured answer |
+|---|---|
+| Cost to embed the whole catalogue | about 1.7 million tokens ≈ **173 credits** at the event rate (0.10 credits per 1,000 tokens), once |
+| Cost of one new scheme | 3 sections ≈ **0.1 credit**; `update_index.py` embeds only new or changed sections (29 schemes → 87 sections, 14,118 reused) |
+| Cost of one search | 1 embedding call (≈25 tokens ≈ 0.0025 credit, measured), cached afterwards |
+| Search speed on a laptop CPU | dot product over 14,205 sections: **2 ms**; whole ranking with rules: about **80 ms** |
+| Memory | 58 MB index at 2,048 numbers (float16); 7 MB at 256 numbers, which loses accuracy (70% vs 80% right-first on held-out) |
+| Without the API | stored vectors keep example and test questions working; new questions fall back to keyword search and the app says so |
+
+**Does it scale?** Brute-force search grows linearly: 10× more schemes (47,000) would mean about 20 ms for the dot product and 580 MB of vectors, still fine for one server. Beyond that, the same stored vectors can go into an approximate-nearest-neighbour index (HNSW) with no change to the model or the data. Truncating to 1,024 numbers halves memory for a small accuracy cost (75% vs 80%, measured).
+
+**What is not yet production-ready (honest):** the refresh workflow runs manually and needs a live API key, the app is a single Streamlit process, and eligibility fields come from a third-party dataset. The path to launch (WhatsApp/IVR access, helpline and CSC-operator mode, nightly refresh) is under "Next" in the slides.
+
 ## Keeping the data fresh (no retraining, no LLM)
 A new scheme becomes searchable by embedding its three sections with Param 2 and adding the vectors. `src/update_index.py` compares a SHA-1 fingerprint of every section with the stored index, sends **only new or changed sections** to Param 2, drops removed schemes, and keeps the previous index for rollback. One new scheme costs 3 API calls, not 14,000. `.github/workflows/refresh-schemes.yml` chains the steps (fetch the latest data → clean → compare and embed → publish). It runs manually for now, one line turns it into a nightly job, and it needs a live API key as a repository secret.
 
