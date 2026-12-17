@@ -69,6 +69,22 @@ def _post(body):
     return httpx.post(API_URL, headers=headers, json=body, timeout=90)
 
 
+CALL_LOG = ROOT / "cache" / "model_calls.jsonl"
+
+
+def _log_call(n_texts, instruction, usage):
+    """Audit log: one line per call to Param 2 Embedding (the product's only model call).
+    Records when, which model, how many texts, query or document, and tokens; never the text itself."""
+    import datetime
+    rec = {"time": datetime.datetime.now().isoformat(timespec="seconds"), "endpoint": "/v1/embeddings", "model": MODEL,
+           "texts": n_texts, "kind": "query" if instruction else "document", "tokens": usage.get("total_tokens")}
+    try:
+        with open(CALL_LOG, "a", encoding="utf-8") as f:
+            f.write(json.dumps(rec) + "\n")
+    except OSError:
+        pass
+
+
 def _call_api(batch, instruction):
     global _instruction_mode
     if not api_available():
@@ -86,7 +102,9 @@ def _call_api(batch, instruction):
                 _instruction_mode = "inline"   # gateway rejects the field: use the card's inline format
                 continue
             r.raise_for_status()
-            data = sorted(r.json()["data"], key=lambda d: d.get("index", 0))
+            js = r.json()
+            _log_call(len(batch), instruction, js.get("usage", {}))
+            data = sorted(js["data"], key=lambda d: d.get("index", 0))
             return [d["embedding"] for d in data]
         except httpx.HTTPStatusError as e:
             last = e

@@ -73,6 +73,8 @@ All calls are `POST https://api-3cf4b59f.bharatgen.com/v1/embeddings` with `"mod
 
 | 4 | `src/update_index.py` (manual or the refresh workflow) | only new or changed scheme sections | none | when the data changes |
 
+**Audit log:** every call is also appended to `src/cache/model_calls.jsonl` (time, endpoint, model, number of texts, query or document, tokens; never the question text), so the list above can be checked against what actually ran.
+
 **No LLM, no other embedding model, no re-ranker** (the gateway's `/v1/rerank` and `/v1/score` are not used), and no translation, speech or OCR model.
 
 Not model calls, all plain Python in [src/search.py](src/search.py): dot products (NumPy), cutting vectors to 1024/512/256 numbers, BM25 keyword scoring (the baseline and the offline fallback), rank fusion (tested, not used by default), the eligibility rules, the similarity threshold, and "similar schemes" from stored vectors.
