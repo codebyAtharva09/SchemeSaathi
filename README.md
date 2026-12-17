@@ -66,7 +66,7 @@ All calls are `POST https://api-3cf4b59f.bharatgen.com/v1/embeddings` with `"mod
 |---|---|---|---|---|
 | 1 | `search.build_index()`, run by `src/build_index.py` | 14,118 scheme sections (4,706 schemes × 3) | none | once |
 | 2 | `search.rank()`, used by `src/app.py` | the user's query | `Retrieve government welfare schemes that match the citizen's described need` | once per new query, then cached |
-| 3 | `src/build_index.py` | 6 example queries, 131 test queries, 18 off-topic queries | ours; for the test queries also the model card's generic one and none (instruction comparison) | once |
+| 3 | `src/build_index.py` | 6 example queries, 279 test queries (incl. 148 Kisan Call Centre questions), 18 off-topic queries | ours; for the test queries also the model card's generic one and none (instruction comparison) | once |
 
 | 4 | `src/update_index.py` (manual or the refresh workflow) | only new or changed scheme sections | none | when the data changes |
 
@@ -90,9 +90,11 @@ The repository includes the stored vectors in `src/cache/` (numbers only, no key
 
 ## Evaluation
 Folder [evaluation/](evaluation/):
-- `queries.json`: 44 **dev** queries in 9 languages, written first, used to pick the instruction and the threshold.
+- `queries.json`: 44 **dev** queries in 9 languages, written first, used to pick the instruction, the vector size, the rule weights and the threshold.
 - `heldout_queries.json`: 40 **held-out** queries, written afterwards, harder (situations, not scheme names), 12 languages plus romanised Bengali and Telugu, and 18 new schemes added as close distractors (widow vs old-age pension, PMAY urban vs rural, Kerala's KASP vs Ayushman Bharat). Never used to choose anything.
 - `catalogue_queries.json`: 47 queries for 47 schemes drawn at random from the dataset, written after the settings were fixed.
+- `kcc/`: 148 **real farmer questions** about schemes from Kisan Call Centre logs, how they were sampled, judged and scored ([kcc/README.md](evaluation/kcc/README.md)).
+- `equivalents.json`: the same scheme as run by a state, or in a newer phase, which also counts as correct.
 - `out_of_scope.json`, `heldout_out_of_scope.json`: off-topic queries ("IPL score", "petrol price today") that should get "no matching scheme".
 - `results.md`: all tables. `results.json`: the top 3 schemes the product returned for every query.
 
