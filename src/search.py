@@ -14,7 +14,7 @@ ROOT = Path(__file__).parent
 CURATED = json.loads((ROOT / "data" / "schemes.json").read_text("utf-8"))
 _ms = ROOT / "data" / "myscheme.json"
 SCHEMES = CURATED + (json.loads(_ms.read_text("utf-8")) if _ms.exists() else [])
-DOC_DIMS = 1024  # Matryoshka: 1024 scored the same as 2048 in our test, at half the memory
+DOC_DIMS = 2048  # full size: at 4,714 schemes it beat 1024 on the dev queries (see evaluation)
 BY_ID = {s["id"]: s for s in SCHEMES}
 INDEX_FILE = ROOT / "cache" / "index.npy"
 CONFIG_FILE = ROOT / "cache" / "config.json"
@@ -119,10 +119,11 @@ def states_in(query):
 
 
 # Ranking priors, chosen on the dev queries only (see evaluate.py): a central scheme applies to everyone, a state
-# scheme only to that state's residents. If the query names a state, that state's schemes are preferred.
-CENTRAL_BONUS = 0.04
+# scheme only to that state's residents. If the query or sidebar names a state, central schemes and that state's schemes
+# are both open to the person: that state's get a small bonus, other states' a penalty, central ones nothing.
+CENTRAL_BONUS = 0.06
 STATE_BONUS = 0.02
-OTHER_STATE_PENALTY = 0.02
+OTHER_STATE_PENALTY = 0.0
 
 
 def apply_priors(best, query, profile_state=None):
@@ -130,10 +131,12 @@ def apply_priors(best, query, profile_state=None):
     out = {}
     for sid, (sc, k) in best.items():
         st = BY_ID[sid]["state"]
-        if st == "ALL":
-            sc += CENTRAL_BONUS
-        elif named:
-            sc += STATE_BONUS if st in named else -OTHER_STATE_PENALTY
+        if not named:
+            sc += CENTRAL_BONUS if st == "ALL" else 0.0
+        elif st in named:
+            sc += STATE_BONUS
+        elif st != "ALL":
+            sc -= OTHER_STATE_PENALTY
         out[sid] = (sc, k)
     return out
 

@@ -15,6 +15,8 @@ def load(p):
 
 if __name__ == "__main__":
     print(f"indexed {build_index()} scheme chunks (documents: no instruction)")
+    from update_index import write_meta
+    write_meta()   # fingerprints, so update_index.py can later re-embed only what changed
     evalq = [q["q"] for f in ("queries", "out_of_scope", "heldout_queries", "heldout_out_of_scope")
              for q in load(f"../evaluation/{f}.json")]
     demo = [e["q"] for e in load("data/examples.json")]

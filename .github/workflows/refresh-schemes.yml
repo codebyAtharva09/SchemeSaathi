@@ -1,0 +1,39 @@
+# Refresh the scheme data and re-embed only what changed.
+# Manual for now (Actions tab -> Run workflow). To run nightly at 2 am IST, uncomment the schedule.
+# Needs repository secrets EMBED_API_URL and BHARATGEN_API_KEY (a live Param 2 Embedding key).
+name: refresh-schemes
+on:
+  workflow_dispatch:
+  # schedule:
+  #   - cron: "30 20 * * *"   # 20:30 UTC = 2:00 am IST
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: 1. Fetch the latest scheme list (public dataset, CC-BY-4.0)
+        run: |
+          mkdir -p src/data/raw
+          curl -sL -o src/data/raw/Schemes.csv https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025/resolve/main/Schemes.csv
+      - name: 2. Clean (plain text rules, no model)
+        working-directory: src
+        run: python prepare_dataset.py
+      - name: 3. Compare and embed only new or changed sections (Param 2 Embedding)
+        working-directory: src
+        env:
+          EMBED_API_URL: ${{ secrets.EMBED_API_URL }}
+          BHARATGEN_API_KEY: ${{ secrets.BHARATGEN_API_KEY }}
+        run: python update_index.py
+      - name: 4. Publish
+        run: |
+          git config user.name "scheme-saathi-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add src/data/myscheme.json src/cache/index.npy src/cache/index_meta.json
+          git diff --cached --quiet || git commit -m "Refresh scheme data $(date -u +%F)"
+          git push
