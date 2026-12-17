@@ -42,10 +42,10 @@ def is_cross(it):
     return SCRIPT.get(it["lang"], it["lang"]) not in {S.BY_ID[s]["lang"] for s in it["rel"]}
 
 
-def run(qs, mode="dense", dims=None, instruction="default"):
+def run(qs, mode="dense", dims=None, instruction="default", priors=True):
     rows = []
     for it in qs:
-        ranked, _ = S.rank(it["q"], mode, dims, instruction)
+        ranked, _ = S.rank(it["q"], mode, dims, instruction, priors=priors)
         ids = [s for s, _, _ in ranked]
         ranks = [ids.index(s) + 1 for s in it["rel"]]
         first = min(ids.index(s) + 1 for s in accepted(it["rel"]))
@@ -84,7 +84,7 @@ def top1(qs):
 def main():
     out = {}
     nlang = len({q["lang"] for q in DEV + HELD})
-    md = [f"Corpus: {len(S.SCHEMES)} schemes ({sum(s['level'] == 'State' for s in S.SCHEMES)} state schemes written only in their own language), "
+    md = [f"Corpus: {len(S.SCHEMES)} schemes ({sum(s['level'] == 'State' for s in S.CURATED)} of our hand-written state schemes are stored only in their own language), "
           f"{len(S.CHUNKS)} chunks ({len(S.CURATED)} written by us, {len(S.SCHEMES) - len(S.CURATED)} from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: {len(DEV)} dev + {len(HELD)} held-out in {nlang} languages/scripts, "
           f"plus {len(OOS_DEV)} + {len(OOS_HELD)} off-topic queries.", ""]
     if not (cached(DEV) and cached(HELD)):
@@ -93,8 +93,10 @@ def main():
 
     md += ["### 1. Keyword search vs Param 2 Embedding", "", HDR.format("Method / query set")]
     for qname, qs in (("held-out", HELD), ("dev", DEV)):
-        for name, m in (("BM25 keywords (no model)", "bm25"), ("**Param 2 Embedding**", "dense"), ("Hybrid Param 2 + BM25", "hybrid")):
-            rows = run(qs, m)
+        for name, m, pr in (("BM25 keywords (no model)", "bm25", False), ("Param 2 Embedding alone", "dense", False),
+                            ("**Scheme Saathi: Param 2 + state/central rule**", "dense", True), ("Hybrid Param 2 + BM25", "hybrid", False)):
+            rows = run(qs, m, priors=pr)
+            m = m + ("+rules" if pr else "")
             out[f"{qname}:{m}"] = {"all": agg(rows), "cross": agg([r for r in rows if r["cross"]])}
             md += [line(f"{name} — {qname}, all", agg(rows)),
                    line(f"{name} — {qname}, cross-lingual only", agg([r for r in rows if r["cross"]]))]
@@ -104,7 +106,11 @@ def main():
     groups = defaultdict(list)
     for r in held_rows + dev_rows:
         groups[r["lang"]].append(r)
-    md += ["", "### 2. Param 2 Embedding by query language (dev + held-out)", "", HDR.format("Query language")]
+    md += ["", "The state/central rule (plain Python, `search.apply_priors`): a central scheme gets +0.04 because it applies to everyone; "
+           "if the query or the sidebar names a state, that state's schemes get +0.02 and other states' schemes −0.02. "
+           "The three numbers were picked by a grid search on the **dev** queries only; held-out was scored once afterwards. "
+           "Caveat: most correct answers in our test sets are central schemes, so this rule suits our labels; a state scheme that fits as well as a central one now ranks just below it.",
+           "", "### 2. Scheme Saathi by query language (dev + held-out)", "", HDR.format("Query language")]
     md += [line(k, agg(v)) for k, v in sorted(groups.items())]
 
     md += ["", "### 3. Smaller vectors (Matryoshka; first N numbers of the same vector). The product stores 1024.", "",

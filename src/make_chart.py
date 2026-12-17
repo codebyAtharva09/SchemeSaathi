@@ -11,11 +11,11 @@ s = json.loads((ROOT / "evaluation" / "results.json").read_text("utf-8"))["summa
 groups = [("Held-out\nall queries", "held-out", "all"), ("Held-out\ncross-language", "held-out", "cross"),
           ("Dev\nall queries", "dev", "all"), ("Dev\ncross-language", "dev", "cross")]
 kw = [s[f"{q}:bm25"][k]["hit@1"] * 100 for _, q, k in groups]
-p2 = [s[f"{q}:dense"][k]["hit@1"] * 100 for _, q, k in groups]
+p2 = [s[f"{q}:dense+rules"][k]["hit@1"] * 100 for _, q, k in groups]
 fig, ax = plt.subplots(figsize=(8, 4.2), dpi=150)
 x = range(len(groups))
 b1 = ax.bar([i - 0.2 for i in x], kw, 0.4, label="Keyword search (BM25)", color="#b8bcc4")
-b2 = ax.bar([i + 0.2 for i in x], p2, 0.4, label="Scheme Saathi (Param 2 Embedding)", color="#1f5fbf")
+b2 = ax.bar([i + 0.2 for i in x], p2, 0.4, label="Scheme Saathi (Param 2 Embedding + state rule)", color="#1f5fbf")
 for bars in (b1, b2):
     for b in bars:
         ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 1.5, f"{b.get_height():.0f}%", ha="center", fontsize=9)
