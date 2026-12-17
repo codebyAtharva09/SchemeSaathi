@@ -4,7 +4,7 @@
 
 **Team Regnum Carya · BharatGen Embeddathon 2026 (Techfest, IIT Bombay) · Sample problem: Government schemes finder**
 
-**Slides:** [extra/SchemeSaathi_slides.pptx](extra/SchemeSaathi_slides.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
+**Slides (interactive, open in PowerPoint):** [extra/SchemeSaathi_slides.pptx](extra/SchemeSaathi_slides.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
 
 A citizen describes their situation in their own words and language: *"my husband passed away last year and I am 45"*, *"मछली पालन के लिए तालाब बनाने में सब्सिडी"*, *"ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಹಣಕಾಸು ನೆರವು"*. Scheme Saathi shows the government schemes that fit, **even when the scheme's own text is written in a different Indian language**, with what you get, who can apply, the documents to carry, a link to the official site, and, if you tell it your age, state or income, *why you may not qualify*.
 

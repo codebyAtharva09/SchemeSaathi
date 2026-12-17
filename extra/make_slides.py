@@ -13,6 +13,8 @@ WHITE, CYAN, ORANGE = RGBColor(0xFF, 0xFF, 0xFF), RGBColor(0x35, 0xC3, 0xD6), RG
 MUTED, NAVY, CREAM = RGBColor(0xB9, 0xCD, 0xDD), RGBColor(0x1B, 0x3A, 0x5C), RGBColor(0xF5, 0xF1, 0xE8)
 INK, GREEN, RED, DOT = RGBColor(0x14, 0x22, 0x33), RGBColor(0x2E, 0x9E, 0x6B), RGBColor(0xD0, 0x4A, 0x3C), RGBColor(0x5E, 0x8F, 0xB0)
 
+LINKS = []  # (shape, step) for the clickable tracker; wired to slides at the end
+REPO = "https://github.com/codebyAtharva09/SchemeSaathi"
 STEPS = ["Problem", "Insight", "Product", "Eligibility", "How", "Data", "Results", "Real farmers", "Next"]
 
 prs = Presentation()
@@ -84,14 +86,17 @@ def tracker(s, current):
     for i, name in enumerate(STEPS):
         x = x0 + i * step
         done = i <= current
-        rect(s, x - 0.08, y - 0.08, 0.16, 0.16, ORANGE if done else DOT, MSO_SHAPE.OVAL)
-        text(s, x - 0.7, y + 0.1, 1.4, 0.3, name, 10, WHITE if i == current else MUTED, i == current, PP_ALIGN.CENTER)
+        dot = rect(s, x - 0.08, y - 0.08, 0.16, 0.16, ORANGE if done else DOT, MSO_SHAPE.OVAL)
+        lab = text(s, x - 0.7, y + 0.1, 1.4, 0.3, name, 10, WHITE if i == current else MUTED, i == current, PP_ALIGN.CENTER)
+        dot.name, lab.name = f"trk_dot_{i}", f"trk_lab_{i}"
+        LINKS.append((dot, i)); LINKS.append((lab, i))
     # the "saathi" marker: a small scheme card riding the line above the current step
     mx = x0 + current * step
-    rect(s, mx - 0.22, y - 0.52, 0.44, 0.3, CREAM, MSO_SHAPE.ROUNDED_RECTANGLE)
-    rect(s, mx - 0.22, y - 0.52, 0.44, 0.08, ORANGE)
-    rect(s, mx - 0.14, y - 0.38, 0.28, 0.03, DOT)
-    rect(s, mx - 0.14, y - 0.32, 0.2, 0.03, DOT)
+    # names starting with "!!" tell PowerPoint's Morph transition to glide the marker from slide to slide
+    for nm, args in (("!!mk_card", (mx - 0.22, y - 0.52, 0.44, 0.3, CREAM, MSO_SHAPE.ROUNDED_RECTANGLE)),
+                     ("!!mk_top", (mx - 0.22, y - 0.52, 0.44, 0.08, ORANGE)),
+                     ("!!mk_l1", (mx - 0.14, y - 0.38, 0.28, 0.03, DOT)), ("!!mk_l2", (mx - 0.14, y - 0.32, 0.2, 0.03, DOT))):
+        rect(s, *args).name = nm
 
 
 def card(s, x, y, w, h, title, rows, title_size=17, row_size=17):
@@ -116,8 +121,16 @@ def badge(s, x, y, d, top, mid, bottom, fill=GREEN):
 def pill(s, x, y, label, fill=NAVY, color=WHITE, w=None, size=15):
     w = w or 0.25 + 0.13 * len(label)
     r = rect(s, x, y, w, 0.42, fill, MSO_SHAPE.ROUNDED_RECTANGLE)
-    text(s, x, y + 0.01, w, 0.4, label, size, color, True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+    tb = text(s, x, y + 0.01, w, 0.4, label, size, color, True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+    pill.last = (r, tb)
     return w
+
+
+def button(s, x, y, w, label, url, fill=ORANGE):
+    pill(s, x, y, label, fill, WHITE, w, 15)
+    for shp in pill.last:
+        shp.click_action.hyperlink.address = url
+        shp.name = "btn_" + label[:12]
 
 
 # ---------- 1. Title ----------
@@ -134,6 +147,10 @@ for i, l in enumerate(langs):
 badge(s, 10.55, 4.25, 1.8, "SCHEMES", "4,735", "ONE MODEL")
 text(s, 1.0, 5.65, 9.0, 0.5, [[("The only AI model inside: ", MUTED, False, 16), ("Param 2 Embedding", WHITE, True, 16), (" by BharatGen", MUTED, False, 16)]])
 text(s, 0.8, 6.85, 11.7, 0.4, [[("Team Regnum Carya", WHITE, True, 15), ("    github.com/codebyAtharva09/SchemeSaathi", MUTED, False, 14)]], align=PP_ALIGN.CENTER)
+button(s, 1.0, 6.2, 2.4, "▶  Start the tour", "#next")
+button(s, 3.6, 6.2, 2.2, "GitHub repo", REPO, RGBColor(0x1F, 0x4E, 0x76))
+button(s, 6.0, 6.2, 2.2, "Results", REPO + "/blob/main/evaluation/results.md", RGBColor(0x1F, 0x4E, 0x76))
+TITLE = s
 
 # ---------- 2. Problem ----------
 s = slide(0, "4,735 schemes. Most people never find theirs.", "People know their situation, not the scheme name, and the text is often in another language")
@@ -257,7 +274,21 @@ for lab in ["4,735 schemes", "12 languages tested", "128 real farmer questions",
     w = pill(s, x, 4.3, lab, RGBColor(0x1F, 0x4E, 0x76), WHITE, None, 16)
     x += w + 0.2
 text(s, 0.8, 5.3, 11.7, 0.5, "github.com/codebyAtharva09/SchemeSaathi", 18, MUTED, align=PP_ALIGN.CENTER)
+button(s, 3.3, 5.85, 2.1, "GitHub repo", REPO)
+button(s, 5.6, 5.85, 2.1, "Results", REPO + "/blob/main/evaluation/results.md", RGBColor(0x1F, 0x4E, 0x76))
+button(s, 7.9, 5.85, 2.1, "↺  Back to start", "#first", RGBColor(0x1F, 0x4E, 0x76))
 text(s, 0.8, 6.6, 11.7, 0.5, [[("Team Regnum Carya", WHITE, True, 16), ("  ·  Thank you. Questions?", MUTED, False, 16)]], align=PP_ALIGN.CENTER)
 
+# Clickable tracker: every step dot/label jumps to its slide (slide 2 = step 0)
+slides = list(prs.slides)
+for shp, step in LINKS:
+    shp.click_action.target_slide = slides[step + 1]
+# Title "Start" button jumps to slide 2; close slide "Back" button to slide 1
+for s_ in (slides[0], slides[-1]):
+    for shp in s_.shapes:
+        if shp.name.startswith("btn_") and shp.click_action.hyperlink.address in ("#next", "#first"):
+            target = slides[1] if shp.click_action.hyperlink.address == "#next" else slides[0]
+            shp.click_action.hyperlink.address = None
+            shp.click_action.target_slide = target
 prs.save(HERE / "SchemeSaathi_slides.pptx")
 print("saved", len(prs.slides), "slides")
