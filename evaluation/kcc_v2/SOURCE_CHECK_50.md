@@ -16,7 +16,7 @@ human check. The human columns of the CSV are left blank for a person to fill in
 Also confirmed:
 - Rows 27 (Bihar diesel subsidy) and 33 (MP Mukhyamantri Kisan Kalyan Yojana) are real gaps: no such scheme in the catalogue.
 - Row 1 (MP tractor) also lists Rajasthan and Gujarat tractor schemes. Scoring filters by the caller's state, so only Sub-Mission on Agricultural Mechanization counts for this caller, and it does cover tractors.
-- The 18 "not a scheme question" rows are registration errors, weather, seeds, pests, melas and requests for "government schemes" or "subsidy" in general, with no particular scheme named or implied.
+- The 16 "not a scheme question" rows are registration errors, weather, seeds, pests, melas and requests for "government schemes" or "subsidy" in general, with no particular scheme named or implied.
 
 The locked labels are **not** changed: correcting them after the results were seen would be tuning the test.
 Both findings are listed here instead, so readers can judge their effect (at most 2 of 239 answerable questions, under 1 point).
