@@ -18,8 +18,16 @@ Corpus: 4706 schemes (14 of our hand-written state schemes are stored only in th
 | Param 2 Embedding alone — catalogue, cross-lingual only | 27 | 0.48 | 0.59 | 0.70 | 0.57 |
 | **Scheme Saathi: Param 2 + state/central rule** — catalogue, all | 47 | 0.60 | 0.74 | 0.79 | 0.69 |
 | **Scheme Saathi: Param 2 + state/central rule** — catalogue, cross-lingual only | 27 | 0.48 | 0.67 | 0.70 | 0.59 |
-| Hybrid Param 2 + BM25 — catalogue, all | 47 | 0.32 | 0.43 | 0.48 | 0.42 |
-| Hybrid Param 2 + BM25 — catalogue, cross-lingual only | 27 | 0.11 | 0.19 | 0.24 | 0.21 |
+| Hybrid Param 2 + BM25 — catalogue, all | 47 | 0.34 | 0.43 | 0.48 | 0.43 |
+| Hybrid Param 2 + BM25 — catalogue, cross-lingual only | 27 | 0.15 | 0.19 | 0.24 | 0.23 |
+| BM25 keywords (no model) — KCC real farmers, all | 44 | 0.50 | 0.61 | 0.61 | 0.57 |
+| BM25 keywords (no model) — KCC real farmers, cross-lingual only | 0 | – | – | – | – |
+| Param 2 Embedding alone — KCC real farmers, all | 44 | 0.64 | 0.75 | 0.86 | 0.72 |
+| Param 2 Embedding alone — KCC real farmers, cross-lingual only | 0 | – | – | – | – |
+| **Scheme Saathi: Param 2 + state/central rule** — KCC real farmers, all | 44 | 0.64 | 0.75 | 0.83 | 0.73 |
+| **Scheme Saathi: Param 2 + state/central rule** — KCC real farmers, cross-lingual only | 0 | – | – | – | – |
+| Hybrid Param 2 + BM25 — KCC real farmers, all | 44 | 0.64 | 0.77 | 0.78 | 0.71 |
+| Hybrid Param 2 + BM25 — KCC real farmers, cross-lingual only | 0 | – | – | – | – |
 | BM25 keywords (no model) — dev, all | 44 | 0.27 | 0.36 | 0.33 | 0.34 |
 | BM25 keywords (no model) — dev, cross-lingual only | 27 | 0.04 | 0.07 | 0.07 | 0.10 |
 | Param 2 Embedding alone — dev, all | 44 | 0.70 | 0.91 | 0.84 | 0.81 |
@@ -76,9 +84,9 @@ Threshold 0.721 = midpoint between the lowest real dev query (0.750) and the hig
 | Dev (used to set it) | 10/10 | 0/44 |
 | **Held-out** | **8/8** | **0/40** |
 
-Search time once the query is embedded: 189.35 ms per query (laptop CPU, NumPy).
+Search time once the query is embedded: 102.70 ms per query (laptop CPU, NumPy).
 
-### 6. Every query where the top result was not a correct scheme (30)
+### 6. Every query where the top result was not a correct scheme (46)
 
 - `hi` “मेरे पति की मृत्यु हो गई, घर में कमाने वाला कोई नहीं बचा, एकमुश्त मदद चाहिए” → expected ['nfbs', 'ignwps']; correct at rank 2; top 3: ['ms-rpsy', 'ignwps', 'nfbs']
 - `mr` “मी बांधकाम मजूर आहे, सरकारकडे नोंदणी कशी करू” → expected ['eshram', 'pm-sym']; correct at rank 5; top 3: ['ms-lws-h', 'ms-mnskbhncsy', 'ms-msasy']
@@ -107,6 +115,22 @@ Search time once the query is embedded: 189.35 ms per query (laptop CPU, NumPy).
 - `bn` “পশ্চিমবঙ্গে নির্মাণ শ্রমিক, যন্ত্রপাতি কেনার টাকা” → expected ['ms-tpgftcw']; correct at rank 2; top 3: ['ms-wbafbsgics', 'ms-tpgftcw', 'ms-cmbaocwump']
 - `mr` “महाराष्ट्रातील रस्त्याच्या कडेला बसणारे चर्मकार, स्टॉल मिळवण्यासाठी मदत” → expected ['ms-lgss']; correct at rank 18; top 3: ['ms-mgsvry', 'pm-svanidhi', 'ms-ptstgk']
 - `en` “Goa ST student in class 11-12, fee scholarship” → expected ['ms-bbmlsy']; correct at rank 48; top 3: ['ms-fasts-gbsy', 'ms-fwsscstsphe', 'ms-ptascsss1112ss']
+- `en-kcc` “KALIA scheme” → expected ['ms-kalia']; correct at rank 2; top 3: ['ms-kalias', 'ms-kalia', 'ms-kvny']
+- `en-kcc` “ASKED ABOUT TO SUBSIDY OF POWER TILLER” → expected ['ms-ky', 'ms-smam']; correct at rank 6; top 3: ['ms-nsatsy', 'ms-apafale', 'ms-jh']
+- `en-kcc` “--ASKED ABOUT TO SUBSIDY OF BARBED WIRE FANCING ?” → expected ['ms-kkt']; correct at rank 4; top 3: ['ms-abn', 'ms-vsbgks', 'ms-wit']
+- `en-kcc` “ASKED ABOUT TO SUBSIDY ON KUSUM YOJANA ?” → expected ['pm-kusum']; correct at rank 6; top 3: ['ms-sdvay', 'ms-cmdrsr', 'ms-sbsky']
+- `en-kcc` “query about seed subsidy” → expected ['ms-ky-smsp']; correct at rank 5; top 3: ['ms-mbyb', 'ms-bmky', 'ms-fvy']
+- `en-kcc` “query about mukhymantri Sukhkad Rahat Yojana” → expected ['ms-cmdrs']; correct at rank 23; top 3: ['ms-mmssyj', 'ms-majgvy', 'ms-massy']
+- `en-kcc` “TELL ME ABOUT SUBSIDY OF AONLA” → expected ['ms-nfbks']; correct at rank 173; top 3: ['ms-cmdrsr', 'ms-rpsy', 'ms-asr']
+- `en-kcc` “Gehu ke beez ki subsidy ki jankari ...?” → expected ['ms-ky-smsp']; correct at rank 50; top 3: ['pmgkay', 'ms-jpsky', 'ms-rpsy']
+- `en-kcc` “INFORMATION REGARDING KISAN MAN DHAN YOJNA ?” → expected ['pm-kisan-maandhan']; correct at rank 2; top 3: ['pm-kisan', 'pm-kisan-maandhan', 'ms-ky-smsp']
+- `en-kcc` “Tell me about of PMSYM Scheme ?” → expected ['pm-sym']; correct at rank 7; top 3: ['pmmvy', 'ms-cmdrsr', 'pm-kisan-maandhan']
+- `en-kcc` “TELL ME ABOUT SUBSIDY ON POLY HOUSE ?” → expected ['ms-gh']; correct at rank 5; top 3: ['pmay-u', 'pmay-g', 'ms-cmdrsr']
+- `en-kcc` “Agricultural Input Grant Scheme (2019-20)” → expected ['ms-kiay']; correct at rank 2; top 3: ['ms-cmbky', 'ms-kiay', 'ms-mvyb']
+- `en-kcc` “ask about krushi sahay package” → expected ['ms-mksy', 'ms-cisfnc']; correct at rank 3; top 3: ['ms-spfasae', 'ms-sefavc', 'ms-mksy']
+- `en-kcc` “asked about pantpradhan rojgar nirmiti karyakram scheme” → expected ['pmegp']; correct at rank 4; top 3: ['ms-pmvbry', 'pmay-g', 'ms-pmjvk']
+- `en-kcc` “Laser Land Leveler ki jankari..?” → expected ['ms-smam']; correct at rank 8; top 3: ['ms-pmsy', 'ms-lcildie', 'ms-rkvyshfvlstl']
+- `en-kcc` “Fasal wale khet me baadh aa gai hai,fasal nasht ho gai hai?” → expected ['pmfby']; correct at rank 2; top 3: ['ms-kdky', 'pmfby', 'ms-rad']
 - `en` “I am a small farmer and want money support for seeds and fertiliser” → expected ['pm-kisan', 'kcc']; correct at rank 3; top 3: ['ms-ky-smsp', 'ms-smam', 'kcc']
 - `ta` “மேற்கு வங்காளத்தில் பெண்களுக்கு மாதாந்திர உதவித் தொகை” → expected ['wb-lakshmir-bhandar']; correct at rank 2; top 3: ['ms-wpwb', 'wb-lakshmir-bhandar', 'ms-aywb']
 - `hinglish` “budhape mein pension kaise milegi” → expected ['apy', 'pmvvy', 'ignoaps', 'pm-sym']; correct at rank 2; top 3: ['ms-vpby', 'pmvvy', 'pm-sym']

@@ -8,8 +8,8 @@ import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).parent.parent
 s = json.loads((ROOT / "evaluation" / "results.json").read_text("utf-8"))["summary"]
-groups = [("Held-out\n(40 queries)", "held-out", "all"), ("Held-out\ncross-language", "held-out", "cross"),
-          ("Catalogue\n(47 random schemes)", "catalogue", "all"), ("Catalogue\ncross-language", "catalogue", "cross")]
+groups = [("Real farmers\n(KCC, 44)", "KCC real farmers", "all"), ("Held-out\n(40 situations)", "held-out", "all"),
+          ("Catalogue\n(47 random schemes)", "catalogue", "all"), ("Held-out\ncross-language", "held-out", "cross")]
 kw = [s[f"{q}:bm25"][k]["hit@1"] * 100 for _, q, k in groups]
 p2 = [s[f"{q}:dense+rules"][k]["hit@1"] * 100 for _, q, k in groups]
 fig, ax = plt.subplots(figsize=(8, 4.2), dpi=150)

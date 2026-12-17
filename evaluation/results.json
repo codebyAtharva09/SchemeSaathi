@@ -129,20 +129,64 @@
   "catalogue:hybrid": {
    "all": {
     "n": 47,
-    "MRR": 0.4164191002324637,
+    "MRR": 0.4306034973955843,
     "recall@5": 0.4787234042553192,
-    "hit@1": 0.3191489361702128,
+    "hit@1": 0.3404255319148936,
     "hit@3": 0.425531914893617,
     "hit@5": 0.48936170212765956
    },
    "cross": {
     "n": 27,
-    "MRR": 0.2052393373641316,
+    "MRR": 0.22993069538882296,
     "recall@5": 0.24074074074074073,
-    "hit@1": 0.1111111111111111,
+    "hit@1": 0.14814814814814814,
     "hit@3": 0.18518518518518517,
     "hit@5": 0.25925925925925924
    }
+  },
+  "KCC real farmers:bm25": {
+   "all": {
+    "n": 44,
+    "MRR": 0.5690138132315324,
+    "recall@5": 0.6136363636363636,
+    "hit@1": 0.5,
+    "hit@3": 0.6136363636363636,
+    "hit@5": 0.6363636363636364
+   },
+   "cross": null
+  },
+  "KCC real farmers:dense": {
+   "all": {
+    "n": 44,
+    "MRR": 0.7245200845554463,
+    "recall@5": 0.8636363636363636,
+    "hit@1": 0.6363636363636364,
+    "hit@3": 0.75,
+    "hit@5": 0.8863636363636364
+   },
+   "cross": null
+  },
+  "KCC real farmers:dense+rules": {
+   "all": {
+    "n": 44,
+    "MRR": 0.7250859640275951,
+    "recall@5": 0.8295454545454546,
+    "hit@1": 0.6363636363636364,
+    "hit@3": 0.75,
+    "hit@5": 0.8409090909090909
+   },
+   "cross": null
+  },
+  "KCC real farmers:hybrid": {
+   "all": {
+    "n": 44,
+    "MRR": 0.7130514013037242,
+    "recall@5": 0.7840909090909091,
+    "hit@1": 0.6363636363636364,
+    "hit@3": 0.7727272727272727,
+    "hit@5": 0.7954545454545454
+   },
+   "cross": null
   },
   "dev:bm25": {
    "all": {
@@ -2116,9 +2160,9 @@
    "top3": [
     "ms-pmavssspc",
     "ms-tfefvs",
-    "ms-pmsvs-maharashtra"
+    "pm-vidyalaxmi"
    ],
-   "top_score": 0.760777850151062,
+   "top_score": 0.7418023538589478,
    "cross": true,
    "recall@5": 1.0,
    "hit@1": true,
@@ -2899,6 +2943,903 @@
     "ms-fafmftcwd"
    ],
    "top_score": 0.8083838820457458,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  }
+ ],
+ "kcc": [
+  {
+   "q": "INFORMATION REGARDING THE SUBSIDY ON AGRICULTURAL MACHINERY",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-smam"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-smam",
+    "ms-ky-smsp",
+    "pm-kusum"
+   ],
+   "top_score": 0.7537471652030945,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "KALIA scheme",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-kalia"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-kalias",
+    "ms-kalia",
+    "ms-kvny"
+   ],
+   "top_score": 0.8061769199371338,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "Farmer wants to know information under Crop Insurance Scheme ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-wbcism",
+    "pmfby",
+    "ms-nai"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-wbcism",
+    "pmfby",
+    "ms-nai"
+   ],
+   "top_score": 0.7741741132736206,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO SUBSIDY OF POWER TILLER",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-ky",
+    "ms-smam"
+   ],
+   "first_rank": 6,
+   "top3": [
+    "ms-nsatsy",
+    "ms-apafale",
+    "ms-jh"
+   ],
+   "top_score": 0.6475371313095093,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.16666666666666666
+  },
+  {
+   "q": "ASKING PM FASAL BIMA YOJNA",
+   "lang": "en-kcc",
+   "rel": [
+    "pmfby"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmfby",
+    "pm-kisan",
+    "pmgkay"
+   ],
+   "top_score": 0.7478028535842896,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO KISAN CREDIT CARD ?",
+   "lang": "en-kcc",
+   "rel": [
+    "kcc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "kcc",
+    "ms-kky",
+    "ms-bsyrj"
+   ],
+   "top_score": 0.7647560834884644,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO SUBSIDY ON SOLAR PLANT ?",
+   "lang": "en-kcc",
+   "rel": [
+    "pmsuryaghar",
+    "pm-kusum",
+    "ms-gcrsp-p2"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pmsuryaghar",
+    "pm-kusum",
+    "ms-msc"
+   ],
+   "top_score": 0.7012119293212891,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "--ASKED ABOUT TO SUBSIDY OF BARBED WIRE FANCING ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-kkt"
+   ],
+   "first_rank": 4,
+   "top3": [
+    "ms-abn",
+    "ms-vsbgks",
+    "ms-wit"
+   ],
+   "top_score": 0.6318109226226807,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": true,
+   "rr": 0.25
+  },
+  {
+   "q": "ASKED ABOUT TO SUBSIDY ON VERMICOMPOST UNIT ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-vi"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-vi",
+    "ms-pm",
+    "ms-klpbs"
+   ],
+   "top_score": 0.724809308052063,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO SUBSIDY OF Plastic Tunnel / Law-Tunnel ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-ptlt",
+    "ms-wit"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-ptlt",
+    "ms-wit",
+    "pmuy"
+   ],
+   "top_score": 0.7135193538665772,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "FARMER ASKED INFORMATION ON CROP LOANS",
+   "lang": "en-kcc",
+   "rel": [
+    "kcc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "kcc",
+    "pmfby",
+    "tg-rythu-bharosa"
+   ],
+   "top_score": 0.7081296443939209,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO SUBSIDY ON KUSUM YOJANA ?",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-kusum"
+   ],
+   "first_rank": 6,
+   "top3": [
+    "ms-sdvay",
+    "ms-cmdrsr",
+    "ms-sbsky"
+   ],
+   "top_score": 0.6840738844871521,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.16666666666666666
+  },
+  {
+   "q": "query about seed subsidy",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-ky-smsp"
+   ],
+   "first_rank": 5,
+   "top3": [
+    "ms-mbyb",
+    "ms-bmky",
+    "ms-fvy"
+   ],
+   "top_score": 0.778435845375061,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": true,
+   "rr": 0.2
+  },
+  {
+   "q": "How to get the benefit of drought..?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-cmdrs"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-cmdrs",
+    "ms-pdycmfss",
+    "ms-rad"
+   ],
+   "top_score": 0.821026463508606,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Asking about solar pump information..?",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-kusum"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-kusum",
+    "pmsuryaghar",
+    "ms-ky-smsp"
+   ],
+   "top_score": 0.6972641944885254,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "FARMER ASKED ABOUT SUBSIDY ON PIPELINE ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-spk"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-spk",
+    "ms-jh",
+    "ms-dr"
+   ],
+   "top_score": 0.7394502353668213,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "query about mukhymantri Sukhkad Rahat Yojana",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-cmdrs"
+   ],
+   "first_rank": 23,
+   "top3": [
+    "ms-mmssyj",
+    "ms-majgvy",
+    "ms-massy"
+   ],
+   "top_score": 0.741603274345398,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.043478260869565216
+  },
+  {
+   "q": "Ask about government scheme PM Tractor",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-afphfe",
+    "ms-agr50s-apt",
+    "ms-afmtptfm"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-afmtptfm",
+    "ms-afphfe",
+    "ms-mmams"
+   ],
+   "top_score": 0.7444240641593933,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "TELL ME ABOUT SUBSIDY OF AONLA",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-nfbks"
+   ],
+   "first_rank": 173,
+   "top3": [
+    "ms-cmdrsr",
+    "ms-rpsy",
+    "ms-asr"
+   ],
+   "top_score": 0.7127865743637085,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.005780346820809248
+  },
+  {
+   "q": "Gehu ke beez ki subsidy ki jankari ...?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-ky-smsp"
+   ],
+   "first_rank": 50,
+   "top3": [
+    "pmgkay",
+    "ms-jpsky",
+    "ms-rpsy"
+   ],
+   "top_score": 0.7399317622184753,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.02
+  },
+  {
+   "q": "Provide information for government scheme in sub-mission on agricultural mechanisation (SMAM) ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-smam"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-smam",
+    "ms-ky-smsp",
+    "ms-pmsy"
+   ],
+   "top_score": 0.8288218379020691,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Farmer asked about Wire fencing scheme of GOG.",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-wfafcp"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-wfafcp",
+    "ms-spatsp",
+    "ms-spfasae"
+   ],
+   "top_score": 0.8157185506820679,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "INFORMATION REGARDING KISAN MAN DHAN YOJNA ?",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-kisan-maandhan"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "pm-kisan",
+    "pm-kisan-maandhan",
+    "ms-ky-smsp"
+   ],
+   "top_score": 0.7674439549446106,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "ASKING ABOUT SOLAR PUMP SCHEME ?",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-kusum"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-kusum",
+    "pmsuryaghar",
+    "ms-chief-minister-sustainable-agriculture-irrigation-scheme"
+   ],
+   "top_score": 0.7496318221092224,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Tell me about of PMSYM Scheme ?",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-sym"
+   ],
+   "first_rank": 7,
+   "top3": [
+    "pmmvy",
+    "ms-cmdrsr",
+    "pm-kisan-maandhan"
+   ],
+   "top_score": 0.6993073225021362,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.14285714285714285
+  },
+  {
+   "q": "TELL ME ABOUT SUBSIDY ON POLY HOUSE ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-gh"
+   ],
+   "first_rank": 5,
+   "top3": [
+    "pmay-u",
+    "pmay-g",
+    "ms-cmdrsr"
+   ],
+   "top_score": 0.7077550888061523,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": true,
+   "rr": 0.2
+  },
+  {
+   "q": "Pradhan mantri shramyogi mandhan yojana ki jankari de?",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-sym"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-sym",
+    "pmmvy",
+    "pmay-g"
+   ],
+   "top_score": 0.7688800692558289,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKING ABOUT THE KRISHI PENSION YOJANA.",
+   "lang": "en-kcc",
+   "rel": [
+    "pm-kisan-maandhan"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "pm-kisan-maandhan",
+    "ms-kbs",
+    "pm-kisan"
+   ],
+   "top_score": 0.7186859250068665,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO SUBSIDY ON SPRINKLER",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-fsr",
+    "ms-mss"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-fsr",
+    "ms-mss",
+    "ms-jh"
+   ],
+   "top_score": 0.7324960422515869,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "DRIP IRRIGATION RELATED QUERY",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-pmksypdmc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-pmksypdmc",
+    "ms-mnny",
+    "ms-lcildie"
+   ],
+   "top_score": 0.7004956603050232,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "ASKED ABOUT TO RAJIV GANDHI KRISHAK SATHI YOJANA?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-rgkssy"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-rgkssy",
+    "ms-slesvkspy",
+    "ms-kky"
+   ],
+   "top_score": 0.7561536026000977,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Agricultural Input Grant Scheme (2019-20)",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-kiay"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-cmbky",
+    "ms-kiay",
+    "ms-mvyb"
+   ],
+   "top_score": 0.7387390327453613,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "ask about krushi sahay package",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-mksy",
+    "ms-cisfnc"
+   ],
+   "first_rank": 3,
+   "top3": [
+    "ms-spfasae",
+    "ms-sefavc",
+    "ms-mksy"
+   ],
+   "top_score": 0.7563213300704956,
+   "cross": false,
+   "recall@5": 0.5,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.3333333333333333
+  },
+  {
+   "q": "Ask about Document for Indigenous cow based natural farming",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-smpacmetf",
+    "ms-tpfafnfd"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-smpacmetf",
+    "ms-tpfafnfd",
+    "ms-spafof"
+   ],
+   "top_score": 0.8174420785903931,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Ask for Tractor Subsidy",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-afphfe",
+    "ms-afmtptfm",
+    "ms-agr50s-apt"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-afphfe",
+    "ms-afmtptfm",
+    "ms-rtmeas"
+   ],
+   "top_score": 0.7851602625846863,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Ask about government announced any help for non seasonal rainfall",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-cisfnc"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-cisfnc",
+    "ms-afcgwtb",
+    "ms-atcista"
+   ],
+   "top_score": 0.6689591598510742,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "asked about pantpradhan rojgar nirmiti karyakram scheme",
+   "lang": "en-kcc",
+   "rel": [
+    "pmegp"
+   ],
+   "first_rank": 4,
+   "top3": [
+    "ms-pmvbry",
+    "pmay-g",
+    "ms-pmjvk"
+   ],
+   "top_score": 0.6895950436592102,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": true,
+   "rr": 0.25
+  },
+  {
+   "q": "NALKOOP YOJANA",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-mnny"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-mnny",
+    "ms-nikshay",
+    "pmuy"
+   ],
+   "top_score": 0.7173710656166077,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "GOAT FARMING SUBSIDY ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-gsgos",
+    "ms-eebdsrs"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-gsgos",
+    "ms-eebdsrs",
+    "ms-ppe"
+   ],
+   "top_score": 0.7816287469863892,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Laser Land Leveler ki jankari..?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-smam"
+   ],
+   "first_rank": 8,
+   "top3": [
+    "ms-pmsy",
+    "ms-lcildie",
+    "ms-rkvyshfvlstl"
+   ],
+   "top_score": 0.6210247874259949,
+   "cross": false,
+   "recall@5": 0.0,
+   "hit@1": false,
+   "hit@3": false,
+   "hit@5": false,
+   "rr": 0.125
+  },
+  {
+   "q": "TELL ME ABOUT THE SUBSIDY ON DIGGI ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-dr"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-dr",
+    "ms-sdvay",
+    "ms-gvyr"
+   ],
+   "top_score": 0.7124727559089661,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "Fasal wale khet me baadh aa gai hai,fasal nasht ho gai hai?",
+   "lang": "en-kcc",
+   "rel": [
+    "pmfby"
+   ],
+   "first_rank": 2,
+   "top3": [
+    "ms-kdky",
+    "pmfby",
+    "ms-rad"
+   ],
+   "top_score": 0.7638384294509888,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": false,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 0.5
+  },
+  {
+   "q": "subcidy for farm pond",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-chief-minister-sustainable-agriculture-irrigation-scheme"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-chief-minister-sustainable-agriculture-irrigation-scheme",
+    "ms-kvdgssy",
+    "pm-kusum"
+   ],
+   "top_score": 0.7581460666656494,
+   "cross": false,
+   "recall@5": 1.0,
+   "hit@1": true,
+   "hit@3": true,
+   "hit@5": true,
+   "rr": 1.0
+  },
+  {
+   "q": "FARMER ASKED ABOUT TO SUBSIDY ON ROTAVATOR ?",
+   "lang": "en-kcc",
+   "rel": [
+    "ms-ky",
+    "ms-smam"
+   ],
+   "first_rank": 1,
+   "top3": [
+    "ms-ky",
+    "ms-smam",
+    "ms-bsyrj"
+   ],
+   "top_score": 0.7396457386016846,
    "cross": false,
    "recall@5": 1.0,
    "hit@1": true,

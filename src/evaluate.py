@@ -27,6 +27,8 @@ def load(name):
 
 
 DEV, HELD, CAT = load("queries"), load("heldout_queries"), load("catalogue_queries")
+KCC_ALL = json.loads((EV / "kcc" / "kcc_questions.json").read_text("utf-8"))
+KCC = [q for q in KCC_ALL if q["rel"]]
 OOS_DEV, OOS_HELD = load("out_of_scope"), load("heldout_out_of_scope")
 EQUIV = {k: v for k, v in load("equivalents").items() if not k.startswith("_")}
 
@@ -35,7 +37,8 @@ def accepted(rel):
     return list(dict.fromkeys(rel + [e for r in rel for e in EQUIV.get(r, []) if e in S.BY_ID]))
 
 
-SCRIPT = {"hinglish": "hi", "te-roman": "te", "bn-roman": "bn"}
+STATES = {s["state"] for s in S.SCHEMES}
+SCRIPT = {"hinglish": "hi", "te-roman": "te", "bn-roman": "bn", "ta-roman": "ta", "en-kcc": "en"}
 
 
 def is_cross(it):
@@ -45,10 +48,15 @@ def is_cross(it):
 def run(qs, mode="dense", dims=None, instruction="default", priors=True):
     rows = []
     for it in qs:
-        ranked, _ = S.rank(it["q"], mode, dims, instruction, priors=priors)
+        st = it.get("state") if it.get("state") in STATES else None
+        ranked, _ = S.rank(it["q"], mode, dims, instruction, priors=priors, profile_state=st)
+        if st:   # the caller's state is known (as in the app's sidebar): other states' schemes are hidden
+            ranked = [x for x in ranked if S.BY_ID[x[0]]["state"] in ("ALL", st)]
         ids = [s for s, _, _ in ranked]
-        ranks = [ids.index(s) + 1 for s in it["rel"]]
-        first = min(ids.index(s) + 1 for s in accepted(it["rel"]))
+        pos = {s: i + 1 for i, s in enumerate(ids)}
+        miss = len(ids) + 1   # hidden by the state filter
+        ranks = [pos.get(s, miss) for s in it["rel"]]
+        first = min(pos.get(s, miss) for s in accepted(it["rel"]))
         rows.append({"q": it["q"], "lang": it["lang"], "rel": it["rel"], "first_rank": first, "top3": ids[:3],
                      "top_score": ranked[0][1], "cross": is_cross(it),
                      "recall@5": sum(r <= 5 for r in ranks) / len(ranks),
@@ -74,7 +82,7 @@ def line(name, a):
 
 
 def cached(qs, instr="default"):
-    return all(E.is_cached(q["q"], "query", instr) for q in qs)
+    return all(E.is_cached(S.normalize_query(q["q"]), "query", instr) for q in qs)
 
 
 def top1(qs):
@@ -87,12 +95,12 @@ def main():
     md = [f"Corpus: {len(S.SCHEMES)} schemes ({sum(s['level'] == 'State' for s in S.CURATED)} of our hand-written state schemes are stored only in their own language), "
           f"{len(S.CHUNKS)} chunks ({len(S.CURATED)} written by us, {len(S.SCHEMES) - len(S.CURATED)} from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: {len(DEV)} dev + {len(HELD)} held-out in {nlang} languages/scripts, "
           f"plus {len(OOS_DEV)} + {len(OOS_HELD)} off-topic queries.", ""]
-    if not (cached(DEV) and cached(HELD) and cached(CAT)):
+    if not (cached(DEV) and cached(HELD) and cached(CAT) and cached(KCC)):
         md.append("_Param 2 vectors missing: run `python build_index.py` with the API key first._")
         (EV / "results.md").write_text("\n".join(md), "utf-8"); print("\n".join(md)); return
 
     md += ["### 1. Keyword search vs Param 2 Embedding", "", HDR.format("Method / query set")]
-    for qname, qs in (("held-out", HELD), ("catalogue", CAT), ("dev", DEV)):
+    for qname, qs in (("held-out", HELD), ("catalogue", CAT), ("KCC real farmers", KCC), ("dev", DEV)):
         for name, m, pr in (("BM25 keywords (no model)", "bm25", False), ("Param 2 Embedding alone", "dense", False),
                             ("**Scheme Saathi: Param 2 + state/central rule**", "dense", True), ("Hybrid Param 2 + BM25", "hybrid", False)):
             rows = run(qs, m, priors=pr)
@@ -144,12 +152,13 @@ def main():
     md += ["", f"Search time once the query is embedded: {(time.perf_counter() - t) / 200 * 1000:.2f} ms per query (laptop CPU, NumPy)."]
 
     cat_rows = run(CAT)
-    fails = [r for r in held_rows + cat_rows + dev_rows if r["first_rank"] > 1]
+    kcc_rows = run(KCC)
+    fails = [r for r in held_rows + cat_rows + kcc_rows + dev_rows if r["first_rank"] > 1]
     md += ["", f"### 6. Every query where the top result was not a correct scheme ({len(fails)})", ""]
     md += [f"- `{r['lang']}` “{r['q']}” → expected {r['rel']}; correct at rank {r['first_rank']}; top 3: {r['top3']}" for r in fails] or ["None."]
     md += ["", "Per-query outputs (top 3 for every query, both sets): `evaluation/results.json`."]
     (EV / "results.md").write_text("\n".join(md), "utf-8")
-    (EV / "results.json").write_text(json.dumps({"summary": out, "dev": dev_rows, "heldout": held_rows, "catalogue": cat_rows}, ensure_ascii=False, indent=1), "utf-8")
+    (EV / "results.json").write_text(json.dumps({"summary": out, "dev": dev_rows, "heldout": held_rows, "catalogue": cat_rows, "kcc": kcc_rows}, ensure_ascii=False, indent=1), "utf-8")
     print("done")
 
 
