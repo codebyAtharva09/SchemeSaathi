@@ -1,0 +1,573 @@
+[
+ {
+  "q": "Diesel Subsidy related query",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "INFORMATION REGARDING THE SUBSIDY ON AGRICULTURAL MACHINERY",
+  "state": "Punjab",
+  "kcc_state": "PUNJAB",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam"
+  ]
+ },
+ {
+  "q": "KALIA scheme",
+  "state": "Odisha",
+  "kcc_state": "ODISHA",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kalia"
+  ]
+ },
+ {
+  "q": "Farmer wants to know information under Crop Insurance Scheme ?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-wbcism",
+   "pmfby",
+   "ms-nai"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY OF POWER TILLER",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ky",
+   "ms-smam"
+  ]
+ },
+ {
+  "q": "ASKING PM FASAL BIMA YOJNA",
+  "state": "Assam",
+  "kcc_state": "ASSAM",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO KISAN CREDIT CARD ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON SOLAR PLANT ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2"
+  ]
+ },
+ {
+  "q": "farmer want to information about jai kisan rin mafi yojna?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "--ASKED ABOUT TO SUBSIDY OF BARBED WIRE FANCING ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kkt"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON VERMICOMPOST UNIT ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-vi"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY OF Plastic Tunnel / Law-Tunnel ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ptlt",
+   "ms-wit"
+  ]
+ },
+ {
+  "q": "FARMER ASKED INFORMATION ON CROP LOANS",
+  "state": "Telangana",
+  "kcc_state": "TELANGANA",
+  "lang": "en-kcc",
+  "rel": [
+   "kcc"
+  ]
+ },
+ {
+  "q": "Asked about Raithavidyanidhi",
+  "state": "Karnataka",
+  "kcc_state": "KARNATAKA",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "Information about subsidy on fencing?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON KUSUM YOJANA ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ]
+ },
+ {
+  "q": "farmer want to know information about mukhymantri kisan jankalyan scheme ?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "query about seed subsidy",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ky-smsp"
+  ]
+ },
+ {
+  "q": "How to get the benefit of drought..?",
+  "state": "Jharkhand",
+  "kcc_state": "JHARKAND",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-cmdrs"
+  ]
+ },
+ {
+  "q": "Asking about solar pump information..?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ]
+ },
+ {
+  "q": "How is a farmer producer organization formed?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "Information about loan waiver of Kisan Credit Card.?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "FARMER ASKED ABOUT SUBSIDY ON PIPELINE ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-spk"
+  ]
+ },
+ {
+  "q": "query about mukhymantri Sukhkad Rahat Yojana",
+  "state": "Jharkhand",
+  "kcc_state": "JHARKAND",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-cmdrs"
+  ]
+ },
+ {
+  "q": "Ask about government scheme PM Tractor",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-afphfe",
+   "ms-agr50s-apt",
+   "ms-afmtptfm"
+  ]
+ },
+ {
+  "q": "ASKING ABOUT BANGLA SHASYA BIMA YOJONA",
+  "state": "West Bengal",
+  "kcc_state": "WEST BENGAL",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY OF AONLA",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-nfbks"
+  ]
+ },
+ {
+  "q": "Gehu ke beez ki subsidy ki jankari ...?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ky-smsp"
+  ]
+ },
+ {
+  "q": "Provide information for government scheme in sub-mission on agricultural mechanisation (SMAM) ?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam"
+  ]
+ },
+ {
+  "q": "TELL ME ABOUT PEARL FARMING TRANING ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "Farmer asked about Wire fencing scheme of GOG.",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-wfafcp"
+  ]
+ },
+ {
+  "q": "Information about registration process of Meri Fasal Mera Byora ?",
+  "state": "Haryana",
+  "kcc_state": "HARYANA",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "INFORMATION REGARDING KISAN MAN DHAN YOJNA ?",
+  "state": "Haryana",
+  "kcc_state": "HARYANA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ]
+ },
+ {
+  "q": "ASKING ABOUT SOLAR PUMP SCHEME ?",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kusum"
+  ]
+ },
+ {
+  "q": "Tell me about of PMSYM Scheme ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ]
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY ON POLY HOUSE ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-gh"
+  ]
+ },
+ {
+  "q": "Pradhan mantri shramyogi mandhan yojana ki jankari de?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-sym"
+  ]
+ },
+ {
+  "q": "ASKING ABOUT THE KRISHI PENSION YOJANA.",
+  "state": "West Bengal",
+  "kcc_state": "WEST BENGAL",
+  "lang": "en-kcc",
+  "rel": [
+   "pm-kisan-maandhan"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON SPRINKLER",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-fsr",
+   "ms-mss"
+  ]
+ },
+ {
+  "q": "FARMER ASKED ABOUT MAHA DBT SCHEME ?",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "farmer asked about the cm Prime Minister's Drought Relief Scheme?",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "DRIP IRRIGATION RELATED QUERY",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-pmksypdmc"
+  ]
+ },
+ {
+  "q": "ASKED ABOUT TO RAJIV GANDHI KRISHAK SATHI YOJANA?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-rgkssy"
+  ]
+ },
+ {
+  "q": "Agricultural Input Grant Scheme (2019-20)",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-kiay"
+  ]
+ },
+ {
+  "q": "Khat talab yojna kee jankari de ?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY ON DAIRY MILCH ANIMALS BY NABARD BANK",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "ask about krushi sahay package",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-mksy",
+   "ms-cisfnc"
+  ]
+ },
+ {
+  "q": "bore well subsidy details",
+  "state": "Tamil Nadu",
+  "kcc_state": "TAMILNADU",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "Ask about Document for Indigenous cow based natural farming",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smpacmetf",
+   "ms-tpfafnfd"
+  ]
+ },
+ {
+  "q": "Ask for Tractor Subsidy",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ]
+ },
+ {
+  "q": "Ask about government announced any help for non seasonal rainfall",
+  "state": "Gujarat",
+  "kcc_state": "GUJARAT",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-cisfnc"
+  ]
+ },
+ {
+  "q": "ANNADATHA SUKHIBHAVA SCHEME",
+  "state": "Andhra Pradesh",
+  "kcc_state": "ANDHRA PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "asked about pantpradhan rojgar nirmiti karyakram scheme",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "pmegp"
+  ]
+ },
+ {
+  "q": "farmer want to know information about Bhavantar Yojna ?",
+  "state": "Madhya Pradesh",
+  "kcc_state": "MADHYA PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "Pashu Palan hatu pangikaran ki jankari den.........?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "NALKOOP YOJANA",
+  "state": "Bihar",
+  "kcc_state": "BIHAR",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-mnny"
+  ]
+ },
+ {
+  "q": "GOAT FARMING SUBSIDY ?",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-gsgos",
+   "ms-eebdsrs"
+  ]
+ },
+ {
+  "q": "Laser Land Leveler ki jankari..?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-smam"
+  ]
+ },
+ {
+  "q": "Phasal avashesh prabandhan Yojana information.......?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "TELL ME ABOUT THE SUBSIDY ON DIGGI ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-dr"
+  ]
+ },
+ {
+  "q": "Fasal wale khet me baadh aa gai hai,fasal nasht ho gai hai?",
+  "state": "Uttar Pradesh",
+  "kcc_state": "UTTAR PRADESH",
+  "lang": "en-kcc",
+  "rel": [
+   "pmfby"
+  ]
+ },
+ {
+  "q": "Information regarding subsidy assistance on Borewell ?",
+  "state": "Himachal Pradesh",
+  "kcc_state": "HIMACHAL PRADESH",
+  "lang": "en-kcc",
+  "rel": [],
+  "no_answer_in_catalogue": true
+ },
+ {
+  "q": "subcidy for farm pond",
+  "state": "Maharashtra",
+  "kcc_state": "MAHARASHTRA",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-chief-minister-sustainable-agriculture-irrigation-scheme"
+  ]
+ },
+ {
+  "q": "FARMER ASKED ABOUT TO SUBSIDY ON ROTAVATOR ?",
+  "state": "Rajasthan",
+  "kcc_state": "RAJASTHAN",
+  "lang": "en-kcc",
+  "rel": [
+   "ms-ky",
+   "ms-smam"
+  ]
+ }
+]
