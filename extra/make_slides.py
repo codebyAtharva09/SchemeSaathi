@@ -1,4 +1,4 @@
-"""Builds extra/SchemeSaathi_slides.pptx (python-pptx, no model). Run: python extra/make_slides.py"""
+"""Builds extra/SchemeSaathi_deck.pptx (python-pptx, no model). Run: python extra/make_slides.py"""
 from pathlib import Path
 
 from pptx import Presentation
@@ -15,11 +15,42 @@ INK, GREEN, RED, DOT = RGBColor(0x14, 0x22, 0x33), RGBColor(0x2E, 0x9E, 0x6B), R
 
 LINKS = []  # (shape, step) for the clickable tracker; wired to slides at the end
 REPO = "https://github.com/codebyAtharva09/SchemeSaathi"
-STEPS = ["Problem", "Insight", "Product", "Eligibility", "How", "Data", "Results", "Real farmers", "Next"]
+STEPS = ["Problem", "Insight", "Product", "Eligibility", "How", "Data", "Results", "Real farmers", "Criteria", "Next"]
 
 prs = Presentation()
 prs.slide_width, prs.slide_height = Inches(13.333), Inches(7.5)
-BLANK = prs.slide_layouts[6]
+BLANK = prs.slide_layouts[5]  # "Title Only": every slide has a real title, which screen readers and document tools read
+
+
+def background(s):
+    pic = s.shapes.add_picture(str(HERE / "deck_bg.png"), 0, 0, prs.slide_width, prs.slide_height)
+    pic.name = "Background"
+    alt(pic, "Decorative background")
+    tree = s.shapes._spTree
+    tree.remove(pic._element)
+    tree.insert(2, pic._element)
+
+
+def alt(shape, description):
+    shape._element.xpath("./*[1]/p:cNvPr")[0].set("descr", description)
+
+
+def notes(s, body):
+    s.notes_slide.notes_text_frame.text = body
+
+
+def title_ph(s, headline, x, y, w, h, size, color=WHITE, align=PP_ALIGN.LEFT):
+    ph = s.shapes.title
+    ph.left, ph.top, ph.width, ph.height = Inches(x), Inches(y), Inches(w), Inches(h)
+    tf = ph.text_frame
+    tf.word_wrap, tf.vertical_anchor = True, MSO_ANCHOR.TOP
+    tf.margin_left = tf.margin_right = Inches(0.02)
+    tf.text = headline
+    p = tf.paragraphs[0]
+    p.alignment = align
+    for r in p.runs:
+        r.font.name, r.font.size, r.font.bold, r.font.color.rgb = FONT, Pt(size), True, color
+    return ph
 
 
 def text(s, x, y, w, h, runs, size=18, color=WHITE, bold=False, align=PP_ALIGN.LEFT, anchor=MSO_ANCHOR.TOP, spacing=None):
@@ -57,20 +88,20 @@ def rect(s, x, y, w, h, fill, shape=MSO_SHAPE.RECTANGLE, line=None):
 
 def logos(s, title_slide=False):
     if title_slide:
-        s.shapes.add_picture(str(HERE / "logos/techfest_logo.png"), Inches(0.55), Inches(0.38), height=Inches(0.62))
+        alt(s.shapes.add_picture(str(HERE / "logos/techfest_logo.png"), Inches(0.55), Inches(0.38), height=Inches(0.62)), "Techfest, IIT Bombay logo")
         text(s, 1.55, 0.42, 4.5, 0.6, [[("Techfest 2026-27", WHITE, True, 14)], [("IIT Bombay", MUTED, False, 12)]])
-        s.shapes.add_picture(str(HERE / "logos/bharatgen_logo_white.png"), Inches(10.35), Inches(0.42), height=Inches(0.55))
+        alt(s.shapes.add_picture(str(HERE / "logos/bharatgen_logo_white.png"), Inches(10.35), Inches(0.42), height=Inches(0.55)), "BharatGen logo")
     else:
-        s.shapes.add_picture(str(HERE / "logos/techfest_logo.png"), Inches(10.05), Inches(0.33), height=Inches(0.42))
-        s.shapes.add_picture(str(HERE / "logos/bharatgen_logo_white.png"), Inches(10.85), Inches(0.36), height=Inches(0.38))
+        alt(s.shapes.add_picture(str(HERE / "logos/techfest_logo.png"), Inches(10.05), Inches(0.33), height=Inches(0.42)), "Techfest, IIT Bombay logo")
+        alt(s.shapes.add_picture(str(HERE / "logos/bharatgen_logo_white.png"), Inches(10.85), Inches(0.36), height=Inches(0.38)), "BharatGen logo")
 
 
 def slide(step, headline, sub=None):
     s = prs.slides.add_slide(BLANK)
-    s.shapes.add_picture(str(HERE / "deck_bg.png"), 0, 0, prs.slide_width, prs.slide_height)
+    background(s)
     text(s, 0.5, 0.33, 8.5, 0.4, [[("Scheme Saathi", WHITE, True, 14), ("   BharatGen Embeddathon 2026 · Government schemes finder", MUTED, False, 13)]])
     logos(s)
-    text(s, 0.5, 0.82, 12.3, 0.9, headline, 34, WHITE, True)
+    title_ph(s, headline, 0.5, 0.82, 12.3, 0.9, 34)
     if sub:
         text(s, 0.5, 1.58, 12.3, 0.55, sub, 20, CYAN)
     tracker(s, step)
@@ -135,11 +166,11 @@ def button(s, x, y, w, label, url, fill=ORANGE):
 
 # ---------- 1. Title ----------
 s = prs.slides.add_slide(BLANK)
-s.shapes.add_picture(str(HERE / "deck_bg.png"), 0, 0, prs.slide_width, prs.slide_height)
+background(s)
 logos(s, title_slide=True)
 text(s, 0.8, 1.35, 11.7, 0.45, "SAMPLE PROBLEM 1 · GOVERNMENT SCHEMES FINDER", 20, ORANGE, True, PP_ALIGN.CENTER)
 text(s, 0.8, 1.8, 11.7, 0.5, "Describe your need in your language. Get the schemes that fit, in any language.", 21, WHITE, align=PP_ALIGN.CENTER)
-text(s, 0.8, 2.25, 11.7, 1.5, "Scheme Saathi", 88, WHITE, True, PP_ALIGN.CENTER)
+title_ph(s, "Scheme Saathi", 0.8, 2.25, 11.7, 1.5, 88, align=PP_ALIGN.CENTER)
 text(s, 0.8, 3.6, 11.7, 0.7, [[("योजना साथी", CYAN, True, 30), ("  ·  Say it your way. Find what's yours.", CYAN, False, 28)]], align=PP_ALIGN.CENTER)
 langs = ["हिन्दी", "தமிழ்", "ಕನ್ನಡ", "বাংলা", "తెలుగు", "मराठी", "ગુજરાતી", "ਪੰਜਾਬੀ", "ଓଡ଼ିଆ", "മലയാളം", "English", "Hinglish"]
 for i, l in enumerate(langs):
@@ -187,7 +218,9 @@ text(s, 7.1, 5.95, 5.7, 0.5, "40 held-out questions, 17 of them cross-language",
 
 # ---------- 4. Product ----------
 s = slide(2, "Any language in. Scheme, reason and documents out.", "Every word shown is the scheme's own text. Nothing is generated.")
-s.shapes.add_picture(str(HERE / "screenshot_kannada_crosslingual.jpg"), Inches(0.6), Inches(2.3), width=Inches(7.6))
+alt(s.shapes.add_picture(str(HERE / "screenshot_kannada_crosslingual.jpg"), Inches(0.6), Inches(2.3), width=Inches(7.6)),
+    "Screenshot of Scheme Saathi: the Kannada question 'monthly financial help for women' returns Gruha Lakshmi (Karnataka), "
+    "a scheme written in Kannada, with similarity 0.82, what you get (Rs 2,000 a month), who can apply, documents and the section that matched.")
 for i, (t1, t2) in enumerate([("Cross-language", "Kannada question → scheme written in Kannada; Hindi → English"),
                               ("Why it matched", "the exact section of the scheme text"),
                               ("What you get · who can apply", "plus documents to carry and the official link"),
@@ -234,7 +267,9 @@ text(s, 7.1, 5.75, 5.7, 0.6, [[("Proven today: ", CYAN, True, 16), ("29 new sche
 
 # ---------- 8. Results ----------
 s = slide(6, "Measured on questions we never tuned on.", "Every question is searched against all 4,735 schemes; strict scoring")
-s.shapes.add_picture(str(HERE / "results_chart.png"), Inches(0.5), Inches(2.25), width=Inches(7.3))
+alt(s.shapes.add_picture(str(HERE / "results_chart.png"), Inches(0.5), Inches(2.25), width=Inches(7.3)),
+    "Bar chart, right scheme ranked first among 4,735 schemes, keyword search vs Scheme Saathi: real farmers (Kisan Call Centre, 44) 50% vs 73%; "
+    "held-out situations (40) 32% vs 80%; random catalogue schemes (47) 26% vs 60%; held-out cross-language 6% vs 82%.")
 card(s, 8.05, 2.3, 4.8, 3.95, "RIGHT SCHEME IN THE TOP 5", [
     ("Held-out situations (40)", "95%", GREEN), ("Real farmers, specific (44)", "89%", GREEN),
     ("Random catalogue schemes (47)", "79%", GREEN), ("Keyword search, held-out", "38%", RED)], row_size=15)
@@ -250,8 +285,24 @@ for i, (t1, t2) in enumerate([("Found: CAPITALS confuse the model", "“ASKED AB
                               ("Found: real data gaps", "Bihar diesel subsidy, MP loan waiver… listed openly, not hidden.")]):
     text(s, 7.1, 2.35 + i * 1.32, 5.7, 1.25, [[(t1, CYAN, True, 17)], [(t2, WHITE, False, 15)]])
 
-# ---------- 10. Next ----------
-s = slide(8, "Honest limits, and where we take it next.")
+# ---------- 10. Judging criteria ----------
+s = slide(8, "How Scheme Saathi meets each judging criterion", "BharatGen's five criteria, with the evidence a judge can check in the repo")
+crit = [("Useful", "4,735 schemes; describe your situation, get the scheme, reason, documents, ✅/❌ eligibility", "src/app.py"),
+        ("Serves India", "12 Indian languages tested; state schemes kept in their own script; real Kisan Call Centre questions", "evaluation/kcc/"),
+        ("Works end to end", "runs offline from stored vectors; 12 tests pass on every push; refresh pipeline proven on 29 new schemes", "tests/, .github/"),
+        ("Quality of results", "95% right scheme in top 5 (held-out), 89% (real farmers), +57 pts over keyword search, 95% intervals", "evaluation/results.md"),
+        ("Clearly explained", "README lists every model call; limits and misses published; this deck", "README.md")]
+for i, (c, ev, where) in enumerate(crit):
+    y = 2.3 + i * 0.84
+    rect(s, 0.6, y, 2.6, 0.72, NAVY, MSO_SHAPE.ROUNDED_RECTANGLE)
+    text(s, 0.7, y, 2.4, 0.72, c, 18, WHITE, True, PP_ALIGN.CENTER, MSO_ANCHOR.MIDDLE)
+    rect(s, 3.3, y, 9.45, 0.72, CREAM, MSO_SHAPE.ROUNDED_RECTANGLE)
+    text(s, 3.45, y, 7.0, 0.72, ev, 14, INK, False, anchor=MSO_ANCHOR.MIDDLE)
+    text(s, 10.4, y, 2.25, 0.72, where, 12, RGBColor(0x45, 0x55, 0x66), True, PP_ALIGN.RIGHT, MSO_ANCHOR.MIDDLE)
+CRIT = s
+
+# ---------- 11. Next ----------
+s = slide(9, "Honest limits, and where we take it next.")
 text(s, 0.6, 1.75, 6.0, 0.5, "LIMITS WE MEASURED", 18, ORANGE, True)
 text(s, 0.6, 2.25, 6.0, 4.0, ["• Random catalogue schemes: 60% first, 79% top 5. Hundreds of state schemes look alike.",
                                "• Romanised Indian languages (\"Bengal e meyeder…\") are the hardest case.",
@@ -265,9 +316,9 @@ text(s, 7.0, 2.25, 5.8, 4.0, ["• Nightly refresh from official portals (the wo
 
 # ---------- 11. Close ----------
 s = prs.slides.add_slide(BLANK)
-s.shapes.add_picture(str(HERE / "deck_bg.png"), 0, 0, prs.slide_width, prs.slide_height)
+background(s)
 logos(s, title_slide=True)
-text(s, 0.8, 2.0, 11.7, 1.3, "Scheme Saathi", 72, WHITE, True, PP_ALIGN.CENTER)
+title_ph(s, "Scheme Saathi: thank you", 0.8, 2.0, 11.7, 1.3, 64, align=PP_ALIGN.CENTER)
 text(s, 0.8, 3.25, 11.7, 0.6, "Say it your way. Find what's yours.", 28, CYAN, align=PP_ALIGN.CENTER)
 x = 2.2
 for lab in ["4,735 schemes", "12 languages tested", "128 real farmer questions", "1 model"]:
@@ -278,6 +329,45 @@ button(s, 3.3, 5.85, 2.1, "GitHub repo", REPO)
 button(s, 5.6, 5.85, 2.1, "Results", REPO + "/blob/main/evaluation/results.md", RGBColor(0x1F, 0x4E, 0x76))
 button(s, 7.9, 5.85, 2.1, "↺  Back to start", "#first", RGBColor(0x1F, 0x4E, 0x76))
 text(s, 0.8, 6.6, 11.7, 0.5, [[("Team Regnum Carya", WHITE, True, 16), ("  ·  Thank you. Questions?", MUTED, False, 16)]], align=PP_ALIGN.CENTER)
+
+
+# ---------- Speaker notes: the full story and evidence for each slide ----------
+NOTES = [
+    "Scheme Saathi (योजना साथी) is a government schemes finder built for the BharatGen Embeddathon 2026 at Techfest, IIT Bombay (sample problem 1). "
+    "A citizen describes their situation in their own words and language; the product returns the central and state schemes that fit, even when the scheme text is written in another Indian language, "
+    "with what they get, who can apply, documents, the reason it matched and a tick or cross for each eligibility rule. The only AI model inside is BharatGen's Param 2 Embedding. "
+    "Catalogue: 4,735 schemes. Languages tested: English, Hindi, Hinglish, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia. Code: github.com/codebyAtharva09/SchemeSaathi.",
+    "Problem. India has about 4,700 central and state schemes on myScheme, but the people who need them describe a situation, not a scheme name, and often in a language other than the scheme document's. "
+    "Evidence of demand: in the public Kisan Call Centre logs, 106,066 of 1,000,000 calls were farmers asking about government schemes. We sampled 148 specific scheme questions; 128 have an answer in our catalogue.",
+    "Insight. Keyword search matches words, so it fails across languages and scripts: on our 17 held-out cross-language questions it puts the right scheme in the top 5 only 12% of the time. "
+    "Param 2 Embedding matches meaning, so a Kannada question finds Karnataka's Gruha Lakshmi: Scheme Saathi gets 100% in the top 5 on the same questions.",
+    "Product. Streamlit app (src/app.py). Each result shows the scheme's own text only (nothing generated), the section that matched, documents and the official link. "
+    "Searches can be shared by link; example questions work offline from stored Param 2 vectors; an 'How well it works' tab shows the full evaluation and a 'Model calls' tab lists every call.",
+    "Eligibility and safety. Plain rules compare the user's state, gender, age, income and social category with each scheme's rules and show a tick or cross per rule. Unknown answers never hide a scheme. "
+    "A similarity threshold says 'no matching scheme' for off-topic questions: 8 of 8 held-out off-topic questions refused, 0 of 40 real ones. Questions about one's own payment status get the official helpline instead of a guess.",
+    "How it works. One model: Param 2 Embedding via the event API (POST /v1/embeddings, model param2-embedding). Schemes: 14,205 sections (about, eligibility, benefits) embedded once without an instruction, 2,048 dimensions. "
+    "Each new question: one call with a task instruction, then cached. Everything else is plain code: capital-letter clean-up, dot-product ranking, a central/state rule, a scheme-name rule, eligibility rules and the threshold. "
+    "Without the API, stored vectors still work and new questions fall back to keyword search. 12 offline tests, including one that fails if any other model library is imported, run on every push.",
+    "Data. 4,644 schemes from the public myScheme dataset (CC-BY-4.0), 29 from a newer September 2026 dataset (Apache-2.0), and 62 we wrote, with 14 state schemes stored only in their own language (Tamil, Kannada, Bengali, Marathi, Telugu, Gujarati, Malayalam, Hindi). "
+    "49 duplicates removed. A new scheme needs no retraining: update_index.py fingerprints every section and embeds only new or changed ones; adding the 29 new schemes embedded 87 sections and reused 14,118.",
+    "Results. Questions never used for tuning, each searched against all 4,735 schemes, strict scoring (only the labelled scheme counts). Right scheme in top 5: held-out situations 95% (keyword search 38%), real farmers' specific questions 89% (64%), "
+    "random catalogue schemes 79% (32%), cross-language 100% (12%). Right scheme first: 80%, 73%, 60%, 82%. Paired bootstrap 95% intervals for the gain over keyword search stay above zero on every set, e.g. +57 points (+40 to +72) for held-out top 5. Details: evaluation/results.md.",
+    "Real farmers. 148 Kisan Call Centre scheme questions searched with the caller's state; 44 specific needs score 73% first and 89% top 5, 84 that name a scheme score 88% and 95%. "
+    "Reading them found three real problems we fixed or reported: CAPITALS confused the model (fixed with a lower-case rule), named schemes could lose to similar ones (fixed with a name rule, disclosed as tuned on these questions), and 20 questions have no scheme in the catalogue (listed as a data gap). Method: evaluation/kcc/README.md.",
+    "Judging criteria. Useful: 4,735 schemes, situation in, scheme plus eligibility out. Serves India: 12 Indian languages, state schemes in their own script, real farmers' questions. Works end to end: offline mode, 12 tests on every push, refresh pipeline proven. "
+    "Quality of results: 95% top 5 held-out, 89% real farmers, large gains over keyword search with confidence intervals. Clearly explained: README lists every model call, results and limits.",
+    "Limits and next steps. Random catalogue schemes reach 60% first and 79% top 5 because many state schemes look alike; romanised Indian-language text is the hardest case; most dataset text is English; eligibility fields were parsed by the dataset authors. "
+    "Next: nightly refresh from official portals, WhatsApp and phone (IVR) access, a helpline and CSC-operator mode, and filling the data gaps real callers exposed.",
+    "Thank you. Repository: github.com/codebyAtharva09/SchemeSaathi. Team Regnum Carya.",
+]
+for s_, n in zip(prs.slides, NOTES):
+    notes(s_, n)
+cp = prs.core_properties
+cp.title = "Scheme Saathi: find government schemes in any Indian language (BharatGen Embeddathon 2026)"
+cp.author = "Team Regnum Carya"
+cp.subject = "Government schemes finder built only on BharatGen Param 2 Embedding"
+cp.keywords = "BharatGen, Param 2 Embedding, Embeddathon, Techfest, government schemes, multilingual, cross-lingual retrieval, India"
+cp.comments = "Find central and state schemes by describing your situation in any Indian language. 4,735 schemes, 12 languages tested, Param 2 Embedding only."
 
 # Clickable tracker: every step dot/label jumps to its slide (slide 2 = step 0)
 slides = list(prs.slides)
@@ -290,5 +380,5 @@ for s_ in (slides[0], slides[-1]):
             target = slides[1] if shp.click_action.hyperlink.address == "#next" else slides[0]
             shp.click_action.hyperlink.address = None
             shp.click_action.target_slide = target
-prs.save(HERE / "SchemeSaathi_slides.pptx")
+prs.save(HERE / "SchemeSaathi_deck.pptx")
 print("saved", len(prs.slides), "slides")

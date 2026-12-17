@@ -1,6 +1,6 @@
 # Adds Morph transitions (the tracker card glides between slides) and staggered fade-in animations
-# to extra/SchemeSaathi_slides.pptx, using PowerPoint itself. Run after make_slides.py.
-$path = Join-Path $PSScriptRoot "SchemeSaathi_slides.pptx"
+# to extra/SchemeSaathi_deck.pptx, using PowerPoint itself. Run after make_slides.py.
+$path = Join-Path $PSScriptRoot "SchemeSaathi_deck.pptx"
 $pp = New-Object -ComObject PowerPoint.Application
 $pres = $pp.Presentations.Open($path, $false, $false, $false)
 foreach ($s in $pres.Slides) {
