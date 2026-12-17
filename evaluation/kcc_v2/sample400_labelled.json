@@ -1,0 +1,8576 @@
+[
+ {
+  "q": "PM KISAN CREDIT CARD INFORMATION ;-",
+  "kcc_state": "TELANGANA",
+  "created": "2021-01-24",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Telangana",
+  "pool": [
+   "pm-kisan",
+   "kcc",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-pmmkssy-1b",
+   "pmegp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know about PM KISAN SAMMAN NIDHI YOJNA ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-11-28",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "ms-mmksy-mp",
+   "pm-kusum",
+   "ms-ismole",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer want to know information about govt. schemes ( Agriculture equipment tractor subsidy)?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-02-10",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-efap",
+   "ms-ssvy",
+   "ms-ivdp",
+   "ms-gusgbl",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-rf"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about subsidy of agriculture equipment ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-09-28",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-msgsy",
+   "ms-ky-smsp",
+   "ms-mpppy",
+   "ms-acandabc",
+   "ms-whl-181",
+   "ms-sr",
+   "ms-mcip",
+   "ms-sclcss"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "For grant on agricultural machinery equipment…?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-msgsy",
+   "ms-kdky",
+   "ms-mpppy",
+   "ms-ky-smsp",
+   "ms-sclcss",
+   "ms-ddskrgnrfm",
+   "ms-asyaph",
+   "ms-rgisfm"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about Solar Pump...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-23",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-gcrsp-p2",
+   "ms-msc",
+   "pmuy",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-nssfp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Seed Subsidy related query",
+  "kcc_state": "BIHAR",
+  "created": "2023-09-12",
+  "rel": [
+   "ms-ky-smsp"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "ms-mbyb",
+   "ms-ky-smsp",
+   "ms-bmky",
+   "ms-fvy",
+   "ms-cmbky",
+   "ms-pktnampy",
+   "ms-tmvsy-ajjap",
+   "ms-cdpnercc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "QUERY RELATED PM KISAN SAMMAN NIDHI",
+  "kcc_state": "BIHAR",
+  "created": "2023-02-15",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmgkay",
+   "ms-pmmkssy-1b",
+   "ms-ssa-ssae",
+   "ms-ssa-ssag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know about the kisan samman nidhi yojna application procedure ?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2019-11-30",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Chhattisgarh",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-rgkny",
+   "ms-ksych",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer want to know information about Jai Kisan Crop Loan Debts Weivers Scheme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-11-30",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-kccp",
+   "pmfby",
+   "kcc",
+   "ms-ivdp",
+   "ms-kccsf-cmfps",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Provide information about Pradhanmantri Kisan Samman Nidhi Yojana….?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-sr",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know about Pradhan Mantri Shram yogi Mandhan Pension Yojana ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2020-07-31",
+  "rel": [
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-sym",
+   "pm-kisan-maandhan",
+   "ms-mkmy",
+   "pm-kisan",
+   "ms-mjsyakm",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmvky"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Tell me about the Pradhan Mantri Kisan Samman Nidhi Yojana ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-kdky",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer need information regards PM kisan Mandhan Pension Yojna?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2019-08-24",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Chhattisgarh",
+  "pool": [
+   "pm-kisan-maandhan",
+   "pm-kisan",
+   "pmfby",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-ksych",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about Solar Pump in Government Scheme……?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-gcrsp-p2",
+   "pmuy",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-msc",
+   "ms-nssfp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about of solar pump price?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-23",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-msc",
+   "ms-isfepqiisaradocscildie",
+   "ms-mpppy",
+   "ms-whl-181",
+   "pmvvy",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Provide information regarding Kisan Credit Card.?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-08-25",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "kcc",
+   "ms-kdky",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "pm-kusum",
+   "ms-ae",
+   "ms-pmmkssy-1b",
+   "ms-nhdpccwms",
+   "ms-kvps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer need information regarding kharif 2022 crop insurance claim file in pradhan mantri crop insurance scheme?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-10-16",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-wbcism",
+   "pmfby",
+   "ms-mmksy-mp",
+   "ms-mkmy",
+   "ms-mpfvcdes",
+   "ms-nai",
+   "ms-pmksypdmc",
+   "ms-pmgkp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Kisan samman nidhi yojana ki jankari .......?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-05",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-visvasi",
+   "ms-ssa-ssae",
+   "ms-ssa-ssag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASK ABOUT PM KISAN INFORMATION",
+  "kcc_state": "GUJARAT",
+  "created": "2022-10-22",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-nmsa-pkvy",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked about PM kisan saman nidhi yojana",
+  "kcc_state": "KARNATAKA",
+  "created": "2021-01-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Karnataka",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmgkay",
+   "pmvvy",
+   "ms-pmmkssy-1b",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ABOUT Pradhan Mantri KIsan SAmman Nidhi Yojna",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-25",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-majeajcay",
+   "pmgkay",
+   "ms-mgawb",
+   "ms-mmbpybb",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about registration update on PM kisan samman nidhi portal....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2020-01-06",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kusum",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pmfby",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked About Crop Insurance ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2016-07-20",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pmfby",
+   "ms-nai",
+   "kcc",
+   "ms-ky-smsp",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-ksis",
+   "ms-nhis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKED ABOUT TO MORE INFORMATION IN KISAN CREDIT CARD ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-11-13",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "kcc",
+   "ms-kky",
+   "ms-bsyrj",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "ms-igsccy",
+   "ms-whl-181",
+   "ms-pmmkssy-1b",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about solar pump subsidy ..?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-msc",
+   "ms-mpppy",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about KUSUM yojna",
+  "kcc_state": "GUJARAT",
+  "created": "2021-01-01",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "pm-kusum",
+   "ms-ksyg",
+   "ms-ksygsw",
+   "ms-kyg",
+   "ms-kbnmy",
+   "ms-whl-181",
+   "ms-sby",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Pradhan mantri samman nidhi yojana ke sambandh me milene wali rashi milegi ya nahi....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-10",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-rpsy",
+   "pmgkay",
+   "pm-kisan",
+   "pmmvy",
+   "ms-gbsy",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmvky"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about Jai-Kisan Crop Loan Waiver Scheme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-05-05",
+  "rel": [],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "pmfby",
+   "ms-mmksy-mp",
+   "ms-ivdp",
+   "ms-kccp",
+   "kcc",
+   "ms-kccsf-cmfps",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181"
+  ],
+  "status": "gap: no scheme in catalogue",
+  "fixed": "loan-waiver question, not a credit-card question"
+ },
+ {
+  "q": "Solar pump ke bare me jankari.....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-08-24",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-msc",
+   "pmuy",
+   "ms-gcrsp-p2",
+   "ms-ecms",
+   "ms-nssfp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Query about Pradhan mantri Kisan Samman Nidhi Yojana",
+  "kcc_state": "BIHAR",
+  "created": "2022-10-22",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmgkay",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about in Kisan Samman Nidhi Yojna...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-16",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-kvps",
+   "ms-ssa-ssae"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding Pradhan Mantri Kisan Man dhan Yojana PM-KMY?",
+  "kcc_state": "HARYANA",
+  "created": "2020-01-19",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Haryana",
+  "pool": [
+   "pm-kisan-maandhan",
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-mkyh",
+   "pm-kusum",
+   "ms-pmmkssy-1b",
+   "pmjdy",
+   "ms-pmuy2",
+   "ms-pmajay-ag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding PM Kisan Saman Nidhi Yojna?",
+  "kcc_state": "HARYANA",
+  "created": "2022-04-27",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Haryana",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmfby",
+   "ms-ae",
+   "ms-pmmkssy-1b",
+   "ms-kvps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TELL ME ABOUT PM KISAN SCHEME RELATED INFORMATION ?",
+  "kcc_state": "BIHAR",
+  "created": "2021-01-24",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmay-g",
+   "ms-pmmkssy-1b",
+   "ms-whl-181"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer want to information about PM kisan samman nidhi scheme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-11-24",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pmfby",
+   "pm-kusum",
+   "mudra",
+   "ms-whl-181"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking about Pradhan Mantri Kisan Samman Nithi",
+  "kcc_state": "TAMILNADU",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Tamil Nadu",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-ft",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information about the PM Kisan Mandhan Yojana?",
+  "kcc_state": "UTTARAKHAND",
+  "created": "2019-08-25",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Uttarakhand",
+  "pool": [
+   "pm-kisan-maandhan",
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-kpy",
+   "pm-kusum",
+   "ms-aapcap",
+   "pmvvy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information about the kisan credit card",
+  "kcc_state": "ANDHRA PRADESH",
+  "created": "2019-05-05",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Andhra Pradesh",
+  "pool": [
+   "kcc",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "pm-kusum",
+   "pmfby",
+   "ms-whl-181",
+   "ms-pmmkssy-1b",
+   "ms-mcip",
+   "ms-kvps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about PMFBY govt scheme",
+  "kcc_state": "GUJARAT",
+  "created": "2019-05-10",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "pmfby",
+   "pmmvy",
+   "pmjjby",
+   "pmgkay",
+   "ms-pduayebc",
+   "ms-whl-181",
+   "pm-kusum",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer wants information about pm kisan Samman Nidhi Yojna ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-02-10",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "pmfby",
+   "pm-kusum",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information About CHC Farm Machinery APP ..?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-09-28",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-acandabc",
+   "ms-ky-smsp",
+   "kcc",
+   "ms-kdky",
+   "ms-midh",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-smam",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Want to know about pradhan mantri fasal beema yojna?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-07",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmfby",
+   "pm-kisan",
+   "ms-jpsky",
+   "pm-kisan-maandhan",
+   "pmgkay",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-ismole",
+   "ms-pmgsy",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": ".for fasal bima yojna application information",
+  "kcc_state": "BIHAR",
+  "created": "2019-02-24",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pmfby",
+   "ms-brfsy",
+   "ms-bmky",
+   "ms-pby",
+   "ms-fvy",
+   "ms-bydbta",
+   "ms-vpby"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know about PM Kisan Samman Nidhi Yojana ?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2023-02-10",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Chhattisgarh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "ms-ksych",
+   "pm-kusum",
+   "pmvvy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "The amount payable to the farmer for solar pump ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-05",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "ms-kdky",
+   "ms-pmksypdmc",
+   "ms-mpppy",
+   "pm-kisan-maandhan",
+   "ms-nssfp",
+   "ms-gcrsp-p2",
+   "ms-msc",
+   "pmsuryaghar"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer asked Claim of pradhan mantri fasal bima yojna information",
+  "kcc_state": "GUJARAT",
+  "created": "2020-07-07",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "pmfby",
+   "ms-spfasae",
+   "ms-sefavc",
+   "ms-mksy",
+   "ms-mds",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information about pm kisan samman nidhi scheme …?",
+  "kcc_state": "UTTARAKHAND",
+  "created": "2023-09-07",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttarakhand",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-kpy",
+   "ms-aapcap",
+   "ms-whl-181",
+   "ms-vsrksk"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer needs information regarding solar pump?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-27",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kusum",
+   "ms-efap",
+   "ms-fess",
+   "ms-stpmtdh",
+   "ms-ky-smsp",
+   "ms-akjy",
+   "ms-ae",
+   "ms-as-spp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TELL ME ABOUT THE MORE INFORMATION IN PM KISAN NIDHI YOJANA ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2021-01-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-bsyrj",
+   "ms-cmsmfops",
+   "pm-kusum",
+   "ms-hksadmmyghkdms",
+   "pmvvy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking about Kisan Credit Card application details",
+  "kcc_state": "TAMILNADU",
+  "created": "2022-04-23",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Tamil Nadu",
+  "pool": [
+   "kcc",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-isec",
+   "ms-rkvyshfshc",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-rmewf-faocesm"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to know about PM kisan samman yojana?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2020-01-05",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "pm-kisan-maandhan",
+   "pmfby",
+   "pm-kusum",
+   "mudra",
+   "pmvvy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information about kisan credit card",
+  "kcc_state": "UTTARAKHAND",
+  "created": "2022-04-27",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Uttarakhand",
+  "pool": [
+   "kcc",
+   "ms-kuksy",
+   "ms-dduskky",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "ms-aapcap",
+   "ms-whl-181",
+   "ms-vsrksk",
+   "ms-shc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT KISAN CREDIT CARD",
+  "kcc_state": "ASSAM",
+  "created": "2023-11-13",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Assam",
+  "pool": [
+   "kcc",
+   "ms-mmkssy-assam",
+   "ms-ky-smsp",
+   "ms-cmsguy",
+   "pm-kusum",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "pm-kisan"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Need information about Pradhan Mantri Kisan Samman Nidhi Yojana.?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-08",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-kdky",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer asked PM-kisan samman nidhi yojna related queries",
+  "kcc_state": "JHARKAND",
+  "created": "2022-04-03",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Jharkhand",
+  "pool": [
+   "pm-kisan",
+   "ms-cmdrs",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-pmmkssy-1b",
+   "ms-ssa-ssae"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT PM KISAN SANMAN NIDHI YOJANA ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-11-30",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-namo-shetkari-mahasanman-nidhi-yojana",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmvvy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer Asked about Information of Crop Insurance scheme?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-11-30",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pmfby",
+   "ms-nai",
+   "ms-ky-smsp",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-pocra",
+   "ms-whl-181",
+   "kcc",
+   "pm-kusum"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking about Solar pumpset apply information",
+  "kcc_state": "TAMILNADU",
+  "created": "2019-08-26",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Tamil Nadu",
+  "pool": [
+   "pm-kusum",
+   "ms-cmsrcis",
+   "ms-pcwfsf",
+   "ms-pcwfstfpi",
+   "pmsuryaghar",
+   "ms-whl-181",
+   "ms-msc",
+   "ms-gcrsp-p2",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "solar pump ke liye ragistrtion",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-21",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-mpppy",
+   "ms-msc",
+   "pmuy",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddklspa",
+   "ms-nssfp",
+   "ms-gcrsp-p2"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding Registration under Kisan Pension Yojna?",
+  "kcc_state": "HIMACHAL PRADESH",
+  "created": "2019-08-25",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Himachal Pradesh",
+  "pool": [
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "pm-kusum",
+   "ms-mkusy",
+   "ms-ae",
+   "ms-bsrfssugc",
+   "ms-damcyobcs",
+   "ms-mmpy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding Subsidy of agriculture equipment ?",
+  "kcc_state": "HIMACHAL PRADESH",
+  "created": "2023-09-07",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Himachal Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-mkusy",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-acandabc",
+   "ms-ae",
+   "ms-sclcss",
+   "ms-dsctawa"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about of pm kisan samman nidhi yojna ....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-07",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmgkay",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TELL ME ABOUT BENIFITS OF KISAN CREDIT CARD LOAN ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2020-01-23",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "kcc",
+   "pm-kisan",
+   "ms-bsyrj",
+   "ms-ky-smsp",
+   "ms-mmvyjsy",
+   "ms-hksadmmyghkdms",
+   "ms-igsccy",
+   "ms-els-nmdfc",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about kisan credit card",
+  "kcc_state": "GUJARAT",
+  "created": "2019-11-26",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "kcc",
+   "ms-spfasae",
+   "ms-tpahkcc",
+   "ms-fafiskc",
+   "ms-ksyg",
+   "ms-tpfkcc",
+   "ms-mmksy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about kisan samman nidhi scheme?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "ms-efap",
+   "ms-ky-smsp",
+   "ms-as-sep",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181",
+   "ms-kccsf-cmfps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT GOVERNMENT SCHEME OF CROP INSURANCE ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-11-28",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pmfby",
+   "ms-nai",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "pm-kisan",
+   "ms-pocra",
+   "kcc",
+   "ms-whl-181",
+   "pmjay"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Pradhan mantri kisan samman nidhi yojna ka paisa nahi aaya hai ......?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2021-01-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-kdky",
+   "pm-kisan-maandhan",
+   "pmgkay",
+   "ms-jpsky",
+   "ms-pm-vikas",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information for claim of fasal beema..?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-26",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmfby",
+   "ms-jpsky",
+   "ms-kdky",
+   "ms-nai",
+   "ms-lhadc",
+   "ms-gpaiscw",
+   "ms-rtif",
+   "ms-whl-181",
+   "ms-mdiis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about Pradhan Mantri Kisan Samman Nidhi Yojana?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2023-02-09",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Chhattisgarh",
+  "pool": [
+   "pm-kisan",
+   "ms-ksych",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about of Kisan Credit Card Loan",
+  "kcc_state": "NA",
+  "created": "2022-04-25",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": null,
+  "pool": [
+   "kcc",
+   "ms-ky-smsp",
+   "ms-kccp",
+   "pm-kisan",
+   "ms-kccsf-cmfps",
+   "ms-tpahkcc",
+   "ms-tpfkcc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ask about PM Kisan scheme information",
+  "kcc_state": "GUJARAT",
+  "created": "2023-02-10",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-mksy",
+   "ms-spfasae",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information regarding to Pradhan Mantri Fasal bima yojana ?",
+  "kcc_state": "HARYANA",
+  "created": "2021-01-01",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Haryana",
+  "pool": [
+   "pmfby",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pmgkay",
+   "ms-eom",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmvky"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking about Pradhan Mantri Kisan Samman Nidhi (PM-KISAN) information",
+  "kcc_state": "TAMILNADU",
+  "created": "2022-04-27",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Tamil Nadu",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmfby",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-pm-daksh"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer asked information about Prime Minister Kisan Samman Yojana?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2021-01-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "ms-namo-shetkari-mahasanman-nidhi-yojana",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-pmssrpf",
+   "ms-pmfdr",
+   "ms-whl-181"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Pradhan Mantri Kisan Samman Nidhi Yojana Related Query.",
+  "kcc_state": "BIHAR",
+  "created": "2023-09-04",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmgkay",
+   "ms-pmmkssy-1b",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PM KISAN SAMAN NIDHI YOJANA RELATED QUERY",
+  "kcc_state": "BIHAR",
+  "created": "2021-01-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmay-g",
+   "ms-pmmkssy-1b",
+   "pmmvy",
+   "pmgkay"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PM Kisan related query",
+  "kcc_state": "KERALA",
+  "created": "2021-01-01",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Kerala",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmfby",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-shreyas"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding to the PM kisan samman nidhi yojana ?",
+  "kcc_state": "HARYANA",
+  "created": "2023-11-20",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Haryana",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmfby",
+   "ms-pmmkssy-1b",
+   "ms-ae",
+   "ms-mkyh"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "solar pump yojna ke bare me jankari lena hai ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-24",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "pmuy",
+   "ms-msc",
+   "ms-jpsky",
+   "ms-ecms",
+   "ms-nssfp",
+   "ms-gcrsp-p2"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Fasal Bima related problem",
+  "kcc_state": "BIHAR",
+  "created": "2021-01-26",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pmfby",
+   "ms-brfsy",
+   "ms-bmky",
+   "ms-mbyb",
+   "ms-pby",
+   "ms-bydbta",
+   "ms-vpby",
+   "ms-sitare-ag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Pm kisan nidhi yojna information",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmfby",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-shreyas"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Is not my name in Pm Kisan Samman Nidhi Yojana?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pmgkay",
+   "pm-kusum",
+   "ms-pmmkssy-1b",
+   "pmjdy",
+   "pmay-u"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about Kisan Credit Card?n",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-15",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "kcc",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "ms-kdky",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-pmmkssy-1b",
+   "ms-mcip",
+   "ms-kvps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about the complaint related to the Pm kisan samman nihdi",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-18",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-kdky",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-pmmkssy-1b",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information for farmer registration in pradhan mantri samman nidhi yojna….?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "pmfby",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmjvk",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about problem of not getting the benefit of Kisan Samman Nidhi Scheme",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-27",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-kdky",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-kvps",
+   "ms-ismole"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "QUERY REGARDING PMFBY",
+  "kcc_state": "ASSAM",
+  "created": "2023-09-07",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Assam",
+  "pool": [
+   "pmfby",
+   "pmmvy",
+   "pmjjby",
+   "pm-kisan-maandhan",
+   "pmgkay",
+   "ms-ae",
+   "ms-apchtfplahe",
+   "ms-niti-i",
+   "ms-spnua",
+   "ms-sipgrs-mospi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT PRADHANMANTRI CROP INSURANCE SCHEME ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2016-07-15",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pmfby",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-ky-smsp",
+   "ms-nai",
+   "kcc",
+   "ms-ksis",
+   "ms-nhis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TELL ME SUBCIDICE ON DRIP",
+  "kcc_state": "RAJASTHAN",
+  "created": "2018-04-18",
+  "rel": [
+   "ms-pmksypdmc",
+   "ms-fsr",
+   "ms-mss",
+   "ms-dsr"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-dsr",
+   "adip",
+   "ms-sasscdc",
+   "ms-sdvay",
+   "ms-faafbdmmresf",
+   "ms-hksadmmyghkdms",
+   "ms-cdpnerwa",
+   "ms-pgspcscstc",
+   "ms-isfepqiisaradocscildie"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer need information regarding agriculture crop insurance?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2016-07-10",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-wbcism",
+   "ms-efap",
+   "pmfby",
+   "ms-sfppcchc",
+   "ms-nai",
+   "ms-mpfvcdes",
+   "ms-as-sep"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know about Kisan Credit Card under PM KISAN SAMMAN NIDHI YOJNA ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-27",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "kcc",
+   "pm-kisan",
+   "ms-kccp",
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "ms-kccsf-cmfps",
+   "pm-kisan-maandhan"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked for query about Pradhan Mantri Kisan Samman Nidhi scheme ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2022-04-23",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-namo-shetkari-mahasanman-nidhi-yojana",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-pmuy2",
+   "ms-pmmkssy-1b",
+   "ms-pmrbp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer asked about Crop insurance?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2016-07-15",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pmfby",
+   "ms-nai",
+   "ms-ky-smsp",
+   "kcc",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "pm-kusum",
+   "ms-cpis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding subsidies on agriculture implement (Farm Machinery)?",
+  "kcc_state": "HARYANA",
+  "created": "2022-04-26",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Haryana",
+  "pool": [
+   "ms-smam",
+   "ms-aapd",
+   "ms-ky-smsp",
+   "ms-seh-tmdummapuy",
+   "ms-speoepsgugmmapuy",
+   "ms-pmksypdmc",
+   "ms-ae",
+   "ms-isac",
+   "ms-nmnf"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked about PM Kisan Pension Yojana",
+  "kcc_state": "KARNATAKA",
+  "created": "2019-08-14",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Karnataka",
+  "pool": [
+   "pm-kisan-maandhan",
+   "pm-kisan",
+   "pm-kusum",
+   "pmjjby",
+   "pm-sym",
+   "pmvvy",
+   "ms-pmmkssy-1b",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information abaout pm kisan samman nidhi.?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-09-13",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-mpppy",
+   "ms-pmmkssy-1b",
+   "ms-ssa-ssae",
+   "ms-ssa-ssag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT GOVERNMENT SCHEME OF PRADHAN MANTRI KISAN SAMMAN NIDHI YOJANA .",
+  "kcc_state": "WEST BENGAL",
+  "created": "2023-09-13",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "West Bengal",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-fssm",
+   "ms-pmuy2",
+   "ms-pmgsy",
+   "ms-pmagy",
+   "ms-pmvky"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to know about Pradhan Mantri Fasal Bima Yojana?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-10-08",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pmfby",
+   "ms-mkmy",
+   "ms-wbcism",
+   "pm-kisan",
+   "ms-sp",
+   "ms-pmuy2",
+   "ms-myuy",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to know information about Agriculture equipment subsidy?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-02-24",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-efap",
+   "ms-sfppcchc",
+   "ms-ssvy",
+   "ms-ivdp",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-sr"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding the Pradhan mantri kisan samman nidhi yojana ?",
+  "kcc_state": "PUNJAB",
+  "created": "2023-11-22",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Punjab",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-nfbsp",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "CROP LOAN INFORMATION?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2015-02-25",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "kcc",
+   "pmfby",
+   "ms-ky-smsp",
+   "ms-pocra",
+   "ms-nai",
+   "ms-tls",
+   "ms-pmksypdmc",
+   "ms-whl-181"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Provide information about related to PM Samman Nidhi Yojana.?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-14",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pmmvy",
+   "pmgkay",
+   "pmjjby",
+   "ms-jpsky",
+   "pmvvy",
+   "ms-whl-181",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about kisan credit card?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-23",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "kcc",
+   "ms-kccp",
+   "ms-kccsf-cmfps",
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-ismole"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "I WANT TO PM KISAN SAMMAN NIDHI REGISTRATION I BELONG TO MP STATE ?",
+  "kcc_state": "HARYANA",
+  "created": "2019-02-24",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Haryana",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-mkyh",
+   "mudra",
+   "ms-pmmkssy-1b",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about govt. Schemes for subsidy based seed availability ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2020-07-12",
+  "rel": [
+   "ms-ky-smsp"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-sp",
+   "ms-ivdp",
+   "ms-ssvy",
+   "ms-as-spp",
+   "ms-as-sep",
+   "ms-whl-181",
+   "ms-efap",
+   "ms-ismole"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PM KISAN SCHEME INFORMATION",
+  "kcc_state": "TELANGANA",
+  "created": "2021-01-03",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Telangana",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmfby",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-shreyas"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding PM kisan samman nidhi yojna and forms?",
+  "kcc_state": "PUNJAB",
+  "created": "2019-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Punjab",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-mmsby",
+   "ms-ae",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PM KISAN SAMMAN NIDHI YOJNA RELATED QUERY",
+  "kcc_state": "BIHAR",
+  "created": "2023-09-04",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmgkay",
+   "ms-pmmkssy-1b",
+   "ms-ssa-ssae",
+   "ms-ssa-ssag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Pradhan Mantri Kisan Samman Nidhi Yojna information ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kusum",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON SPRINKLER SYSTEM /",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-02-14",
+  "rel": [
+   "ms-pmksypdmc",
+   "ms-fsr",
+   "ms-mss",
+   "ms-dsr"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-fsr",
+   "ms-mss",
+   "ms-jh",
+   "ms-spk",
+   "ms-dsr",
+   "ms-cdpnerwa",
+   "ms-dsctawa",
+   "ms-isfepqiisaradocscildie"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about Pradhan Mantri Fasal Bima Yojna",
+  "kcc_state": "GUJARAT",
+  "created": "2020-07-24",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "pmfby",
+   "ms-sefavc",
+   "ms-mksy",
+   "ms-mds",
+   "ms-spfasae",
+   "ms-pmmsysfrguj",
+   "ms-pmuy2",
+   "ms-pmrbp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to know information about how to uses yojana PM Kisan Samman Nidhi ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-03",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "ms-mmksy-mp",
+   "pm-kusum",
+   "pm-kisan-maandhan",
+   "mudra",
+   "ms-wos-c"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "* PM-Kisan Samman Nidhi Yojna(Re-Consider Form)",
+  "kcc_state": "BIHAR",
+  "created": "2020-01-20",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-majeajcay",
+   "ms-pmmkssy-1b",
+   "ms-sby",
+   "ms-pmstgc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY ON SPRINKLER SYSTEM ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2019-02-22",
+  "rel": [
+   "ms-pmksypdmc",
+   "ms-fsr",
+   "ms-mss",
+   "ms-dsr"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-fsr",
+   "ms-mss",
+   "ms-jh",
+   "ms-dsr",
+   "ms-spk",
+   "ms-hksadmmyghkdms",
+   "ms-cdpnerwa",
+   "ms-dsctawa"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Drip Irrigation subsidies",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2015-05-21",
+  "rel": [
+   "ms-pmksypdmc",
+   "ms-fsr",
+   "ms-mss",
+   "ms-dsr"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-pmksypdmc",
+   "ms-chief-minister-sustainable-agriculture-irrigation-scheme",
+   "ms-cdpnerwa",
+   "ms-lcildie",
+   "ms-kvdgssy",
+   "ms-isfepqiisaradocscildie",
+   "ms-pocra"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PM KISAN YOJNA",
+  "kcc_state": "BIHAR",
+  "created": "2019-05-16",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-mvyb",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-mmbpybb"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Tell Me How to get a Kisan Credit Card ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2021-01-25",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "kcc",
+   "ms-kky",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-bsyrj",
+   "ms-igsccy",
+   "ms-hksadmmyghkdms",
+   "ms-pmmkssy-1b",
+   "mgnrega"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "asked about crop loss claiming",
+  "kcc_state": "KARNATAKA",
+  "created": "2022-04-27",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Karnataka",
+  "pool": [
+   "pmfby",
+   "ms-nai",
+   "ms-ky-smsp",
+   "ms-kapy",
+   "ms-isfsr",
+   "ms-whl-181",
+   "ms-kkjby",
+   "ms-pmksypdmc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PM KISAN CREDIT CARD",
+  "kcc_state": "ANDHRA PRADESH",
+  "created": "2020-07-31",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Andhra Pradesh",
+  "pool": [
+   "kcc",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-pmmkssy-1b",
+   "pmegp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Kalia scheme ststus",
+  "kcc_state": "ODISHA",
+  "created": "2023-09-13",
+  "rel": [
+   "ms-kalia"
+  ],
+  "rule": true,
+  "state": "Odisha",
+  "pool": [
+   "ms-kalia",
+   "ms-kalias",
+   "ms-kvny",
+   "pmgkay",
+   "ms-sasscdc",
+   "ms-tfrs",
+   "ms-bgcrs",
+   "ms-cvy-citus"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "pm kisan samman nidhi toll free number",
+  "kcc_state": "RAJASTHAN",
+  "created": "2020-01-05",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-cmsmfops",
+   "ms-whl-181",
+   "ms-pmmkssy-1b",
+   "pmkvy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants information regarding Pradhan Mantri Kisan Samman Nidhi Yojna?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2022-10-11",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Chhattisgarh",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-ksych",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about of Kisan Samman Nidhi Yojana ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-10",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-ssa-ssva"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "information about PM KISAN SAMMAN NIDHI",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-23",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmfby",
+   "ms-whl-181",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "FARMER ASKED ASKING ABOUT PRADHANMANTRI CROP INSURANCE SCHEME TOLL FREE NUMBER FOR AURANGABAD DISTRICT?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-05-17",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-bhausaheb-fundkar-horticulture-plantataion-scheme",
+   "pmfby",
+   "ms-pocra",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-nai",
+   "kcc",
+   "ms-drpdhma"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about solar pump price",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-11-30",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-msc",
+   "ms-isfepqiisaradocscildie",
+   "ms-mpppy",
+   "ms-whl-181",
+   "pmvvy",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT KISAN CREDIT CARD AND WHICH TYPES OF DOCUMENT NEED FOR KISAN CREDIT CARD.",
+  "kcc_state": "WEST BENGAL",
+  "created": "2019-11-30",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "West Bengal",
+  "pool": [
+   "kcc",
+   "ms-kbs",
+   "ms-ky-smsp",
+   "ms-fssm",
+   "ms-isec",
+   "ms-wbsccs",
+   "ms-pmmkssy-1b",
+   "ms-onorc",
+   "ms-kvps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Give information about Pradhan Mantri Kisan Samman Nidhi Yojana ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2021-01-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kusum",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "tell me about subsidy on solar pump?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2019-05-11",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-jh",
+   "ms-spk",
+   "ms-fsr",
+   "ms-hksadmmyghkdms",
+   "ms-msc",
+   "ms-gcrsp-p2"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Please give me information about Pradhan Mantri Kisan Samman Nidhi scheme..?",
+  "kcc_state": "BIHAR",
+  "created": "2020-07-24",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-mmscvy",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b",
+   "ms-pmagy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked about Pradhan Mantri samman nidhi yojana",
+  "kcc_state": "KARNATAKA",
+  "created": "2022-04-27",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Karnataka",
+  "pool": [
+   "pm-kisan",
+   "pmmvy",
+   "pmgkay",
+   "ms-rpsy",
+   "pmay-g",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmvky"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer asked about Kisan Credit card ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2022-04-23",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "kcc",
+   "ms-ky-smsp",
+   "ms-pocra",
+   "pmfby",
+   "ms-bhausaheb-fundkar-horticulture-plantataion-scheme",
+   "ms-pmmkssy-1b",
+   "pm-kisan-maandhan",
+   "pm-kusum"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKED ABOUT CROP INSURANCE FBY SCHEME",
+  "kcc_state": "KARNATAKA",
+  "created": "2019-11-30",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Karnataka",
+  "pool": [
+   "pmfby",
+   "ms-nai",
+   "ms-ky-smsp",
+   "kcc",
+   "ms-acandabc",
+   "ms-ksis",
+   "ms-nhis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about PM kisan registration is pending for approval at District level ?...",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-09-13",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-pkvy",
+   "ms-kdky",
+   "pmvvy",
+   "jan-aushadhi",
+   "pm-kisan-maandhan",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking for kisan credit card",
+  "kcc_state": "WEST BENGAL",
+  "created": "2015-02-26",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "West Bengal",
+  "pool": [
+   "kcc",
+   "ms-chc",
+   "ms-ky-smsp",
+   "ms-kbs",
+   "ms-ota-sfi",
+   "ms-wbsccs",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "pm-kisan"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT PMKSNY ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2022-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pmmvy",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pmgkay",
+   "ms-namo-shetkari-mahasanman-nidhi-yojana",
+   "ms-ptstgk",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer query Kisan Credit Card Loan Scheme",
+  "kcc_state": "RAJASTHAN",
+  "created": "2022-04-23",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Rajasthan",
+  "pool": [
+   "kcc",
+   "ms-bsyrj",
+   "ms-kky",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "ms-igsccy",
+   "ms-els-nmdfc",
+   "ms-tls-nmdfc",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information related to Prime Minister Kisan Samman Nidhi ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-11",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "ms-kdky",
+   "pm-kusum",
+   "ms-pmssrpf",
+   "ms-pmfdr",
+   "ms-pmecrg",
+   "ms-tpmaepa"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked about Kisan credit card",
+  "kcc_state": "KARNATAKA",
+  "created": "2022-04-23",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Karnataka",
+  "pool": [
+   "kcc",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "ms-scds",
+   "ms-kapy",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-tls-nmdfc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about Subsidy on Agriculture machinery ?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2020-01-20",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Chhattisgarh",
+  "pool": [
+   "ms-smam",
+   "ms-gkdkbdtmfkpy",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-ksych",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-sclcss"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Give information about the problem related to seed subsidy scheme application...?",
+  "kcc_state": "BIHAR",
+  "created": "2023-11-13",
+  "rel": [
+   "ms-ky-smsp"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "ms-ky-smsp",
+   "ms-bmky",
+   "ms-mbyb",
+   "ms-cmbky",
+   "ms-fvy",
+   "ms-whl-181",
+   "ms-sisfs-fs",
+   "ms-mcip",
+   "ms-a2ks",
+   "ms-tecis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Pradhan Mantri Kisan Samman Nidhi Yojna; Money not getting",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-24",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pmgkay",
+   "ms-ky-smsp",
+   "ms-mnny",
+   "ms-mmbpybb",
+   "ms-pmuy2",
+   "ms-pmgsy",
+   "ms-pmrbp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about solar pump prize ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-05",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-mpppy",
+   "pmuy",
+   "ms-msc",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-sdaocsg",
+   "ms-rgpswobh"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked about PM Kisan Samman Nidhi scheme",
+  "kcc_state": "KERALA",
+  "created": "2023-05-17",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Kerala",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmfby",
+   "jan-aushadhi",
+   "pmvvy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "QUERY ABOUTJharkhand Krishi Rin mafi Yojana",
+  "kcc_state": "JHARKAND",
+  "created": "2022-10-08",
+  "rel": [
+   "ms-jkrmy"
+  ],
+  "rule": true,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-jkrmy",
+   "ms-jrfry",
+   "jh-maiyan-samman",
+   "ms-mmpyj",
+   "ms-jimwgs",
+   "ms-pkvy",
+   "ms-pmksypdmc",
+   "ms-rkvp",
+   "ms-icare"
+  ],
+  "status": "answerable",
+  "fixed": "loan-waiver question, not a credit-card question"
+ },
+ {
+  "q": "Information regarding to pm kisan samman nidhi yojna scheme ?",
+  "kcc_state": "BIHAR",
+  "created": "2022-10-08",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmgkay",
+   "ms-ae",
+   "ms-pmmkssy-1b",
+   "ms-ssa-ssva"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about 6000 rupees credit progress under Pradhanmantri Kisaan Samman Nidhi Yojana .........?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-24",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-jpsky",
+   "kcc",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-sssps",
+   "ms-mcip",
+   "ms-ssa-ssag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about agriculture scheme mp online site( tractor plough) ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-02-09",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-stpmtdh",
+   "ms-wbcism",
+   "ms-mkmy",
+   "ms-sp",
+   "ms-rfcp",
+   "ms-ismole",
+   "ms-pks",
+   "ms-isepfo",
+   "ms-whl-181",
+   "ms-efap"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding complaint related to generating token under Pradhan Mantri Kusum Yojana?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-09-13",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "ms-jpsky",
+   "pm-kisan",
+   "ms-kdky",
+   "pmuy",
+   "ms-pmuy2",
+   "ms-pmvky",
+   "ms-pmagy",
+   "ms-pmgsy",
+   "ms-pmksypdmc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked query related to PM KISAN Scheme",
+  "kcc_state": "KERALA",
+  "created": "2023-11-25",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Kerala",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-pmksypdmc",
+   "ms-pmmkssy-1b",
+   "ms-kvps",
+   "ms-pm-janman"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "asked about general information about KCC",
+  "kcc_state": "GUJARAT",
+  "created": "2022-10-07",
+  "rel": [
+   "kcc"
+  ],
+  "rule": true,
+  "state": "Gujarat",
+  "pool": [
+   "kcc",
+   "ms-ksygsw",
+   "ms-whl-181",
+   "ms-kkyaabmg",
+   "ms-visvasi",
+   "ms-ispgrsdgtr",
+   "ms-mcip",
+   "ms-km",
+   "ignwps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about how to get the subsidy on agricultural machinery?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-09-14",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-msgsy",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-kdky",
+   "ms-ae",
+   "ms-whl-181",
+   "ms-sclcss",
+   "ms-mcip"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about prime minister Fasal bima yojna....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-24",
+  "rel": [
+   "pmfby",
+   "ms-nai",
+   "ms-wbcism"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmfby",
+   "ms-jpsky",
+   "pmgkay",
+   "pmjjby",
+   "pm-kisan",
+   "ms-pmssrpf",
+   "ms-pmfdr",
+   "ms-whl-181",
+   "ms-pmafy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asked about the PM KISAN SAMMAN NIDHI Scheme.",
+  "kcc_state": "KERALA",
+  "created": "2023-11-20",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Kerala",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pmgkay",
+   "jan-aushadhi",
+   "pmvvy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "EDIT Pradhan Mantri KIsan SAmman Nidhi Yojna",
+  "kcc_state": "BIHAR",
+  "created": "2019-05-01",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-majeajcay",
+   "pmgkay",
+   "ms-mgawb",
+   "ms-mmbpybb",
+   "ms-pmuy2",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT SUBSIDY ON AGRICULTURAL EQUIPMENTS ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2021-01-26",
+  "rel": [
+   "ms-smam",
+   "ms-ky",
+   "ms-afphfe",
+   "ms-afmtptfm",
+   "ms-agr50s-apt"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-smam",
+   "ms-ky-smsp",
+   "ms-pmtaispttshgosc",
+   "ms-chief-minister-sustainable-agriculture-irrigation-scheme",
+   "ms-gsgos",
+   "ms-ptstgk",
+   "ms-ae",
+   "ms-lcildie",
+   "ms-lcildrh"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "kisan maan dhan yojna registration information",
+  "kcc_state": "UTTARAKHAND",
+  "created": "2019-08-24",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": true,
+  "state": "Uttarakhand",
+  "pool": [
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "ms-dduskky",
+   "pm-kusum",
+   "ms-rapf",
+   "ms-kvps",
+   "ms-asfm",
+   "pmjdy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "My application of Pradhan Mantri Kisan Samman Nidhi has been rejected from the panchayat level.What I do.?",
+  "kcc_state": "BIHAR",
+  "created": "2020-01-19",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-mmvsksy",
+   "ms-kiay",
+   "ms-pmuy2",
+   "ms-pmksypdmc",
+   "ms-pmrbp",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Beej godam inchargene ful rait pr beej de rhe hai rasid nhi de rhe hai",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-31",
+  "rel": [
+   "ms-ky-smsp"
+  ],
+  "rule": true,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "ms-ky-smsp",
+   "ms-mpppy",
+   "pmgkay",
+   "ms-rad",
+   "ms-seed-ee",
+   "pm-yasasvi",
+   "ms-r-cf",
+   "ms-nfsmcss",
+   "ms-faaca"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking about PM kisan samman nidhi yojana scheme -New registration",
+  "kcc_state": "TAMILNADU",
+  "created": "2021-01-01",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Tamil Nadu",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pm-kisan-maandhan",
+   "ms-ft",
+   "pmvvy",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Prime Minister Kisan Samman Nidhi Yojana",
+  "kcc_state": "BIHAR",
+  "created": "2020-01-05",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "ms-mnny",
+   "pm-kusum",
+   "ms-pmssrpf",
+   "ms-pmfdr",
+   "ms-pmafy",
+   "ms-tpmaepa"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "asked for Pm kisan sanman Yojana issue?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2020-01-19",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Maharashtra",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-namo-shetkari-mahasanman-nidhi-yojana",
+   "ms-pmmkssy-1b",
+   "ms-mkym"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer want to know information about PM kisan samman nidhi scheme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-09-12",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kisan",
+   "ms-mkmy",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pmfby",
+   "pm-kusum",
+   "mudra",
+   "ms-ismole"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "pm kisan samman nidhi yojna related problem",
+  "kcc_state": "BIHAR",
+  "created": "2019-11-27",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": true,
+  "state": "Bihar",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pmgkay",
+   "ms-pmmkssy-1b",
+   "ms-ssa-ssae",
+   "ms-ssa-ssag"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ABOUT GOVT SCHEME",
+  "kcc_state": "BIHAR",
+  "created": "2019-05-02",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-oah",
+   "ms-sgiavoowsc",
+   "pmgkay",
+   "ms-mmscvy",
+   "ms-mgawb",
+   "ms-whl-181",
+   "pm-kusum",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information regarding subsidy for greenhouses renovation Mukhya Mantri Greenhouse Renovation Scheme (MMGRS) ?",
+  "kcc_state": "HIMACHAL PRADESH",
+  "created": "2023-02-09",
+  "rel": [],
+  "rule": false,
+  "state": "Himachal Pradesh",
+  "pool": [
+   "ms-mkusy",
+   "ms-ky-smsp",
+   "pmay-g",
+   "ms-midh",
+   "pmegp",
+   "ms-mmgy",
+   "ms-mmgsy",
+   "ms-himcare",
+   "ms-mmsagy",
+   "ms-sdaccb"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "gane ki growth ka liye",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2018-04-17",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-pm-vikas",
+   "ms-jiyo-parsi",
+   "ms-mpppy",
+   "ms-gvyoj",
+   "pmmsy",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddklspa",
+   "ms-visvasi",
+   "ms-sbm-g-ii"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer want to know information about registration of market information?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2016-07-10",
+  "rel": [
+   "ms-rfcp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-rfcp",
+   "ms-pfgfsp",
+   "ms-ami",
+   "ms-mmksy-mp",
+   "ms-whl-181",
+   "ms-sprs",
+   "ms-mcip",
+   "ms-ismole"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "About kissan registration",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-25",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-ky-smsp",
+   "ms-mksybs",
+   "kcc",
+   "ms-isec",
+   "pm-kusum",
+   "ms-sprs",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer want to know information about govt scheme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-05-16",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-sp",
+   "ms-as-sep",
+   "ms-bkgs",
+   "ms-wbcism",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181",
+   "ms-rf"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Query related to Coperative department",
+  "kcc_state": "BIHAR",
+  "created": "2023-02-10",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-isac",
+   "ms-sasscdc",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-srcs",
+   "ms-icwf",
+   "ms-is-dea",
+   "ms-jrfbio",
+   "ms-lbssk-suy",
+   "ms-nhis",
+   "ms-cvyb"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "KISAN REGISTRATION ERROR",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-24",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "pm-kisan",
+   "ms-ky-smsp",
+   "kcc",
+   "ms-mbykvy",
+   "ms-kvps",
+   "pm-kisan-maandhan",
+   "ms-sprs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "query about adding in any scheme",
+  "kcc_state": "BIHAR",
+  "created": "2022-09-28",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-sasscdc",
+   "ms-srcs",
+   "ms-lws-h",
+   "ms-oah",
+   "ms-jssk",
+   "ms-ispgrsdgtr",
+   "ms-tloiis",
+   "jsy",
+   "ms-whl-181",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Regarding Varieties of mustard ?",
+  "kcc_state": "JAMMU AND KASHMIR",
+  "created": "2023-11-14",
+  "rel": [],
+  "rule": false,
+  "state": "Jammu and Kashmir",
+  "pool": [
+   "ms-ky-smsp",
+   "ms-poesoisincoltha",
+   "ms-poesoisincong",
+   "ms-hsfepqiisaradocscrnpkaos",
+   "ms-isepqisrdceoplccn",
+   "ms-ae",
+   "ms-dsctar",
+   "ms-midh",
+   "ms-niti-i",
+   "ms-spnua"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "MAO NUMBER Vizianagaram Komarada 9490624057",
+  "kcc_state": "ANDHRA PRADESH",
+  "created": "2019-11-24",
+  "rel": [],
+  "rule": false,
+  "state": "Andhra Pradesh",
+  "pool": [
+   "ms-ioap-u",
+   "ms-ioap",
+   "ms-iwp-u",
+   "ms-idp-andhra",
+   "ms-iwp-andhra",
+   "ms-itsp",
+   "ms-naepwdnaieepwdsbakkbvksmsrutz",
+   "ms-sasjfopfc",
+   "ms-pm-usp-sssjkl",
+   "eshram"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "about mann dhan yojana",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-25",
+  "rel": [
+   "pm-kisan-maandhan",
+   "pm-sym"
+  ],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-majeajcay",
+   "ms-mgawb",
+   "pmmvy",
+   "ms-mnssby",
+   "ms-sjy",
+   "pmjdy",
+   "ms-sr",
+   "jsy",
+   "pmvvy",
+   "ms-bdy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding crop failure",
+  "kcc_state": "HARYANA",
+  "created": "2022-04-23",
+  "rel": [
+   "pmfby"
+  ],
+  "rule": false,
+  "state": "Haryana",
+  "pool": [
+   "pmfby",
+   "ms-icare",
+   "ms-aapd",
+   "ms-ky-smsp",
+   "ms-ae",
+   "ms-rad",
+   "ms-soipfsci",
+   "ms-affdf-serious-disease-treatment"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Both Pension Scheme and Labor Scheme can apply.",
+  "kcc_state": "JHARKAND",
+  "created": "2020-01-20",
+  "rel": [
+   "pm-sym",
+   "ms-spy"
+  ],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-lws-h",
+   "ms-eps",
+   "pm-sym",
+   "ms-sasy",
+   "ms-spy",
+   "ms-ami",
+   "ms-nswf",
+   "ms-rmas",
+   "ms-tnfcr",
+   "ms-els"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "about n.g.o ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-31",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-avowwobc",
+   "ms-sgiavoowsc",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-sgiavowwst",
+   "ms-avyay-napsc-hssc",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "former want to known information on government scheme.",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2015-02-15",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-cmhs",
+   "ms-whl-181",
+   "ms-cvsaakbamrsanklsay",
+   "pmgkay",
+   "ms-pssppy",
+   "ms-myuy",
+   "ms-hriday",
+   "ms-bhmnsp",
+   "mudra",
+   "ms-wise-scope-fellowship"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ask about i khedut government scheme information",
+  "kcc_state": "GUJARAT",
+  "created": "2023-02-10",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-ksygsw",
+   "ms-vkvvs-swas",
+   "ms-sestltf",
+   "ms-kyg",
+   "ms-pduayebc",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-km",
+   "ms-apmuphmh",
+   "ms-ismole"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer wants to know information Govt. schemes 2022 ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-04",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-bkgs",
+   "ms-as-sep",
+   "ms-mkmy",
+   "ms-mjsyakm",
+   "ms-ivdp",
+   "ms-whl-181",
+   "ms-aasfsv",
+   "ms-msvymp",
+   "ms-ssvy",
+   "ms-i-mesa-pmu"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Tell me about Whats Up No Of Agriculture Department ,U.P. ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-11-29",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-wpup",
+   "ms-upmbsyg",
+   "ms-kdky",
+   "pm-kisan",
+   "ms-isac",
+   "ms-sr",
+   "ignwps",
+   "igndps",
+   "pm-kusum",
+   "ignoaps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "--Tell me about about of Custom Hiring Center ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2021-01-24",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-nskvmyhvphvbkpy",
+   "ms-ncscscst",
+   "ms-cssrbl",
+   "ms-hksadmmyghkdms",
+   "ms-mwfhjwy",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding to subcidy site ?",
+  "kcc_state": "HARYANA",
+  "created": "2018-04-24",
+  "rel": [],
+  "rule": false,
+  "state": "Haryana",
+  "pool": [
+   "ms-sasscdc",
+   "ms-whl-181",
+   "ms-faotaaonw",
+   "ms-sgiavoowsc",
+   "ms-speoselummapuy",
+   "ms-ae",
+   "ms-bsrfssugc",
+   "ms-fa-hsb",
+   "ms-rtif"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer asked information about small agriculture transport vehicle scheme",
+  "kcc_state": "GUJARAT",
+  "created": "2021-01-26",
+  "rel": [
+   "ms-kpyg"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-afmtptfm",
+   "ms-kpyg",
+   "ms-rtmeas",
+   "ms-spfasae",
+   "ms-afphfe",
+   "ms-km",
+   "ms-tlsgmfdc",
+   "ms-whl-181",
+   "ms-psgbcdc",
+   "ms-tsgtkvn"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "INFORMATION REGARDING FOR THE SOIL TESTING ?",
+  "kcc_state": "PUNJAB",
+  "created": "2015-05-21",
+  "rel": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc"
+  ],
+  "rule": false,
+  "state": "Punjab",
+  "pool": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc",
+   "ms-icare",
+   "ms-pkvy",
+   "ms-ky-smsp",
+   "ms-ae",
+   "ms-e-nam",
+   "ms-tfrs"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Edit Farmer registration Detail related query",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-25",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-ky-smsp",
+   "ms-cmbky",
+   "ms-smam",
+   "ms-cmbkyii",
+   "ms-nmnf",
+   "ms-sprs",
+   "ms-bdy",
+   "eshram",
+   "ms-jrfbio"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer needs information regarding govt. schemes?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-25",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-sp",
+   "ms-mkmy",
+   "ms-ivdp",
+   "ms-stpmtdh",
+   "ms-ae",
+   "ms-whl-181",
+   "ms-i-mesa-pmu",
+   "ms-lbssk-sms"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "SUBSIDY ON KNAPSAK SPRAYER ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2021-01-26",
+  "rel": [
+   "ms-ky"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-fsr",
+   "ms-mss",
+   "ms-dsr",
+   "ms-ky",
+   "ms-nsatsy",
+   "ms-zbnf",
+   "ms-pm",
+   "ms-gws",
+   "ms-sclcss",
+   "ms-faishl"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about ongoing Animal husbandry government scheme information",
+  "kcc_state": "GUJARAT",
+  "created": "2023-02-09",
+  "rel": [
+   "ms-samsc",
+   "ms-pashupalangbcdc",
+   "ms-acfpasc",
+   "ms-pdyg",
+   "ms-acfpast",
+   "ms-essb",
+   "ms-tpahkcc",
+   "ms-epscpl",
+   "ms-iepg"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-samsc",
+   "ms-pashupalangbcdc",
+   "ms-acfpasc",
+   "ms-pdyg",
+   "ms-acfpast",
+   "ms-whl-181",
+   "ms-essb",
+   "ms-tpahkcc",
+   "ms-epscpl",
+   "ms-iepg"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer registration update related query in dbt portal",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-25",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-cmbky",
+   "ms-mbyb",
+   "ms-mbydfvy",
+   "ms-bmky",
+   "ms-cvyb",
+   "ms-npvy",
+   "ms-mbyavyb",
+   "ms-mkvb"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "anudhan karane ke liye jankari chahiye?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2016-07-06",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-sasscdc",
+   "ms-rpsy",
+   "ms-ssyup",
+   "pmgkay",
+   "ms-jpsky",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddklspa",
+   "ms-naepwdnaieepwddksmksspriongo",
+   "ms-naepwdnaieepwdsbakkbvksmsrutz",
+   "pm-kisan"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "FARMER REGISTRATION VILLAGE NAME WRONG",
+  "kcc_state": "BIHAR",
+  "created": "2019-11-30",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-pmsy",
+   "ms-brfsy",
+   "ms-mbyb",
+   "ms-cmbky",
+   "ms-pmajay-ag",
+   "ms-rkvyshfvlstl",
+   "ms-pmaagy",
+   "ms-isec"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer want to know information about complaint for gram registration ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-02-22",
+  "rel": [
+   "ms-rfcp",
+   "ms-pfgfsp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-rfcp",
+   "ms-pfgfsp",
+   "ms-efap",
+   "ms-mkmy",
+   "ms-ivdp",
+   "ms-sprs",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181",
+   "ms-ngppy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "solar pamp ke liye kaha par sampark kare |",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2020-01-19",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "pmsuryaghar",
+   "ms-pm-janman",
+   "ms-gcrsp-p2",
+   "pmuy",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddklspa",
+   "ms-nssfp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "MAUSAM KI JAANKARI CHAHTE HAI",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-whl-181",
+   "ms-dtlfas",
+   "ms-sre-randr",
+   "ms-rad",
+   "ms-jpsky",
+   "ms-visvasi",
+   "ms-lbssk-suy",
+   "ms-visvas",
+   "pm-kisan",
+   "pmfby"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "PASHU HETU CENTER...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2017-01-27",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-mpppy",
+   "ms-srcs",
+   "ms-rhsmas",
+   "ms-kdky",
+   "ms-cssrbl",
+   "ms-qip",
+   "ms-fssdu",
+   "ms-ssscstsssu",
+   "ms-sdatocitt",
+   "ms-siip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "gehu kray hetu registration..?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-02",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-rhsmas",
+   "ms-gbsy",
+   "ms-ssyup",
+   "mgnrega",
+   "ms-jpsky",
+   "ms-sprs",
+   "eshram",
+   "ms-ipr",
+   "jan-aushadhi",
+   "ms-rmas"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Edit Farmer registration Detail",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-24",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-ky-smsp",
+   "ms-cmbky",
+   "ms-cmbkyii",
+   "pmfby",
+   "ms-nmnf",
+   "ms-sprs",
+   "ms-bdy",
+   "eshram",
+   "ms-pkvy"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer wants information regarding Drone machine?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-02-14",
+  "rel": [
+   "ms-stpmtdh",
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-stpmtdh",
+   "ms-kbky",
+   "ms-rfcp",
+   "ms-wbcism",
+   "ms-ae",
+   "ms-aasfsv",
+   "ms-msvymp",
+   "ms-ssvy",
+   "ms-as-spp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "RANGA REDDY DIST KEESARA AGRICUTURE OFFICER NUMBER",
+  "kcc_state": "TELANGANA",
+  "created": "2015-05-21",
+  "rel": [],
+  "rule": false,
+  "state": "Telangana",
+  "pool": [
+   "tg-rythu-bharosa",
+   "ms-rythu-bima",
+   "ms-rad",
+   "ms-rkvyshfshc",
+   "ms-ky-smsp",
+   "ms-itsp",
+   "ms-lbssk-sms",
+   "ms-lbssf-els",
+   "ms-lbssk-suy",
+   "ms-lbssk-spuct"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ABOUT THE FARM MACHENARY",
+  "kcc_state": "TELANGANA",
+  "created": "2019-05-02",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Telangana",
+  "pool": [
+   "ms-smam",
+   "ms-feed-the-seed",
+   "pm-kisan-maandhan",
+   "ms-eebdsrs",
+   "ms-acandabc",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "solar pamp ki jankari chahie?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2016-07-05",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2",
+   "ms-pm-janman",
+   "ms-msc",
+   "ms-nssfp",
+   "ms-visvasi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Kisan registration kise banaye ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-17",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "pm-kisan",
+   "pmfby",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "ms-kvps",
+   "kcc",
+   "ms-sprs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information regarding the problem related to irrigation department..?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-18",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-rdpws",
+   "ms-lcildrh",
+   "ms-lcildie",
+   "pm-kusum",
+   "ms-pmksypdmc",
+   "ms-ae",
+   "ms-pmjvk",
+   "ms-a2ks",
+   "ms-isfepqiisar"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ask for government schem",
+  "kcc_state": "GUJARAT",
+  "created": "2015-02-24",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-sasscdc",
+   "ms-rpsy",
+   "ms-whl-181",
+   "ms-gspsg",
+   "ms-fadedp",
+   "ms-sardardl",
+   "ms-nss-g",
+   "ms-cmhtp-crwtp-smile",
+   "ms-stbpfcsgngpshshtes",
+   "ms-a-gainer"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to know about mukhymantri kisan Kalyan Yojana?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-12-27",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-mmksy-mp",
+   "ms-mkuy",
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "ms-ismole",
+   "ms-akjy",
+   "ms-isepfo",
+   "ms-kccsf-cmfps"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "Farmer asked about subsidy of barbed wire fencing ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-02-10",
+  "rel": [
+   "ms-kkt"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-kkt",
+   "ms-nfbks",
+   "ms-vsbgks",
+   "ms-wit",
+   "ms-bsyrj",
+   "pm-kusum",
+   "ms-dr",
+   "ms-ky",
+   "ms-whl-181"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "diesel subsidy paisa",
+  "kcc_state": "BIHAR",
+  "created": "2020-01-06",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "pmuy",
+   "ms-mgpy",
+   "ms-mmppy",
+   "ms-kjmpampky",
+   "ms-mdscy",
+   "ms-nscs",
+   "pm-kusum",
+   "ms-mssc",
+   "ms-gstecs",
+   "ms-smbdlp"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "information regarding dhaincha ?",
+  "kcc_state": "PUNJAB",
+  "created": "2022-04-18",
+  "rel": [],
+  "rule": false,
+  "state": "Punjab",
+  "pool": [
+   "ddu-gky",
+   "ms-dky",
+   "ms-deisrs",
+   "ms-nfbsp",
+   "ms-whl-181",
+   "ms-ae",
+   "ms-bsrfssugc",
+   "ms-i-mesa-pmu",
+   "ms-i-mesa-sa"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "DISEAL SUBSIDY FOR RABI FASAL",
+  "kcc_state": "BIHAR",
+  "created": "2019-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-brfsy",
+   "ms-mbyb",
+   "ms-bmky",
+   "ms-tmvsy-ajjap",
+   "ms-kjmpampky",
+   "pmfby",
+   "ms-eebdsrs",
+   "ms-sclcss",
+   "ms-smbdlp"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "Information about complaining about fertilizer shop ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-09-12",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-mda-fert",
+   "ms-kdky",
+   "ms-rkvyshfshc",
+   "ms-rkvyshfvlstl",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-mcip",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to known about U.S.S.D. Facility ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2015-05-21",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kusum",
+   "ms-pfgfsp",
+   "ms-ivdp",
+   "ms-sp",
+   "ms-as-sep",
+   "jsy",
+   "mudra",
+   "ms-bhmnsp",
+   "ms-hriday"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME ABOUT SUBSIDY OF SPRAYER ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2020-07-12",
+  "rel": [
+   "ms-ky"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-fsr",
+   "ms-mss",
+   "ms-dsr",
+   "ms-jh",
+   "ms-gh",
+   "ms-hksadmmyghkdms",
+   "ms-zbnf",
+   "ms-whl-181",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about Gernal information",
+  "kcc_state": "GUJARAT",
+  "created": "2017-01-20",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-whl-181",
+   "ms-psgg",
+   "ms-msygskvn",
+   "ms-mny-g",
+   "ms-vaioocfsw",
+   "ms-mcip",
+   "ms-km",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Kisan panjikaran sankhya bata den?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-08-25",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-kvps",
+   "kcc",
+   "ms-pmmkssy-1b"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "loan scheme in paddy",
+  "kcc_state": "ODISHA",
+  "created": "2015-02-27",
+  "rel": [
+   "kcc"
+  ],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "pmmsy",
+   "pm-svanidhi",
+   "ms-mmky-iaftufffp",
+   "ms-kalia",
+   "ms-lbssk-spuct",
+   "ms-lbssf-els",
+   "ms-els-nsfdc",
+   "ms-els",
+   "ms-spdmtfptantner",
+   "ms-nbcfdc-gls"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding kisan melas organized by PAU Ludhiana?",
+  "kcc_state": "PUNJAB",
+  "created": "2023-02-09",
+  "rel": [],
+  "rule": false,
+  "state": "Punjab",
+  "pool": [
+   "ms-pfts",
+   "pm-kusum",
+   "pmfby",
+   "pm-kisan-maandhan",
+   "pm-kisan",
+   "ms-ae",
+   "ms-kvps",
+   "ms-nmnf",
+   "ms-bsrfssugc"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "* Technical problem in any Changes in Farmer Registration",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-24",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-smam",
+   "ms-ky-smsp",
+   "ms-kiay",
+   "ms-ami",
+   "ms-brfsy",
+   "ms-sitare-ag",
+   "ms-a2ks",
+   "ms-is",
+   "ms-atbwt",
+   "ms-ams"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ask for cotton information",
+  "kcc_state": "GUJARAT",
+  "created": "2015-02-28",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-mgpss",
+   "ms-spdicv",
+   "ms-vkvvs-swas",
+   "ms-aeofsg",
+   "ms-ncls",
+   "ms-nfsmcss",
+   "ms-whl-181",
+   "ms-ifpiftrainingkitguj",
+   "ms-rtif"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Jharkhand Rajya fasal Rahat Yojana",
+  "kcc_state": "JHARKAND",
+  "created": "2022-10-07",
+  "rel": [
+   "ms-jrfry"
+  ],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-jrfry",
+   "ms-jsfss",
+   "ms-jkrmy",
+   "ms-mmpyj",
+   "ms-fbfs",
+   "ms-mrbpy",
+   "ms-jrpsbyn2021",
+   "ms-mrnmspy",
+   "pmfby"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about irrigation pump subsidy scheme?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-21",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "pm-kusum",
+   "ms-mkmy",
+   "ms-fess",
+   "ms-sfppcchc",
+   "ms-bty",
+   "ms-ots",
+   "ms-ismole",
+   "ms-akjy",
+   "ms-isfepqiisaradocscildie"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to information about CM help line ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-02-22",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-wbcism",
+   "ms-sp",
+   "ms-stpmtdh",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-efap",
+   "pm-kusum",
+   "ms-mcip",
+   "ms-smbdlp"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asking about govt scheme?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2017-01-24",
+  "rel": [],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-sasscdc",
+   "ms-whl-181",
+   "ms-rpsy",
+   "ms-gaoah",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-ycmvyfvjnts",
+   "ms-ptstgk",
+   "pm-kusum",
+   "ignwps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Ask about wheather information",
+  "kcc_state": "GUJARAT",
+  "created": "2019-05-17",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-whl-181",
+   "ms-cisfnc",
+   "ms-afcgwtb",
+   "ms-vkvvs-swas",
+   "ms-atcista",
+   "ms-mcip",
+   "ms-km",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "DBT RELATED QUERY",
+  "kcc_state": "NA",
+  "created": "2023-02-09",
+  "rel": [],
+  "rule": false,
+  "state": null,
+  "pool": [
+   "ms-dddrs",
+   "ms-dky",
+   "ms-psdp",
+   "ms-srcs",
+   "ms-sasscdc",
+   "ms-hefas-pbaocwwb",
+   "ms-kaabocwwb",
+   "ms-jrfbio",
+   "ms-ra",
+   "ms-stra"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information of Anudan hetu panjikaran krana chahte hai ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2021-12-27",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-rpsy",
+   "pmgkay",
+   "ms-jpsky",
+   "ms-ssyup",
+   "ms-sasscdc",
+   "ms-whl-181",
+   "ms-rtif",
+   "ms-i-mesa-pmu",
+   "ms-ae",
+   "ms-mdiis"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "other state call",
+  "kcc_state": "BIHAR",
+  "created": "2022-04-04",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mgpy",
+   "ms-whl-181",
+   "ms-cmdes",
+   "ms-cmnsy",
+   "ms-sre-randr",
+   "ms-vphdseitptphdc",
+   "ms-vphdseitftphdc",
+   "ms-r-cf",
+   "ms-pmecrg",
+   "ms-vphdseitpdf"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information about farmer registration?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-08-24",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmfby",
+   "ms-ky-smsp",
+   "ms-smam",
+   "ms-smbdlp",
+   "ms-pkvy",
+   "ms-whl-181",
+   "pm-kusum",
+   "ms-mcip",
+   "ms-sprs",
+   "ignwps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ASK ABT SOILTESTING",
+  "kcc_state": "GUJARAT",
+  "created": "2015-02-16",
+  "rel": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc",
+   "ms-aeofsg",
+   "ms-afcgwtb",
+   "ms-dsmpvhfdguj",
+   "pm-kisan",
+   "pmfby",
+   "kcc",
+   "pm-kusum",
+   "pm-kisan-maandhan"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ask about gov. scheme (animal + agriculture + horticulture +organic farming )",
+  "kcc_state": "GUJARAT",
+  "created": "2020-07-15",
+  "rel": [
+   "ms-spafof",
+   "ms-smpacmetf",
+   "ms-sefavc",
+   "ms-aaevcths",
+   "ms-spfasae",
+   "ms-pofusop"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-spafof",
+   "ms-smpacmetf",
+   "ms-sefavc",
+   "ms-aaevcths",
+   "ms-spfasae",
+   "ms-km",
+   "ms-pofusop",
+   "ms-nmsa-pkvy",
+   "ms-isfepqiisaradocofocg"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information About of digging of farm pond by Agriculture Department",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-14",
+  "rel": [
+   "mgnrega",
+   "ms-pmksypdmc"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "pm-kusum",
+   "ms-ae",
+   "ms-cdpnerwa",
+   "ms-lcildie",
+   "mgnrega",
+   "ms-mcip",
+   "ms-whl-181",
+   "ms-pmksypdmc",
+   "ms-sr"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Where are F.P.O groups created?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-pmfmpe",
+   "ms-eebdsrs",
+   "ms-sfurti",
+   "ms-avowwobc",
+   "ms-smbdlp",
+   "ms-midh",
+   "ms-vdcspds",
+   "ms-smam"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "asking about government subsidy details",
+  "kcc_state": "TAMILNADU",
+  "created": "2015-02-14",
+  "rel": [],
+  "rule": false,
+  "state": "Tamil Nadu",
+  "pool": [
+   "ms-whl-181",
+   "ms-dwps",
+   "ms-rpsy",
+   "ms-ddwps",
+   "ms-drs",
+   "ms-ismole",
+   "ms-mcip",
+   "ms-isepfo",
+   "ignwps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Not responding by the farmer",
+  "kcc_state": "BIHAR",
+  "created": "2023-11-13",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-brfsy",
+   "pm-kisan",
+   "pmfby",
+   "ms-ky-smsp",
+   "ms-rad",
+   "ms-smam",
+   "ms-pby",
+   "ms-mnny",
+   "ms-bdy",
+   "ms-smbdlp"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information regarding subsidy on crop residue management implements?",
+  "kcc_state": "PUNJAB",
+  "created": "2022-10-08",
+  "rel": [],
+  "rule": false,
+  "state": "Punjab",
+  "pool": [
+   "ms-icare",
+   "ms-pkvy",
+   "ms-ky-smsp",
+   "ms-rad",
+   "ms-nmnf",
+   "ms-nmeo-op",
+   "ms-nfsmcss",
+   "ms-ae",
+   "ms-pmksypdmc"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "For Govt. Schemes ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2017-01-27",
+  "rel": [],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-sasscdc",
+   "ms-gaoah",
+   "ms-sgiavoowsc",
+   "ms-rpsy",
+   "pmgkay",
+   "ms-tnsfdcis",
+   "ms-mjpjay",
+   "ms-csmsu",
+   "ms-i-mesa-pmu",
+   "ms-spremsd"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME ABOUT LOCUST CONTROL ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2020-07-09",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-vsbgks",
+   "ms-bsyrj",
+   "ms-fp",
+   "ms-icare",
+   "ms-rgkssy",
+   "ms-hksadmmyghkdms",
+   "ms-lhadc",
+   "ms-nacoip",
+   "ms-ipwccb",
+   "ms-whl-181"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Cotton Procurement Details.",
+  "kcc_state": "ODISHA",
+  "created": "2021-01-24",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-mmdas",
+   "ms-ky-smsp",
+   "ms-isfepqiisaradocofics",
+   "ms-jrmbs",
+   "ms-icare",
+   "ms-nfsmcss",
+   "ms-unnatidpiit",
+   "ms-sclcss",
+   "ms-ctms",
+   "ms-sprs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TASKED ABOUT TO SUBSIDY ON GREEN HOUSE/SHEDNET HOUSE ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-02-14",
+  "rel": [
+   "ms-sh",
+   "ms-gh"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-sh",
+   "ms-gh",
+   "ms-ggay",
+   "ms-gbs",
+   "ms-psnjsy",
+   "pmay-u",
+   "ms-irdpp-rihrdu",
+   "pmsuryaghar"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to information of Mukhyamantri Kisan Kalyan Yojana?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-10-23",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "ms-mmksy-mp",
+   "ms-mkuy",
+   "ms-wbcism",
+   "ms-maky",
+   "ms-mbbbmss",
+   "pm-kisan-maandhan",
+   "ms-akjy"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "Blast disease of paddy",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-25",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-brfsy",
+   "pmfby",
+   "ms-mbypvy",
+   "ms-bsakmaid",
+   "ms-mbyb",
+   "ms-dsctar",
+   "ms-cdpnercc",
+   "ms-isfepqiisaradoceoplcrnp",
+   "ms-spdmtfptantner",
+   "ms-affdf-serious-disease-treatment"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information about the Prime Minister's Kisan Award Fund Scheme ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-26",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-mpppy",
+   "ms-kdky",
+   "pm-kusum",
+   "ms-pmafy",
+   "ms-pmssrpf",
+   "ms-pmfdr",
+   "ms-whl-181",
+   "ms-tpmaepa"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "FARMER ASKING ABOUT DAMAGE TO CROP DUE TO NATURAL CALAMITIES?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2022-10-22",
+  "rel": [
+   "pmfby",
+   "ms-nai"
+  ],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "pmfby",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-pocra",
+   "ms-nai",
+   "ms-chief-minister-sustainable-agriculture-irrigation-scheme",
+   "ms-fafnd",
+   "ms-nmnf",
+   "pm-kusum"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Diesel Subsidy related Query?",
+  "kcc_state": "BIHAR",
+  "created": "2022-10-11",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "pmuy",
+   "ms-mdscy",
+   "ms-mgpy",
+   "ms-mnny",
+   "ms-mmppy",
+   "pm-kusum",
+   "ms-pktnampy",
+   "ms-tmvsy-ajjap",
+   "ms-jrfbio",
+   "ms-cdpnerwa"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "FOR CALLING KISAAN CALL CENTER",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-09-14",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "kcc",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "pm-kusum",
+   "ms-vphdseitptphdc",
+   "ms-r-cf",
+   "ms-vphdseitftphdc",
+   "ms-qip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to know information about Mukhyamantri Kisan Kalyan Yojna M.P.?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-24",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "pm-kisan",
+   "ms-ky-smsp",
+   "ms-mmksy-mp",
+   "ms-mkuy",
+   "ms-maky",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-kccsf-cmfps"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "TELL ME MSP OF MUSTARD",
+  "kcc_state": "RAJASTHAN",
+  "created": "2018-04-18",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-ky-smsp",
+   "ms-mjpmsky",
+   "ms-cmsmfops",
+   "ms-rcmrf-mh",
+   "ms-mvspy",
+   "ms-hksadmmyghkdms",
+   "ms-fp",
+   "ms-pgspcscstc",
+   "ms-pmjvm",
+   "ms-qip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to know about crop advisary detail?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2016-07-21",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-ivdp",
+   "ms-kbky",
+   "ms-mpfvcdes",
+   "ms-sfppcchc",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-rfcp",
+   "ms-wbcism",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "information regarding subsidy on organic farming ?",
+  "kcc_state": "HARYANA",
+  "created": "2020-07-31",
+  "rel": [
+   "ms-pkvy",
+   "ms-nmnf"
+  ],
+  "rule": false,
+  "state": "Haryana",
+  "pool": [
+   "ms-pkvy",
+   "ms-ihdpsscf",
+   "ms-nmnf",
+   "ms-mda-fert",
+   "ms-isfepqiisaradocofocg",
+   "ms-isfepqiisaradocofics",
+   "ms-ae",
+   "ms-dfshsfdc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "agriculture related apps",
+  "kcc_state": "BIHAR",
+  "created": "2019-05-10",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-e-nam",
+   "ms-ae",
+   "ms-acandabc",
+   "ms-ami",
+   "ms-mvyb",
+   "ms-icroaip",
+   "ms-isac",
+   "ms-smam"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME ABOUT STARTUP IN AGRICULTURE ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2019-11-26",
+  "rel": [
+   "ms-acandabc"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-bsyrj",
+   "ms-nfbks",
+   "standup-india",
+   "ms-acandabc",
+   "ms-eebdsrs",
+   "ms-hksadmmyghkdms",
+   "ms-sr",
+   "ms-sisfs-fs",
+   "ms-nsa",
+   "ms-tdfs"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer asked ongoing agriculture scheme information",
+  "kcc_state": "GUJARAT",
+  "created": "2020-07-15",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-spfasae",
+   "ms-sefavc",
+   "ms-spafof",
+   "ms-rtmeas",
+   "ms-pfphmva",
+   "ms-agrasp",
+   "ms-spara",
+   "ms-km",
+   "ms-uadtas"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ask about subsidy",
+  "kcc_state": "GUJARAT",
+  "created": "2015-02-16",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-ksygsw",
+   "ms-rpsy",
+   "ms-fadedp",
+   "ms-sestltf",
+   "ms-sasscdc",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "HOW CAN I KNOW ABOUT GOVT SCHEMES ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2015-02-13",
+  "rel": [],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-rpsy",
+   "ms-sasscdc",
+   "ms-mjpjay",
+   "ms-rassnb",
+   "pmgkay",
+   "ms-wos-c",
+   "ms-prism-c2-fwmpkhttptt",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "REGARDING CROP DAMAGE",
+  "kcc_state": "ODISHA",
+  "created": "2015-02-13",
+  "rel": [
+   "pmfby",
+   "ms-nai"
+  ],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "pmfby",
+   "ms-kalia",
+   "ms-nai",
+   "ms-icare",
+   "ms-ky-smsp",
+   "ms-ae",
+   "ms-pmksypdmc",
+   "kcc",
+   "ms-nfsmcss"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "govt.schemes",
+  "kcc_state": "ODISHA",
+  "created": "2015-02-11",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-sgiavoowsc",
+   "pmgkay",
+   "ms-rpsy",
+   "ms-sasscdc",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-tnsfdcis",
+   "ms-csmsu",
+   "ms-whl-181",
+   "ms-i-mesa-pmu",
+   "ms-lbssf-els"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "QUERY OF CHIEF MINISTER DROUGHT RELIEF SCHEME",
+  "kcc_state": "JHARKAND",
+  "created": "2023-05-17",
+  "rel": [
+   "ms-cmdrs"
+  ],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-cmdrs",
+   "pm-kusum",
+   "jh-maiyan-samman",
+   "ms-jrfry",
+   "ms-pmksypdmc",
+   "ms-pdycmfss",
+   "pmfby",
+   "ms-jimwgs",
+   "ms-igndpsj"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY OF BARBED WIRE FANCING ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-02-09",
+  "rel": [
+   "ms-kkt"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-abn",
+   "ms-vsbgks",
+   "ms-wit",
+   "ms-kkt",
+   "ms-apafale",
+   "ms-whl-181",
+   "pm-kusum",
+   "jan-aushadhi",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about E-uparjan registration of wheat crops?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-26",
+  "rel": [
+   "ms-rfcp",
+   "ms-pfgfsp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mmksy-mp",
+   "ms-rfcp",
+   "ms-pfgfsp",
+   "ms-efap",
+   "ms-as-sep",
+   "ms-sprs",
+   "ms-prtwp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "kisan registration karana hai",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-21",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-kvps",
+   "kcc",
+   "ms-sprs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "solar ki jakari dai",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2018-04-17",
+  "rel": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmsuryaghar",
+   "pm-kusum",
+   "ms-gcrsp-p2",
+   "ms-msc",
+   "ms-pm-janman",
+   "ms-nssfp",
+   "ms-visvasi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "oil palm plants in govt. subsidy",
+  "kcc_state": "ANDHRA PRADESH",
+  "created": "2016-07-29",
+  "rel": [
+   "ms-nmeo-op"
+  ],
+  "rule": false,
+  "state": "Andhra Pradesh",
+  "pool": [
+   "ms-nmeo-op",
+   "ms-spdmtfptantner",
+   "ms-cdpnersgn",
+   "ms-isepqisrdceoplccn",
+   "ms-pstsrp",
+   "ms-40shydcs",
+   "ms-cpis",
+   "ms-sby"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about agriculture information?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-09-13",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-kbky",
+   "ms-wbcism",
+   "ms-ivdp",
+   "ms-ae",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer wants to know about complain regarding land problem ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2023-02-10",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-rccdcwrfv",
+   "ms-pfgfsp",
+   "ms-ptoopfc",
+   "ms-stpmtdh",
+   "ms-niti-i",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-aasfsv",
+   "ms-msvymp"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Ask about Mealy Bug control informaiton",
+  "kcc_state": "GUJARAT",
+  "created": "2016-07-13",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-dsmpvsfpppguj",
+   "ms-sfsoisf",
+   "ms-afcmac",
+   "ms-ics",
+   "ms-atmfcvc",
+   "ms-lhadc",
+   "ms-nacoip",
+   "ms-ipwccb",
+   "ms-whl-181",
+   "ignwps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer wants to know information related to wheat procurement registration?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-25",
+  "rel": [
+   "ms-pfgfsp",
+   "ms-rfcp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-pfgfsp",
+   "ms-rfcp",
+   "ms-mmksy-mp",
+   "ms-prtwp",
+   "ms-efap",
+   "ms-as-spp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT CONTROL OF THRIPS IN BITTER GOURD",
+  "kcc_state": "WEST BENGAL",
+  "created": "2022-04-21",
+  "rel": [],
+  "rule": false,
+  "state": "West Bengal",
+  "pool": [
+   "ms-poesoisincong",
+   "ms-icare",
+   "ms-poesoisincoltha",
+   "ms-hsfepqiisaradocscrnpkaos",
+   "ms-ota-sfi",
+   "ms-lhadc",
+   "ms-nacoip",
+   "ms-ipwccb",
+   "ms-ecomark",
+   "jsy"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "MANDI SERVICE",
+  "kcc_state": "BIHAR",
+  "created": "2016-07-29",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "pm-svanidhi",
+   "ms-lbssk-sms",
+   "ms-mvyb",
+   "ms-mgpy",
+   "ms-mdscy",
+   "ms-dfft-scheme",
+   "ms-mmapvcspy",
+   "ms-nssc",
+   "ms-gallantrymedal",
+   "ms-pmfms"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer asked information about chief minister crop storage scheme",
+  "kcc_state": "GUJARAT",
+  "created": "2020-07-31",
+  "rel": [
+   "ms-fsss"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-spfasae",
+   "ms-sefavc",
+   "ms-aeofsg",
+   "ms-fsss",
+   "ms-afaefc",
+   "ms-km",
+   "ms-cmssg",
+   "ms-whl-181",
+   "ms-cwsdi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about horticulture information?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-02-22",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-kbky",
+   "ms-sfppcchc",
+   "ms-ivdp",
+   "ms-stpmtdh",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asked about the government schemes",
+  "kcc_state": "KARNATAKA",
+  "created": "2019-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Karnataka",
+  "pool": [
+   "ms-rpsy",
+   "pmgkay",
+   "ms-whl-181",
+   "ms-sasscdc",
+   "pmuy",
+   "ms-ismole",
+   "ms-mcip",
+   "ms-cmhtp-crwtp-smile",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Ask about ongoing govrnment scheme",
+  "kcc_state": "GUJARAT",
+  "created": "2019-05-05",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-gspsg",
+   "ms-whl-181",
+   "ms-ksygsw",
+   "ms-vaioocfsw",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-fasgbocwwb",
+   "ms-adasgbocwwb",
+   "pm-kusum",
+   "ms-mip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME ABOUT AGRICULTURE SUBSIDY ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2020-01-06",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-bsyrj",
+   "ms-smam",
+   "ms-gh",
+   "ms-jh",
+   "pm-kisan",
+   "ms-hksadmmyghkdms",
+   "ms-sr",
+   "ms-whl-181",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ASKING ABOUT GOVENMENT SCHEMES",
+  "kcc_state": "WEST BENGAL",
+  "created": "2023-11-14",
+  "rel": [],
+  "rule": false,
+  "state": "West Bengal",
+  "pool": [
+   "ms-whl-181",
+   "ms-sasscdc",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-rpsy",
+   "ms-sgiavoowsc",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information about Sub Mission on agricultural mechanization scheme....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-08",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-smam",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-msgsy",
+   "ms-mpppy",
+   "ms-smbdlp",
+   "ms-whl-181",
+   "ms-ami"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "CULTURAL PRACTICES IN HONEYBEE",
+  "kcc_state": "ODISHA",
+  "created": "2015-02-24",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-faaca",
+   "ms-gvyoj",
+   "ms-faconp",
+   "ms-faftcc",
+   "ms-hriday",
+   "ms-facapabgist",
+   "ms-ipiccr",
+   "ms-tnfcr"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "dhan bechna hai ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2021-01-03",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-dtlfas",
+   "ms-jpsky",
+   "ms-rhsmas",
+   "ms-rpsy",
+   "pmgkay",
+   "ms-mvspkdpy",
+   "pmjdy",
+   "ms-pmjvm",
+   "ms-mda-fert",
+   "ms-gobardhan"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer wants to know and information about Meri Policy Mere Haath scheme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-02-26",
+  "rel": [
+   "ms-wbcism",
+   "pmfby"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-sp",
+   "ms-wbcism",
+   "ms-bkgs",
+   "ms-stpmtdh",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-niti-i",
+   "ms-whl-181",
+   "ms-efap"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants information about Chief Minister Kisan Kalyan Yojana ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-25",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-ky-smsp",
+   "ms-mkuy",
+   "ms-mmksy-mp",
+   "ms-wbcism",
+   "ms-kccsf-cmfps",
+   "ms-whl-181",
+   "pm-kisan-maandhan",
+   "ms-akjy",
+   "ms-msvymp"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "Farmer id related query",
+  "kcc_state": "ODISHA",
+  "created": "2023-09-13",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "pm-kisan",
+   "ms-kalia",
+   "ms-scdf",
+   "ms-ky-smsp",
+   "kcc",
+   "ms-srms",
+   "ms-jrfbio",
+   "ms-sre-randr",
+   "ms-eebdsrs",
+   "ms-lbssk-suy"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "krisi yantra lene ke lia jankari de ....?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-02",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "pmgkay",
+   "ms-jpsky",
+   "ms-rpsy",
+   "ms-srcs",
+   "ms-seed-ee",
+   "ms-naepwdnaieepwddklsn",
+   "pm-yasasvi",
+   "ms-naepwdnaieepwddksmksspriongo",
+   "ms-naepwdnaieepwddklspa"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to know information about how to controls caterpillars sucking insects in paddy crop ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-09-28",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-ivdp",
+   "ms-sfppcchc",
+   "ms-kbky",
+   "ms-icare",
+   "ms-mpfvcdes",
+   "ms-wos-c",
+   "ms-prism-c2-fwmpkhttptt",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Ashwagandha Seeds Information",
+  "kcc_state": "JHARKAND",
+  "created": "2022-10-11",
+  "rel": [],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-aogusysdsacrd",
+   "ms-aogusypcvasma",
+   "ms-poesoisincong",
+   "ms-ky-smsp",
+   "ms-poesoisincoltha",
+   "ms-whl-181",
+   "kcc",
+   "ms-i-mesa-pmu",
+   "ms-rtif"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "soil health card",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2015-02-26",
+  "rel": [
+   "ms-rkvyshfshc",
+   "ms-rkvyshfvlstl"
+  ],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-rkvyshfshc",
+   "ms-rkvyshfvlstl",
+   "kcc",
+   "ms-pkvy",
+   "ms-pocra",
+   "ms-rad",
+   "ms-onorc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmer want to know information about complant for electricit",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2017-01-27",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-fess",
+   "ms-efap",
+   "ms-ots",
+   "ms-stpmtdh",
+   "ms-wbcism",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer needs information regarding mushroom cultivation ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-05-11",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-kbky",
+   "ms-sfppcchc",
+   "ms-midh",
+   "ms-ivdp",
+   "ms-ae",
+   "ms-as-spp",
+   "ms-dky"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to know information about bhavantar Yojna .?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-05-02",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-efap",
+   "ms-bkgs",
+   "ms-sp",
+   "ms-ssvy",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo",
+   "pm-kusum"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "Ask about - the query which has a missed before today",
+  "kcc_state": "GUJARAT",
+  "created": "2019-08-24",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-whl-181",
+   "ms-ksygsw",
+   "aay",
+   "ms-fadedp",
+   "ms-asygsw",
+   "ms-asyg",
+   "ms-dsctaecc",
+   "ms-css-umscs",
+   "ms-nps-tsep",
+   "ms-mta"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ASKED ABOUT HOW TO JOINING IN PRADHANMANTRI KISAN SANMAN NIDHI YOJANA ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-08-25",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-ky-smsp",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-pocra",
+   "ms-namo-shetkari-mahasanman-nidhi-yojana",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-mkym",
+   "ms-kvps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Government Subsidy Related query",
+  "kcc_state": "BIHAR",
+  "created": "2021-01-03",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mmscvy",
+   "ms-mgawb",
+   "ms-rpsy",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-majeajcay",
+   "ms-pktnampy",
+   "ms-tmvsy-ajjap",
+   "ms-icmr-pdf",
+   "ms-jrfbio",
+   "ms-cdpnerwa"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME PUSA KRISHI MELA.",
+  "kcc_state": "DELHI",
+  "created": "2015-02-24",
+  "rel": [],
+  "rule": false,
+  "state": "Delhi",
+  "pool": [
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-pkvy",
+   "ms-rkvp",
+   "ms-pmksypdmc",
+   "ms-pgspcscstc",
+   "ms-icare"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME ABOUT Rajasthan State Co-operative Marketing Federation Ltd.",
+  "kcc_state": "RAJASTHAN",
+  "created": "2019-05-17",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-mjpmsky",
+   "ms-rgkssy",
+   "ms-samsmemd",
+   "ms-kky",
+   "ms-msveay",
+   "ms-hksadmmyghkdms",
+   "ms-mhvs-ptts",
+   "ms-isdmtpp",
+   "ms-imspesy",
+   "ms-mcfnsfdc"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Registration ke bare ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2016-07-15",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-ssyup",
+   "ms-gbsy",
+   "ms-jssk",
+   "mgnrega",
+   "ms-nkmds",
+   "ms-ecms",
+   "ms-naepwdnaieepwddksmksspriongo",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddklspa",
+   "ms-naepwdnaieepwdsbakkbvksmsrutz"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ASKING ABOUT GOVERNMENT SCHEMES .",
+  "kcc_state": "WEST BENGAL",
+  "created": "2022-04-26",
+  "rel": [],
+  "rule": false,
+  "state": "West Bengal",
+  "pool": [
+   "ms-whl-181",
+   "ms-sasscdc",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-rpsy",
+   "ms-sgiavoowsc",
+   "ms-ismole",
+   "ms-mcip",
+   "ms-nari-adalat",
+   "ms-cmhtp-crwtp-smile"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer need information regarding registration date of Agricultural and irrigation implements in government subsidy?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-21",
+  "rel": [
+   "ms-stpmtdh",
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-rfcp",
+   "ms-mmksy-mp",
+   "pm-kusum",
+   "ms-stpmtdh",
+   "ms-smam",
+   "ms-ae",
+   "ms-as-spp",
+   "ms-csehrmu",
+   "ms-cisenhmrsc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer wants to know information about govt. schemes?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2017-01-20",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-sp",
+   "ms-as-sep",
+   "ms-bkgs",
+   "ms-ivdp",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-aasfsv"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer needs information regarding govt. schemes of horticulture?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2016-07-29",
+  "rel": [
+   "ms-sfppcchc",
+   "ms-ivdp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-sfppcchc",
+   "ms-stpmtdh",
+   "ms-ivdp",
+   "ms-kbky",
+   "ms-ae",
+   "ms-whl-181",
+   "ms-i-mesa-pmu"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "INFORMATION ABOUT REGISTRATION FOR WHEAT SELLING",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2018-04-29",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-ami",
+   "ms-mmdas",
+   "ms-msgsy",
+   "ms-mda-fert",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-sprs",
+   "ms-mcip",
+   "pmgkay"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "KAUSHALVIKAS YOJNA",
+  "kcc_state": "BIHAR",
+  "created": "2016-07-05",
+  "rel": [
+   "pmkvy",
+   "ms-pmkvy-sp"
+  ],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mmpveapvkvpy",
+   "pmkvy",
+   "ms-pmkvy-sp",
+   "ms-dky",
+   "ddu-gky",
+   "ms-mmbpybb",
+   "ms-mbcyb",
+   "ms-mvpy-bihar",
+   "ms-sby",
+   "ms-mksybs"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "How to get subsidized irrigation pipe...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2021-01-03",
+  "rel": [
+   "ms-pmksypdmc"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pm-kusum",
+   "ms-pmksypdmc",
+   "ms-dsctawa",
+   "ms-cdpnerwa",
+   "ms-aby-mojs",
+   "ms-lcildie",
+   "ms-isfepqiisar",
+   "ms-lcildrh",
+   "ms-isfepqiisaradocscildie",
+   "ms-isfepqiisaradocscildiwss"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer needs information regarding cold storage factory construction related ?",
+  "kcc_state": "CHHATTISGARH",
+  "created": "2022-04-21",
+  "rel": [
+   "ms-ami"
+  ],
+  "rule": false,
+  "state": "Chhattisgarh",
+  "pool": [
+   "ms-ami",
+   "pmmsy",
+   "ms-isac",
+   "ms-ky-smsp",
+   "ms-mda-fert",
+   "ms-swsvy",
+   "ms-ae",
+   "ms-tecis",
+   "ms-nccsis"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Asking about Pradhan Mantri kisan saman nidhi yojana scheme information",
+  "kcc_state": "TAMILNADU",
+  "created": "2020-07-07",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": false,
+  "state": "Tamil Nadu",
+  "pool": [
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "ms-obd",
+   "ms-pmuy2",
+   "ms-pmagy",
+   "ms-pmvky",
+   "ms-pmgsy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "SUBSIDY PROBLEM",
+  "kcc_state": "BIHAR",
+  "created": "2019-02-24",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-tmvsy-ajjap",
+   "ms-mnssby",
+   "ms-mgawb",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-lbsspy",
+   "ms-sitare-ag",
+   "ms-pmjvk",
+   "ms-smbdlp",
+   "ms-eebdsrs",
+   "ms-sclcss"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Query of plant protection in paddy ?",
+  "kcc_state": "JHARKAND",
+  "created": "2022-10-22",
+  "rel": [],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-icare",
+   "ms-midh",
+   "ms-isfepqiisaradocscildrwhs",
+   "ms-isfepqinsaradocsrnpfkt",
+   "ms-isfepqiisaradocscildiwss",
+   "ms-ppsj",
+   "ms-mvcppsacws",
+   "ms-sjhmpds",
+   "ms-cssipcra1scstpaa1",
+   "ms-mmjvs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Tell me about of Custom Hiring Center ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2019-11-27",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-nskvmyhvphvbkpy",
+   "ms-ncscscst",
+   "ms-cssrbl",
+   "ms-hksadmmyghkdms",
+   "ms-mwfhjwy",
+   "ms-pkvy",
+   "ms-whl-181",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information regarding what can be applied online for fertilizer and seed license?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-15",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-mda-fert",
+   "ms-ky-smsp",
+   "ms-ami",
+   "ms-smbdlp",
+   "ms-pkvy",
+   "ms-ae",
+   "ms-e-nam",
+   "ms-sipgrs-mospi",
+   "ms-npcsip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ask abt subcidy",
+  "kcc_state": "GUJARAT",
+  "created": "2015-02-15",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-sasscdc",
+   "ms-ksygsw",
+   "adip",
+   "ms-eogu",
+   "ms-srcs",
+   "pm-kisan",
+   "pmfby",
+   "kcc",
+   "pm-kusum",
+   "pm-kisan-maandhan"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ASK ABOUT CHALF CUTTER",
+  "kcc_state": "GUJARAT",
+  "created": "2015-05-21",
+  "rel": [
+   "ms-afpdccs",
+   "ms-apdccsscspscc",
+   "ms-apdccsifdsgc",
+   "ms-apdccstaspstc"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-afpdccs",
+   "ms-apdccsscspscc",
+   "ms-apdccsifdsgc",
+   "ms-apdccstaspstc",
+   "ms-afcgwtb",
+   "ms-nmoeht"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Krishi input subsidy",
+  "kcc_state": "BIHAR",
+  "created": "2021-01-25",
+  "rel": [
+   "ms-kiay"
+  ],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-ky-smsp",
+   "kcc",
+   "ms-mvyb",
+   "ms-smam",
+   "ms-rkvp",
+   "ms-pkvy",
+   "ms-pmksypdmc",
+   "ms-nmnf"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TELL ME SUBSIDY IN FLOW PUMP",
+  "kcc_state": "RAJASTHAN",
+  "created": "2014-09-07",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "pm-kusum",
+   "pmuy",
+   "ms-spk",
+   "ms-fsr",
+   "ms-apafale",
+   "ms-hksadmmyghkdms",
+   "ms-cts-msde",
+   "ms-ipatipo"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "panjikaran karana hai",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-21",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-jssk",
+   "pmgkay",
+   "ms-jpsky",
+   "pmuy",
+   "ms-rpsy",
+   "pm-kisan",
+   "pmfby",
+   "kcc",
+   "pm-kusum",
+   "pm-kisan-maandhan"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Ask about general information of govt.scheme",
+  "kcc_state": "GUJARAT",
+  "created": "2021-01-24",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-whl-181",
+   "ms-ksygsw",
+   "ms-vaioocfsw",
+   "ms-gspsg",
+   "ms-fadedp",
+   "ms-ispgrsdgtr",
+   "ms-mcip",
+   "ms-km",
+   "ms-ssegu10gcp"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer id registration",
+  "kcc_state": "ODISHA",
+  "created": "2022-04-04",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "pm-kisan",
+   "pmfby",
+   "kcc",
+   "ms-scdf",
+   "ms-ky-smsp",
+   "ms-siip",
+   "ms-nmnf",
+   "ms-cfpgs",
+   "ms-sprs",
+   "eshram"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asked about seeds available sale to the farmers Online Portal ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-09-06",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-bsyrj",
+   "ms-kky",
+   "ms-e-nam",
+   "ms-fp",
+   "ms-ky-smsp",
+   "ms-mda-fert",
+   "kcc",
+   "ms-nfsmcss",
+   "ms-sak-deg"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON FARM POND",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-09-06",
+  "rel": [
+   "ms-fpktnk",
+   "ms-kt"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-fpktnk",
+   "ms-jh",
+   "ms-kt",
+   "ms-dr",
+   "pm-kusum",
+   "ms-nmnf",
+   "mgnrega",
+   "ms-smam"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Farmer need information regarding registration of wheat crop in minimum price support scheme?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-26",
+  "rel": [
+   "ms-rfcp",
+   "ms-pfgfsp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-rfcp",
+   "ms-pfgfsp",
+   "ms-mmksy-mp",
+   "ms-mpfvcdes",
+   "ms-sfppcchc",
+   "ms-prtwp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "FARMER WANT TO KNOW ABOUT govt. schemes of agriculture ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2016-07-21",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-stpmtdh",
+   "ms-sp",
+   "ms-smam",
+   "ms-as-sep",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-whl-181",
+   "ms-efap",
+   "ms-rf"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "about kisan registration error",
+  "kcc_state": "BIHAR",
+  "created": "2019-02-23",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "kcc",
+   "ms-mbykvy",
+   "ms-sprs",
+   "ms-kvps",
+   "ms-whl-181",
+   "pm-kisan-maandhan"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asked about kisan saman nidhi yojana",
+  "kcc_state": "KARNATAKA",
+  "created": "2020-01-05",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": false,
+  "state": "Karnataka",
+  "pool": [
+   "pm-kisan",
+   "ms-ky-smsp",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "kcc",
+   "ms-kvps",
+   "ms-sr",
+   "jsy"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ADDRESS PROBLEM IN REGISTRATION",
+  "kcc_state": "BIHAR",
+  "created": "2019-05-27",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mmvsksy",
+   "ms-mgawb",
+   "ms-mgpy",
+   "ms-pmsy",
+   "ms-mmpveapvkvpy",
+   "ms-sitare-ag",
+   "ms-sag",
+   "ms-pmkvy-sp",
+   "ms-pmfmpe",
+   "ms-pmjvk"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "INFORMATION REGARDING CONTROL OF LEAF FOLDER AND STEM BORER IN PADDY?",
+  "kcc_state": "PUNJAB",
+  "created": "2023-09-06",
+  "rel": [],
+  "rule": false,
+  "state": "Punjab",
+  "pool": [
+   "ms-icare",
+   "ms-midh",
+   "ms-isfepqinsaradocsrnpfkt",
+   "ms-hsfepqiisaradocscrnpkaos",
+   "ms-isepqisrdceoplccn",
+   "ms-ae",
+   "ms-nsc-sl",
+   "ms-nsc-se",
+   "ms-lhadc",
+   "ms-wise-phd"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "agriculture input subsidy",
+  "kcc_state": "BIHAR",
+  "created": "2020-01-06",
+  "rel": [
+   "ms-kiay"
+  ],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-mvyb",
+   "ms-smam",
+   "ms-mkvb",
+   "ms-bmky",
+   "ms-nmnf",
+   "ms-aa",
+   "ms-isac",
+   "ms-acandabc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Ask about available govt scheme in animal husbandry",
+  "kcc_state": "GUJARAT",
+  "created": "2021-01-26",
+  "rel": [
+   "ms-pashupalangbcdc",
+   "ms-acfpasc",
+   "ms-pdyg",
+   "ms-eotmaf",
+   "ms-smpacmetf",
+   "ms-tpahkcc"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-pashupalangbcdc",
+   "ms-acfpasc",
+   "ms-pdyg",
+   "ms-eotmaf",
+   "ms-smpacmetf",
+   "kcc",
+   "ms-tpahkcc"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "For Farmer ID information",
+  "kcc_state": "ODISHA",
+  "created": "2023-11-20",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-scdf",
+   "kcc",
+   "pmfby",
+   "ms-kalia",
+   "pm-kisan",
+   "ms-whl-181",
+   "ms-rtif",
+   "ms-eebdsrs",
+   "ms-a2ks",
+   "ms-srms"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to know about of govt schme ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2020-07-08",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-mkmy",
+   "ms-as-sep",
+   "ms-sp",
+   "ms-bkgs",
+   "ms-wbcism",
+   "ms-ismole",
+   "ms-isepfo",
+   "ms-rf",
+   "pm-kusum",
+   "ms-niti-i"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "--DBT CELL TECH TEAM NO",
+  "kcc_state": "BIHAR",
+  "created": "2022-10-07",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-ttdf",
+   "ms-mdscy",
+   "ms-freecoach",
+   "ms-pdutea",
+   "ms-gptbbocwwb",
+   "ms-i-mesa-sa",
+   "ms-ncessis",
+   "ms-pgsgategpatqspmtmempugc",
+   "ms-e-yuvasbirace-yuvafugs",
+   "ms-nrefhrdnre"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer needs information regarding agriculture insurance/Madhya pradesh?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-04-04",
+  "rel": [
+   "ms-wbcism",
+   "pmfby"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-wbcism",
+   "ms-stpmtdh",
+   "ms-mpfvcdes",
+   "ms-sp",
+   "ms-ssiscpp",
+   "ms-mmsymp",
+   "ms-nkymp",
+   "ms-fdd",
+   "ms-efap"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information about Pantnagar Kisan Mela?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-08",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-mpppy",
+   "pm-kisan",
+   "pm-kisan-maandhan",
+   "pm-kusum",
+   "ms-ky-smsp",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-kvps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asked about RSK Facilties",
+  "kcc_state": "KARNATAKA",
+  "created": "2023-02-10",
+  "rel": [],
+  "rule": false,
+  "state": "Karnataka",
+  "pool": [
+   "ms-dbjrlcwscs",
+   "ms-sre-randr",
+   "ms-rraslrrc",
+   "ms-rkvyshfvlstl",
+   "ms-rpsy",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "SUBCIDY ON POWERTILLER",
+  "kcc_state": "ODISHA",
+  "created": "2016-07-20",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "pm-kusum",
+   "ms-smam",
+   "pmsuryaghar",
+   "ms-ssgsf",
+   "ms-mtc",
+   "ms-ipdop",
+   "ms-a2ks",
+   "ms-llbip",
+   "ms-nmnf"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ask about pump machinry",
+  "kcc_state": "GUJARAT",
+  "created": "2022-10-23",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-rtmeas",
+   "ms-afcgwtb",
+   "ms-sfugp",
+   "ms-atcista",
+   "ms-afccdwt",
+   "pm-kusum",
+   "ms-dsmpvhvfpsguj",
+   "ms-whl-181",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "TOLD ABOUT GOVERNMENT MOBILE APPLICATION ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-08-26",
+  "rel": [],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-whl-181",
+   "pmgkay",
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-tpmaepa",
+   "ms-pm-janman",
+   "ms-pmsma",
+   "ms-ismole",
+   "ms-mcip",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "jile me mushroom training ke liye kahan par jaaye ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-11-27",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ddu-gky",
+   "ms-cvy-sumcy",
+   "ms-gvyoj",
+   "ms-acandabc",
+   "ms-nmnf",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddklspa",
+   "ms-naepwdnaieepwddksmksspriongo",
+   "ms-naepwdnaieepwdsbakkbvksmsrutz",
+   "ms-midh"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "FARMER ASKED ABOUT MINI KET SCHEME ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2022-10-06",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-kky",
+   "ms-bsyrj",
+   "ms-ky-smsp",
+   "ms-mss",
+   "ms-kt",
+   "pm-kusum",
+   "ms-whl-181",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Paddy harvesting machine availability place",
+  "kcc_state": "TAMILNADU",
+  "created": "2015-02-02",
+  "rel": [],
+  "rule": false,
+  "state": "Tamil Nadu",
+  "pool": [
+   "ms-domoppe",
+   "ms-qpsd",
+   "ms-obdopmtig",
+   "ms-tfppt",
+   "ms-pocsm",
+   "ms-smsopm",
+   "ms-cdpnerwa",
+   "ms-lcildrh",
+   "ms-isfepqiisaradocscildrwhs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "soil health card ki jankari de",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-02-26",
+  "rel": [
+   "ms-rkvyshfshc",
+   "ms-rkvyshfvlstl"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-rkvyshfshc",
+   "ms-rkvyshfvlstl",
+   "kcc",
+   "ms-ky-smsp",
+   "ms-pkvy",
+   "ms-seed-ee",
+   "ms-visvasi"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Regarding Fertilizer Dose of Wheat Crop ?",
+  "kcc_state": "JAMMU AND KASHMIR",
+  "created": "2023-11-22",
+  "rel": [],
+  "rule": false,
+  "state": "Jammu and Kashmir",
+  "pool": [
+   "ms-mda-fert",
+   "ms-ky-smsp",
+   "ms-icare",
+   "ms-poesoisincong",
+   "ms-nfsmcss",
+   "pmfby",
+   "pmgkay",
+   "ms-rkvyshfshc",
+   "ms-pmksypdmc"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Banana fruit-cultivation-training center...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-26",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-acandabc",
+   "ms-midh",
+   "ms-cdpnersgn",
+   "ms-nmnf",
+   "ms-icare",
+   "ms-sdatocitt",
+   "ms-poesoisincong",
+   "ms-poesoisincoltha",
+   "ms-jrcpc"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "seed related problem",
+  "kcc_state": "BIHAR",
+  "created": "2019-11-26",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mbyb",
+   "ms-bmky",
+   "ms-mbypvy",
+   "ms-ky-smsp",
+   "ms-fvy",
+   "ms-sitare-ag",
+   "ms-sisfs-fs",
+   "ms-sisfs-fi",
+   "ms-npcsip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer want to know information about trans-farmer?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-11-30",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-as-sep",
+   "ms-kbky",
+   "ms-ivdp",
+   "ms-mkmy",
+   "pm-kusum",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "SERVER PROBLEM",
+  "kcc_state": "BIHAR",
+  "created": "2019-02-25",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-whl-181",
+   "ms-i-mesa-cssu",
+   "ms-sre-randr",
+   "ms-nari-adalat",
+   "ms-visvasi",
+   "ms-sitare-ag",
+   "ms-pmjvk",
+   "ms-npcsip",
+   "ms-sisfs-fs",
+   "ms-aiideals"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "cultivator lena chahte hain",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-31",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "kcc",
+   "ms-smam",
+   "ms-ky-smsp",
+   "pm-kusum",
+   "pm-kisan",
+   "pmfby",
+   "pm-kisan-maandhan"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "asked about gov scheme",
+  "kcc_state": "GUJARAT",
+  "created": "2022-10-08",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-gspsg",
+   "ms-uascs",
+   "ms-sasscdc",
+   "ms-vaioocfsw",
+   "ms-ksygsw",
+   "ms-whl-181",
+   "pm-kusum",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Query about farmer registration",
+  "kcc_state": "BIHAR",
+  "created": "2023-02-08",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "pmfby",
+   "ms-smam",
+   "ms-ky-smsp",
+   "ms-pkvy",
+   "pm-kusum",
+   "ms-sprs",
+   "ms-whl-181",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Query related to Goverment scheme",
+  "kcc_state": "BIHAR",
+  "created": "2023-11-22",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-rpsy",
+   "pmgkay",
+   "ms-mmscvy",
+   "ms-mgawb",
+   "ms-majeajcay",
+   "ms-lbssk-suy",
+   "ms-cvyb",
+   "ms-jrfbio",
+   "ms-sip",
+   "ms-gptbbocwwb"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Jharkhand Agricultural Loan Waiver Scheme ?",
+  "kcc_state": "JHARKAND",
+  "created": "2023-09-15",
+  "rel": [
+   "ms-jkrmy"
+  ],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-jkrmy",
+   "ms-jrfry",
+   "ms-ksyj",
+   "ms-ppsj",
+   "ms-jimwgs",
+   "ms-vcy",
+   "ms-jpss",
+   "ms-jsecasp"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "FARMER ASKING ABOUT RELIANCE GENERAL INSURANCE CO. LTD. ?",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2019-11-30",
+  "rel": [],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-gopinath-munde-shetkari-apghat-suraksha-sanugrah-audhan-yojana",
+   "ms-nai",
+   "pmfby",
+   "ms-bhausaheb-fundkar-horticulture-plantataion-scheme",
+   "ms-gsgos",
+   "ms-ispgrsdgtr",
+   "pm-kusum",
+   "ms-tdfs",
+   "ms-faishl",
+   "ms-cpis"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "FARMER WANTS TO KNOW INFORMATION ABOUT AZOLLA SEED ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-05-16",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-ivdp",
+   "ms-as-spp",
+   "ms-as-sep",
+   "ms-ssvy",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer need information regarding agriculture govt. Schemes?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2022-09-28",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-kbky",
+   "ms-ivdp",
+   "ms-stpmtdh",
+   "ms-sfppcchc",
+   "ms-ae",
+   "ms-whl-181",
+   "ms-as-spp",
+   "ms-i-mesa-pmu"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "information about annadhatha sukhibhava scheme",
+  "kcc_state": "ANDHRA PRADESH",
+  "created": "2019-05-01",
+  "rel": [],
+  "rule": false,
+  "state": "Andhra Pradesh",
+  "pool": [
+   "ms-ksfs",
+   "pmgkay",
+   "aay",
+   "ms-rpsy",
+   "ms-sasscdc",
+   "ms-whl-181",
+   "ms-mcip",
+   "pm-kusum",
+   "ignwps",
+   "igndps"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "ASKED ABOUT TO SUBSIDY ON DIGGI ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2023-09-14",
+  "rel": [
+   "ms-dr"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-dr",
+   "ms-sdvay",
+   "ms-vsbgks",
+   "ms-cmdrsr",
+   "adip",
+   "ms-dpiit-is",
+   "ms-whl-181",
+   "ms-pm",
+   "jan-aushadhi",
+   "pm-kusum"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Please give me information about CHC farm machinary app...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2020-07-07",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-kdky",
+   "ms-ky-smsp",
+   "ms-smam",
+   "ms-isac",
+   "ms-midh",
+   "ms-whl-181",
+   "ms-mcip",
+   "pmsby",
+   "pmjjby",
+   "ms-frs"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ask abt website for subcidy",
+  "kcc_state": "GUJARAT",
+  "created": "2015-02-13",
+  "rel": [],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-sasscdc",
+   "ms-srcs",
+   "ms-ksygsw",
+   "adip",
+   "ms-pduayebc",
+   "ms-vaani",
+   "ms-npcsip",
+   "ms-a2ks",
+   "ms-tip",
+   "ms-avyay-napsc-hssc"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information about Madhya Pradesh Agriculture Export Policy?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-02-05",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-mpppy",
+   "ms-msgsy",
+   "ms-pmjvm",
+   "ms-financial-assistance-scheme",
+   "pm-kisan",
+   "ms-whl-181",
+   "ms-sr",
+   "ms-isac",
+   "ms-niti-i"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want about implements subsidy on mpfts portal ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2017-01-27",
+  "rel": [
+   "ms-stpmtdh"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-stpmtdh",
+   "ms-mkmy",
+   "ms-pfgfsp",
+   "ms-ky-smsp",
+   "ms-mpfvcdes",
+   "pm-kusum",
+   "ms-dspy",
+   "ms-myuy",
+   "ms-cvsaakbamrsanklsay",
+   "mudra"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ABOUT ROTAWATOR EQUIPMENT",
+  "kcc_state": "BIHAR",
+  "created": "2023-02-09",
+  "rel": [
+   "ms-smam"
+  ],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-gptbbocwwb",
+   "ms-mdscy",
+   "ms-gpbbbocwwb",
+   "ms-cvyb",
+   "ms-mvyb",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi",
+   "ms-affdf"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Information Related About KVK Address",
+  "kcc_state": "JHARKAND",
+  "created": "2023-09-13",
+  "rel": [],
+  "rule": false,
+  "state": "Jharkhand",
+  "pool": [
+   "ms-kvyoj",
+   "ms-rkvyshfshc",
+   "ms-gvyoj",
+   "ms-visvasi",
+   "ms-v-vhcs",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-a2ks",
+   "ms-tecis",
+   "ms-nccsis"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Food and Civil Supplies Department...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-02-25",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmgkay",
+   "ms-rraslrrc",
+   "ms-sby",
+   "ms-sre-randr",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-dfft-scheme",
+   "ms-plisfpi",
+   "ms-cssipcra1scstpaa1",
+   "ms-pmfds",
+   "ms-fssaiis"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME ABOUT TAKING SOIL SAMPLE ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2020-07-12",
+  "rel": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc"
+  ],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc",
+   "ms-wit",
+   "ms-vi",
+   "ms-ptlt",
+   "ms-hksadmmyghkdms",
+   "ms-mry"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Subsidy related problem?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2016-07-14",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-sre-randr",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-rpsy",
+   "pmgkay",
+   "ms-jpsky",
+   "ms-sitare-ag",
+   "ms-npcsip",
+   "ms-jrfbio",
+   "ms-cdpnerwa"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Edit kisan registration",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-24",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-kiay",
+   "ms-ky-smsp",
+   "pm-kisan",
+   "pm-kusum",
+   "kcc",
+   "ms-kvps",
+   "pm-kisan-maandhan",
+   "ms-sprs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asked about PMK shramayogi mandhan yojana",
+  "kcc_state": "KARNATAKA",
+  "created": "2019-08-25",
+  "rel": [
+   "pm-sym",
+   "pm-kisan-maandhan"
+  ],
+  "rule": false,
+  "state": "Karnataka",
+  "pool": [
+   "pm-sym",
+   "pm-kisan-maandhan",
+   "pm-kisan",
+   "pmmvy",
+   "pmgkay",
+   "ms-sr",
+   "jsy",
+   "pmvvy",
+   "ms-whl-181",
+   "ignwps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "SKIM FOR FARMPOND",
+  "kcc_state": "MAHARASHTRA",
+  "created": "2015-02-11",
+  "rel": [
+   "ms-chief-minister-sustainable-agriculture-irrigation-scheme"
+  ],
+  "rule": false,
+  "state": "Maharashtra",
+  "pool": [
+   "ms-bhausaheb-fundkar-horticulture-plantataion-scheme",
+   "ms-chief-minister-sustainable-agriculture-irrigation-scheme",
+   "pmmsy",
+   "ms-ky-smsp",
+   "ms-gsgos",
+   "ms-faaadp",
+   "ms-ivri-is",
+   "ms-pkvy",
+   "ms-manf",
+   "ms-atbwt"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOUT GOVERNMENT SCHEME OF BANGLAR SHYASHA BIMNA .",
+  "kcc_state": "WEST BENGAL",
+  "created": "2022-10-08",
+  "rel": [],
+  "rule": false,
+  "state": "West Bengal",
+  "pool": [
+   "ms-bay",
+   "ms-byswb",
+   "ms-kbs",
+   "ms-bmssy",
+   "ms-bmsmewwas",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "Asking about subsidy details for poultry shed",
+  "kcc_state": "TAMILNADU",
+  "created": "2020-07-31",
+  "rel": [
+   "ms-eebdrp"
+  ],
+  "rule": false,
+  "state": "Tamil Nadu",
+  "pool": [
+   "ms-pcardfpd",
+   "ms-ahtn",
+   "ms-eebdrp",
+   "ms-smbdlp",
+   "ms-pcardah",
+   "ms-whl-181",
+   "ignoaps"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "QUERY RELATED TO FERTILIZER CRISIS TO THE FARMER",
+  "kcc_state": "BIHAR",
+  "created": "2022-09-28",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mda-fert",
+   "ms-brfsy",
+   "ms-mvyb",
+   "ms-pkvy",
+   "ms-ky-smsp",
+   "ms-mnssby",
+   "ms-rkvyshfshc",
+   "ms-bdy",
+   "ms-lbssk-suy"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Give information about setting table for irrigation ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2021-01-24",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-lcildie",
+   "ms-lcildrh",
+   "ms-cdpnerwa",
+   "ms-isfepqiisaradocscildrwhs",
+   "ms-dsctawa",
+   "ms-whl-181",
+   "ms-mcip",
+   "ms-isfepqiisar"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "RELIANCE GENERAL INSURANCE CO. LTD. ka number den?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-11",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmjjby",
+   "pmsby",
+   "ms-nhis",
+   "ms-rpsy",
+   "ms-rhsmas",
+   "eshram",
+   "ms-pm-vikas",
+   "ms-cpis",
+   "ms-tdfs",
+   "ms-faishl"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "message sahi se nahi aa rahe hai",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-05-21",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-visvasi",
+   "ms-vpby",
+   "pmgkay",
+   "ms-rhsmas",
+   "ms-sre-randr",
+   "ms-aa",
+   "ms-ssa-romti",
+   "ms-lbssk-suy",
+   "ms-pm-yasasvitcceobcebcdnts",
+   "ms-icare"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "FARMER ASKED QUERY ON RYTHU BHAROSA?",
+  "kcc_state": "ANDHRA PRADESH",
+  "created": "2023-02-09",
+  "rel": [],
+  "rule": false,
+  "state": "Andhra Pradesh",
+  "pool": [
+   "ms-fseg",
+   "ms-rkvyshfshc",
+   "ms-ky-smsp",
+   "pmfby",
+   "ms-rad",
+   "ms-ksfs",
+   "ms-smbdlp",
+   "ms-nmnf"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "DIESEL SUBSIDY PROBLEM",
+  "kcc_state": "BIHAR",
+  "created": "2019-08-14",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "pmuy",
+   "ms-mdscy",
+   "ms-mgpy",
+   "ms-mmppy",
+   "ms-pahal-dbtl",
+   "ms-sitare-ag",
+   "pm-kusum",
+   "ms-pmjvk",
+   "ms-gstecs",
+   "ms-smbdlp"
+  ],
+  "status": "gap: no scheme in catalogue"
+ },
+ {
+  "q": "GOVERNMNET SCHEME",
+  "kcc_state": "ODISHA",
+  "created": "2015-05-31",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-sgiavoowsc",
+   "ms-sapaandsdasdsggiapfafsd",
+   "ms-rpsy",
+   "pmgkay",
+   "ms-sasscdc",
+   "ms-tfrs",
+   "ms-bgcrs",
+   "ms-cvy-citus",
+   "ms-big",
+   "ms-dddrs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Dbt registration Related query",
+  "kcc_state": "BIHAR",
+  "created": "2020-07-09",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mgawb",
+   "ms-srcs",
+   "ms-sasscdc",
+   "ms-dddrs",
+   "ms-mdscy",
+   "ms-jrfbio",
+   "ms-ra",
+   "ms-pmmkssy-1b",
+   "ms-sprs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "SHG GROUP MARKETING AID",
+  "kcc_state": "ODISHA",
+  "created": "2015-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-dsctassgcsccm",
+   "ms-ics-mda",
+   "ms-ctms",
+   "ms-rmfgp",
+   "ms-gbs",
+   "ms-pmfmpe",
+   "ms-mi-hma-nhdp",
+   "ms-visvas",
+   "ms-mdas",
+   "ms-ami"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "variety of paddy-",
+  "kcc_state": "BIHAR",
+  "created": "2015-05-31",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mbyb",
+   "ms-akckvy",
+   "ms-bmky",
+   "ms-cmbky",
+   "ms-mvyb",
+   "ms-yhs",
+   "ms-spdmtfptantner",
+   "ms-poesoisincoltha"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Krishi input Subsidy related query",
+  "kcc_state": "NA",
+  "created": "2022-04-23",
+  "rel": [
+   "ms-kiay"
+  ],
+  "rule": false,
+  "state": null,
+  "pool": [
+   "ms-ky-smsp",
+   "kcc",
+   "ms-smam",
+   "pm-kusum",
+   "pm-kisan",
+   "ms-kiay",
+   "ms-ky",
+   "ms-nmsa-pkvy",
+   "ms-aikmkue",
+   "ms-obd"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "Provide information about the Prime Minister's Honor fund scheme ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2019-05-05",
+  "rel": [
+   "pm-kisan"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "pmmvy",
+   "pm-kisan",
+   "ms-tpmaepa",
+   "ms-pmss",
+   "ms-rhsmas",
+   "ms-pmssrpf",
+   "ms-pmfdr",
+   "ms-pmrdfs",
+   "ms-whl-181",
+   "ms-hmcpf"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": ", Query about government schemes",
+  "kcc_state": "BIHAR",
+  "created": "2023-11-22",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-whl-181",
+   "ms-rpsy",
+   "ms-mmscvy",
+   "ms-sasscdc",
+   "ms-majeajcay",
+   "ms-ismole",
+   "ms-mcip",
+   "ms-bdy",
+   "ms-cmnsy"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information regarding the license of fertilizers and seeds...?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-04-21",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-mda-fert",
+   "ms-ky-smsp",
+   "ms-pkvy",
+   "ms-nmnf",
+   "ms-rkvyshfshc",
+   "ms-ae",
+   "ms-rkvyshfvlstl",
+   "ms-i-mesa-sa"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "TELL ME CONTECT NO OF MASROOM TRAINER ?",
+  "kcc_state": "RAJASTHAN",
+  "created": "2019-02-22",
+  "rel": [],
+  "rule": false,
+  "state": "Rajasthan",
+  "pool": [
+   "ms-cbsp-stc",
+   "ms-cbsp-ep",
+   "ms-smile-skill-and-training",
+   "ms-mjpmsky",
+   "ms-nattfeivtaed",
+   "ms-hksadmmyghkdms",
+   "ms-spdmtfptantner",
+   "ms-pgspcscstc",
+   "ms-pmsetu2"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Asking about agricultural application",
+  "kcc_state": "TAMILNADU",
+  "created": "2019-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Tamil Nadu",
+  "pool": [
+   "ms-ft",
+   "ms-obd",
+   "ms-ami",
+   "ms-ky-smsp",
+   "ms-pkvy",
+   "ms-whl-181",
+   "ignwps",
+   "igndps",
+   "jan-aushadhi"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information related to selling millet at purchasing center?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2023-11-22",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-plismbp",
+   "pmgkay",
+   "ms-ami",
+   "ms-e-nam",
+   "ms-poesoisincong",
+   "ms-a2ks",
+   "ms-tecis",
+   "ms-nccsis",
+   "ms-sdatocitt"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "query about licence of seed AND fertilizer",
+  "kcc_state": "BIHAR",
+  "created": "2022-10-08",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-bmky",
+   "ms-mbyb",
+   "ms-ky-smsp",
+   "ms-mbypvy",
+   "ms-mda-fert",
+   "ms-whl-181",
+   "ms-rkvyshfshc",
+   "ms-sisfs-fi",
+   "ms-sisfs-fs"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer wants to information of government schemes?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2015-02-14",
+  "rel": [],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-as-sep",
+   "ms-sp",
+   "ms-mkmy",
+   "ms-wbcism",
+   "ms-whl-181",
+   "ms-aasfsv",
+   "ms-ssvy",
+   "ms-msvymp",
+   "ms-i-mesa-pmu"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "complaints on paddy mandi",
+  "kcc_state": "ODISHA",
+  "created": "2019-02-22",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "pmgkay",
+   "pmmsy",
+   "ms-poesoisincong",
+   "pm-kisan-maandhan",
+   "ms-e-nam",
+   "ms-spdmtfptantner",
+   "ms-ipdop",
+   "ms-smam",
+   "ms-a2ks",
+   "ms-llbip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information regarding soil & water testing?",
+  "kcc_state": "HARYANA",
+  "created": "2015-02-26",
+  "rel": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc"
+  ],
+  "rule": false,
+  "state": "Haryana",
+  "pool": [
+   "ms-rkvyshfvlstl",
+   "ms-rkvyshfshc",
+   "ms-aby-mojs",
+   "ms-mda-fert",
+   "ms-jjm",
+   "ms-ae",
+   "ms-e-nam",
+   "ms-tfrs"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "provide about information of subsidy problem in custom hiring ?",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2022-10-11",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-cssrbl",
+   "ms-bby",
+   "ms-srms",
+   "ms-whl-181",
+   "ms-visvasi",
+   "ms-sitare-ag",
+   "ms-mcip",
+   "ms-acandabc",
+   "ms-pkvy"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "AGRICULTURE COURSE",
+  "kcc_state": "KERALA",
+  "created": "2019-11-30",
+  "rel": [],
+  "rule": false,
+  "state": "Kerala",
+  "pool": [
+   "ms-ae",
+   "ms-acandabc",
+   "ddu-gky",
+   "ms-ami",
+   "ms-pkvy",
+   "ms-mcms-ugsvb-aass",
+   "ms-icar-jrf-pgs",
+   "ms-isac"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Yojna ke bare mai",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2015-02-27",
+  "rel": [],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-jpsky",
+   "pmjjby",
+   "ms-gbsy",
+   "pmgkay",
+   "ms-pmajay-ag",
+   "ms-ecms",
+   "ms-naepwdnaieepwddklsn",
+   "ms-naepwdnaieepwddksmksspriongo",
+   "ms-naepwdnaieepwddklspa",
+   "ms-naepwdnaieepwdsbakkbvksmsrutz"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Leaf Curling problem",
+  "kcc_state": "BIHAR",
+  "created": "2019-02-26",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-cvyb",
+   "ms-icare",
+   "ms-mkvb",
+   "ms-mbykvy",
+   "ms-cdpnersgn",
+   "ms-sitare-ag",
+   "ms-pmjvk",
+   "ms-spnua",
+   "ms-npcsip"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Information of PHASAL BIMA YOJNA ?.",
+  "kcc_state": "UTTAR PRADESH",
+  "created": "2016-07-07",
+  "rel": [
+   "pmfby"
+  ],
+  "rule": false,
+  "state": "Uttar Pradesh",
+  "pool": [
+   "ms-jpsky",
+   "pmjjby",
+   "ms-gbsy",
+   "pmfby",
+   "ms-upmbsyg",
+   "ms-bydbta",
+   "ms-vpby",
+   "ms-aaby",
+   "pmsby"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "ASKING ABOU SCHEMES AVAILING IN HIS DISTRICT",
+  "kcc_state": "ASSAM",
+  "created": "2023-11-13",
+  "rel": [],
+  "rule": false,
+  "state": "Assam",
+  "pool": [
+   "ms-sasscdc",
+   "ms-cmfds",
+   "ms-nari-adalat",
+   "ms-apchtfplahe",
+   "ms-pmsy",
+   "ms-cmhtp-crwtp-smile",
+   "ms-rmewf-penury",
+   "ms-lbssf-els",
+   "ms-fasccspcua",
+   "ms-tce-swd"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Farmer asked Give information to help farmers for crop loss due to rainfall",
+  "kcc_state": "GUJARAT",
+  "created": "2019-11-24",
+  "rel": [
+   "ms-cisfnc",
+   "pmfby",
+   "ms-nai"
+  ],
+  "rule": false,
+  "state": "Gujarat",
+  "pool": [
+   "ms-cisfnc",
+   "ms-km",
+   "ms-sefavc",
+   "ms-spafbgmt",
+   "ms-mksy",
+   "pmfby",
+   "ms-nai"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "PLANT PROTECTION RELATED QUERY",
+  "kcc_state": "BIHAR",
+  "created": "2022-04-23",
+  "rel": [],
+  "rule": false,
+  "state": "Bihar",
+  "pool": [
+   "ms-mbypvy",
+   "ms-mbykvy",
+   "ms-midh",
+   "ms-mbyavy",
+   "ms-mbyavyb",
+   "ms-ipwccb",
+   "ms-mvcppsacws",
+   "ms-cssipcra1scstpaa1",
+   "ms-cmbky",
+   "ms-pmgkp"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "Token details for Prafulla Jena",
+  "kcc_state": "ODISHA",
+  "created": "2021-01-02",
+  "rel": [],
+  "rule": false,
+  "state": "Odisha",
+  "pool": [
+   "ms-nikshay",
+   "pmuy",
+   "ms-mbjy",
+   "ms-rpsy",
+   "ms-purnaaaharaod",
+   "ms-tecis",
+   "ms-iceasd-iced",
+   "ms-nccsis",
+   "ms-is-dea",
+   "ms-sisdgft"
+  ],
+  "status": "not a scheme question"
+ },
+ {
+  "q": "farmer want to know information about minimum support price of wheat?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2021-01-24",
+  "rel": [
+   "ms-pfgfsp",
+   "ms-rfcp"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-pfgfsp",
+   "ms-rfcp",
+   "ms-prtwp",
+   "ms-mmksy-mp",
+   "ms-sfppcchc",
+   "ms-mpfvcdes"
+  ],
+  "status": "answerable"
+ },
+ {
+  "q": "farmar want to know information about solar system ?",
+  "kcc_state": "MADHYA PRADESH",
+  "created": "2019-02-25",
+  "rel": [
+   "pm-kusum"
+  ],
+  "rule": false,
+  "state": "Madhya Pradesh",
+  "pool": [
+   "ms-efap",
+   "ms-kbky",
+   "pm-kusum",
+   "ms-wbcism",
+   "ms-ky-smsp",
+   "ms-msc",
+   "ms-whl-181",
+   "ms-ismole",
+   "ms-isepfo"
+  ],
+  "status": "answerable"
+ }
+]
