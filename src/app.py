@@ -16,16 +16,26 @@ UI = {
     "English": {"ask": "What do you need help with? Write in any Indian language.", "get": "What you get", "who": "Who can apply",
                 "docs": "Documents usually needed", "why": "Why it matched — closest section of the scheme document",
                 "none": "We could not find a scheme that clearly matches. Try describing your situation in more detail (who you are, what help you need).",
-                "official": "Official website", "examples": "Try an example", "also": "Similar schemes"},
+                "official": "Official website", "examples": "Try an example", "also": "Similar schemes",
+                "about": "About you (optional)", "about_note": "Used only to filter results on this page. Nothing is stored.",
+                "state": "State", "gender": "Gender", "tell_age": "Tell my age", "age": "Age", "tell_income": "Tell my family income",
+                "income": "Family income per year (₹)", "social": "Social category", "hide": "Hide schemes I don't qualify for", "results": "Results",
+                "elig": "Your eligibility", "maynot": "You may not qualify"},
     "हिन्दी": {"ask": "आपको किस चीज़ में मदद चाहिए? किसी भी भारतीय भाषा में लिखें।", "get": "क्या मिलेगा", "who": "कौन आवेदन कर सकता है",
               "docs": "आम तौर पर ज़रूरी दस्तावेज़", "why": "यह योजना क्यों दिखी — दस्तावेज़ का सबसे मिलता-जुलता हिस्सा",
               "none": "कोई योजना साफ़ तौर पर मेल नहीं खाई। अपनी स्थिति थोड़ा और विस्तार से लिखें (आप कौन हैं, क्या मदद चाहिए)।",
-              "official": "आधिकारिक वेबसाइट", "examples": "उदाहरण आज़माएँ", "also": "मिलती-जुलती योजनाएँ"},
+              "official": "आधिकारिक वेबसाइट", "examples": "उदाहरण आज़माएँ", "also": "मिलती-जुलती योजनाएँ",
+              "about": "आपके बारे में (वैकल्पिक)", "about_note": "सिर्फ़ इस पेज पर नतीजे छाँटने के लिए। कुछ भी सेव नहीं होता।",
+              "state": "राज्य", "gender": "लिंग", "tell_age": "अपनी उम्र बताएँ", "age": "उम्र", "tell_income": "परिवार की आय बताएँ",
+              "income": "परिवार की सालाना आय (₹)", "social": "सामाजिक वर्ग", "hide": "जिन योजनाओं के लिए पात्र नहीं, उन्हें छिपाएँ", "results": "नतीजे",
+              "elig": "आपकी पात्रता", "maynot": "शायद आप पात्र नहीं हैं"},
 }
 def short(x, n=400):
     x = " ".join(x.split())
     return x if len(x) <= n else x[:n].rsplit(" ", 1)[0] + " …"
 
+
+PERSONAL = __import__("re").compile(r"status|instal|kist|किस्त|किश्त|kyc|otp|payment|paisa (nahi|nhi) mila|पैसा नहीं|registration (no|number)", __import__("re").I)
 
 SECTION = {"overview": "About", "eligibility": "Who can apply", "benefits": "What you get"}
 
@@ -34,21 +44,26 @@ st.set_page_config(page_title="Scheme Saathi", page_icon="🇮🇳", layout="wid
 with st.sidebar:
     ui_lang = st.radio("Interface language / इंटरफ़ेस भाषा", list(UI), horizontal=True)
     T = UI[ui_lang]
-    st.header("About you (optional)")
-    st.caption("Used only to filter results on this page. Nothing is stored.")
-    state = st.selectbox("State", ["Any"] + STATES)
-    gender = st.selectbox("Gender", ["Any", "Female", "Male", "Other"])
-    age = st.number_input("Age", 0, 110, 30) if st.checkbox("Tell my age") else None
-    income = st.number_input("Family income per year (₹)", 0, 10_000_000, 200_000, step=10_000) if st.checkbox("Tell my family income") else None
-    social = st.selectbox("Social category", ["Any", "SC", "ST", "OBC", "General"])
-    hide = st.toggle("Hide schemes I don't qualify for", value=True)
-    top_k = st.slider("Results", 3, 10, 5)
+    st.header(T["about"])
+    st.caption(T["about_note"])
+    state = st.selectbox(T["state"], ["Any"] + STATES)
+    gender = st.selectbox(T["gender"], ["Any", "Female", "Male", "Other"])
+    age = st.number_input(T["age"], 0, 110, 30) if st.checkbox(T["tell_age"]) else None
+    income = st.number_input(T["income"], 0, 10_000_000, 200_000, step=10_000) if st.checkbox(T["tell_income"]) else None
+    social = st.selectbox(T["social"], ["Any", "SC", "ST", "OBC", "General"])
+    hide = st.toggle(T["hide"], value=True)
+    top_k = st.slider(T["results"], 3, 10, 5)
     with st.expander("Advanced"):
         mode = st.radio("Search method", ["dense", "hybrid", "bm25"], format_func={"dense": "Param 2 Embedding (default)", "hybrid": "Param 2 + keywords", "bm25": "Keywords only (baseline)"}.get)
         dims = st.select_slider("Vector size", [256, 512, 1024, 2048], value=2048)
 
 st.title("Scheme Saathi · योजना साथी")
-st.caption(f"{len(S.SCHEMES):,} central and state schemes. Describe your need in your own words and language. Scheme Saathi finds government schemes by *meaning*, even when the scheme is written in another Indian language. Only AI model used: Param 2 Embedding (BharatGen).")
+st.caption("Describe your situation in your own words and language. Scheme Saathi finds the government schemes that fit by *meaning*, even when the scheme is written in another Indian language, and checks your eligibility. The only AI model inside: Param 2 Embedding (BharatGen).")
+m1, m2, m3, m4 = st.columns(4)
+m1.metric("Schemes searched", f"{len(S.SCHEMES):,}", help="Central and state schemes: the public myScheme dataset plus 62 we wrote, with state schemes in their own language.")
+m2.metric("Languages tested", "12", help="English, Hindi, Hinglish, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia.")
+m3.metric("Real farmer questions", "84% in top 5", "+23 pts vs keyword search", help="44 scheme questions from Kisan Call Centre logs. See 'How well it works'.")
+m4.metric("Cross-language questions", "100% in top 5", "+88 pts vs keyword search", help="Held-out questions whose answer is written in another language.")
 
 profile = {"state": None if state == "Any" else state,
            "gender": {"Female": "female", "Male": "male"}.get(gender), "age": age, "income": income,
@@ -87,6 +102,8 @@ with tab_search:
         new_call = mode != "bm25" and E.api_available() and not E.is_cached(S.normalize_query(q))
         if mode != "bm25" and not E.api_available() and not E.is_cached(S.normalize_query(q)):
             st.info("The Param 2 Embedding event API is offline, so this new query uses keyword search. The example queries above use stored Param 2 vectors.")
+        if PERSONAL.search(q):
+            st.info("ℹ️ Questions about **your own** application (payment status, instalment, KYC, registration number) can only be answered by the official portal or a helpline, for example the scheme's website or the Kisan Call Centre, **1800-180-1551** (toll-free). Below are the schemes your question is about.")
         out = S.search(q, profile, top_k=top_k, hide_ineligible=hide, mode=mode, dims=None if dims == 2048 else dims)
         if new_call and out["mode"] != "bm25-fallback":
             st.session_state.calls = st.session_state.get("calls", 0) + 1
@@ -108,9 +125,9 @@ with tab_search:
                 st.caption(("Source: myScheme data (CC-BY-4.0)  |  " if s.get("source") else "") + "  |  ".join([s["level"] + (f" · {s['state']}" if s["state"] != "ALL" else ""), s["category"], f"Written in: {LANGS.get(s['lang'], s['lang'])}"]))
                 checks = S.eligibility_checks(s, profile)
                 if checks:
-                    st.markdown("**Your eligibility:** " + " · ".join(("✅ " if ok else "❌ ") + label for label, ok in checks))
+                    st.markdown(f"**{T['elig']}:** " + " · ".join(("✅ " if ok else "❌ ") + label for label, ok in checks))
                 if not r["eligible"]:
-                    st.warning("You may not qualify: " + ", ".join(r["why_not"]))
+                    st.warning(f"{T['maynot']}: " + ", ".join(r["why_not"]))
                 st.markdown(f"**{T['get']}:** {short(s['text']['benefits'])}")
                 st.markdown(f"**{T['who']}:** {short(s['text']['eligibility'])}")
                 if len(s['text']['benefits']) > 400 or len(s['text']['eligibility']) > 400:
