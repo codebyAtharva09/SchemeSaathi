@@ -62,7 +62,7 @@ st.caption("Describe your situation in your own words and language. Scheme Saath
 m1, m2, m3, m4 = st.columns(4)
 m1.metric("Schemes searched", f"{len(S.SCHEMES):,}", help="Central and state schemes: the public myScheme dataset plus 62 we wrote, with state schemes in their own language.")
 m2.metric("Languages tested", "12", help="English, Hindi, Hinglish, Marathi, Gujarati, Bengali, Tamil, Telugu, Kannada, Malayalam, Punjabi, Odia.")
-m3.metric("Real farmer questions", "84% in top 5", "+23 pts vs keyword search", help="44 scheme questions from Kisan Call Centre logs. See 'How well it works'.")
+m3.metric("Real farmer questions", "89% in top 5", "+25 pts vs keyword search", help="44 specific scheme questions from Kisan Call Centre logs (95% on 84 more that name a scheme). See 'How well it works'.")
 m4.metric("Cross-language questions", "100% in top 5", "+88 pts vs keyword search", help="Held-out questions whose answer is written in another language.")
 
 profile = {"state": None if state == "Any" else state,
