@@ -1,5 +1,7 @@
 # Scheme Saathi — find government schemes by describing your life, in your language
 
+**Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Slides:** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx)
+
 [![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 offline tests run on a fresh checkout on every push, so the repo works as cloned.
 
 **Team Regnum Carya · BharatGen Embeddathon 2026 (Techfest, IIT Bombay) · Sample problem: Government schemes finder**
@@ -90,11 +92,10 @@ streamlit run app.py            # opens the app in the browser
 The repository includes the stored vectors in `src/cache/` (numbers only, no key), so `evaluate.py` and the app's example queries work without an API key.
 
 ## Two front ends, one search backend
-- **Streamlit app** (`src/app.py`): the full product. Live search with the Param 2 API, eligibility filters, "How well it works" and "Model calls" tabs. Run it with `streamlit run app.py` from `src/`.
-- **React front end** (`web-react/`, built from a design the team made in Google Stitch) plus its small server (`server/app.py`, standard library only): `cd web-react && npm install && npm run build`, then `python server/app.py` and open http://127.0.0.1:8000. It calls the same `src/search.py`, adds **no model call of its own**, never sends the API key to the browser, keeps new questions out of the stored cache, and limits each address to 20 searches a minute.
-- **As a static site** (GitHub Pages workflow `.github/workflows/pages.yml`) the React page shows the 260 saved Param 2 searches, so it needs no server, no key and no model call, and keeps working after the event API closes. Its "Evidence" section lists every model call, results and limits. A question that is not saved needs the Streamlit app or the server.
-- `web-react/scripts/build_data.py` creates the saved-search data for the React page (no key, no model call). 12 front-end tests run with `npm test`.
-- Layout note: the Streamlit app and all search code are in `src/`; the React front end and its server sit beside it in `web-react/` and `server/`.
+Both live in `src/` and call the same `src/search.py`.
+- **React web page** (`src/web-react/`, designed in Google Stitch): **live demo at https://codebyatharva09.github.io/SchemeSaathi/**. Built and published by `.github/workflows/pages.yml`. It is a static site that shows the 260 saved Param 2 searches (examples, the held-out, catalogue and Kisan Call Centre questions), so it needs no server and no key, makes **no model call**, and keeps working after the event API closes. English and Hindi, a "Do I qualify?" strip (state, gender, category, age, income), a detail view with documents to carry and a WhatsApp share, and an "Evidence" section with every model call, results and limits. A question that is not saved needs the live search below.
+- **Live search** with the Param 2 API: the **Streamlit app** (`cd src && streamlit run app.py`), or the React page served by `src/server/app.py` (standard library only): `cd src/web-react && npm install && npm run build`, then `python src/server/app.py` and open http://127.0.0.1:8000. The server adds **no model call of its own**, never sends the API key to the browser, keeps new questions out of the stored cache, and limits each address to 20 searches a minute.
+- `src/web-react/scripts/build_data.py` creates the saved-search data for the React page (no key, no model call). 12 front-end tests run with `npm test` inside `src/web-react/`.
 
 ## Evaluation
 Folder [evaluation/](evaluation/):

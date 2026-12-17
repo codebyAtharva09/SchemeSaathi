@@ -37,8 +37,8 @@ Deep link: `index.html#q=<question>&open=1` opens that question with the first s
 `../server/app.py` (standard library only) serves this page and two JSON routes, and calls the team's own `src/search.py`:
 
 ```
-cd web-react && npm run build        # once
-cd .. && python server/app.py        # http://127.0.0.1:8000
+cd src/web-react && npm run build    # once
+cd .. && python server/app.py        # http://127.0.0.1:8000  (run from src/)
 ```
 
 - `GET /api/search?q=…&state=…` runs the real pipeline (Param 2 query vector → dot product over 14,205 sections → state/central/name rules → "no match" threshold) and returns five schemes in the same shape as `data.json`.

@@ -19,16 +19,16 @@ jobs:
         with:
           node-version: "22"
           cache: npm
-          cache-dependency-path: web-react/package-lock.json
+          cache-dependency-path: src/web-react/package-lock.json
       - run: npm ci
-        working-directory: web-react
+        working-directory: src/web-react
       - run: npm test
-        working-directory: web-react
+        working-directory: src/web-react
       - run: npm run build
-        working-directory: web-react
+        working-directory: src/web-react
       - uses: actions/upload-pages-artifact@v3
         with:
-          path: web-react/dist
+          path: src/web-react/dist
   deploy:
     needs: build
     runs-on: ubuntu-latest

@@ -19,4 +19,4 @@ jobs:
         with:
           node-version: "22"
       - run: npm ci && npm test && npm run build
-        working-directory: web-react
+        working-directory: src/web-react

@@ -1,6 +1,6 @@
 """Scheme Saathi web server: connects the React front end (web-react/) to the team's search backend (src/search.py).
 
-    python server/app.py                 # http://127.0.0.1:8000  (serves web-react/dist and /api/*)
+    python src/server/app.py             # http://127.0.0.1:8000  (serves src/web-react/dist and /api/*)
 
 It adds NO model call of its own. A new question is embedded by embed_client.embed_texts(), the one function that talks to
 Param 2 Embedding, exactly as in the Streamlit app. The API key is read from .env on the server and never sent to the browser.
@@ -14,15 +14,15 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 from urllib.parse import parse_qs, unquote, urlparse
 
-ROOT = Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "src"))
+SRC = Path(__file__).resolve().parent.parent   # src/
+sys.path.insert(0, str(SRC))
 import embed_client as E          # noqa: E402
 import search as S                # noqa: E402
 
 # Do not write citizens' questions into the tracked vector cache: keep new vectors in memory only.
 E._save_cache = lambda: None
 
-DIST = ROOT / "web-react" / "dist"
+DIST = SRC / "web-react" / "dist"
 MAX_Q = 400
 LOCK = threading.Lock()            # the search code shares one in-memory cache: one search at a time
 STATES = {s["state"] for s in S.SCHEMES} - {"ALL"}
