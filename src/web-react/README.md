@@ -1,6 +1,6 @@
 # Scheme Saathi: React front end
 
-Built from `docs/BRD.md` and `docs/PRD.md`. It shows **saved** Param 2 Embedding searches (`public/data.json`, 260 questions), so it makes no model call, holds no API key and works after the event API closes.
+Built from `docs/BRD.md` and `docs/PRD.md`. It shows **saved** Param 2 Embedding searches (`public/data.json`, 660 questions), so it makes no model call, holds no API key and works after the event API closes.
 
 ```
 npm install
@@ -45,7 +45,7 @@ cd .. && python server/app.py        # http://127.0.0.1:8000  (run from src/)
 - A question whose vector is already stored makes **0 model calls**. A new question makes **1 call** through `embed_client.embed_texts()`, the one place that talks to Param 2, and only if `.env` holds the event key. The server adds no model call of its own, and the key never reaches the browser.
 - Without a key, new questions fall back to keyword search. The page says so in an amber banner and does not pretend otherwise.
 - The server keeps new vectors in memory only (it does not write citizens' questions into the tracked `src/cache/`), caps a question at 400 characters, allows 20 searches a minute per address, and listens on 127.0.0.1 unless started with `--host`.
-- Hosted as plain files (Netlify, GitHub Pages) there is no server: `/api/health` fails and the page shows the 260 saved questions only.
+- Hosted as plain files (Netlify, GitHub Pages) there is no server: `/api/health` fails and the page shows the 660 saved questions only (and, for a question that is not saved, the saved ones sharing the most words).
 - `npm run dev` proxies `/api` to port 8000, so run the server in a second terminal.
 
 ## Languages
