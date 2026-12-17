@@ -2,9 +2,17 @@
 
 **Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Narrated demo video (about 2 min, new front end):** [extra/SchemeSaathi_demo_narrated.mp4](extra/SchemeSaathi_demo_narrated.mp4) (voice: Windows text-to-speech, used only for this video, not in the product) · silent subtitled cut: [extra/SchemeSaathi_demo.mp4](extra/SchemeSaathi_demo.mp4) · **Slides:** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx)
 
-[![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 offline tests run on a fresh checkout on every push, so the repo works as cloned.
+[![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 backend tests and 55 front-end tests run on a fresh checkout on every push, so the repo works as cloned.
 
 **Team Regnum Carya · BharatGen Embeddathon 2026 (Techfest, IIT Bombay) · Sample problem: Government schemes finder**
+
+### For judges: the four criteria in 60 seconds
+| Criterion | Evidence you can check |
+|---|---|
+| **Useful, serves India** | 4,735 central and state schemes (essentially the whole myScheme catalogue); questions in 12 Indian languages; 106,066 of 1,000,000 public Kisan Call Centre calls are about schemes |
+| **Works end to end** | [Live demo](https://codebyatharva09.github.io/SchemeSaathi/) with no install or key; live search via the Streamlit app or `src/server/app.py`; 67 automated tests; audit log of every model call |
+| **Quality of results** | Right scheme in the top 5: 95% on held-out questions (keyword search 38%), 89% on real Kisan Call Centre questions (64%), 100% across languages (12%), with 95% confidence intervals ([results](evaluation/results.md)) |
+| **Clearly explained** | Every model call listed below, every test question and output in `evaluation/`, every miss and limit published |
 
 **Slides (interactive, open in PowerPoint):** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
 
