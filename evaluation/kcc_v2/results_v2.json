@@ -1,0 +1,65 @@
+{
+ "sample": 400,
+ "answerable": 239,
+ "not_scheme": 144,
+ "gap": 17,
+ "scheme_saathi": {
+  "top1": 81.6,
+  "top3": 91.2,
+  "top5": 94.6,
+  "top10": 96.7,
+  "MRR": 0.871
+ },
+ "keyword": {
+  "top1": 65.3,
+  "top3": 79.5,
+  "top5": 81.2,
+  "top10": 82.8,
+  "MRR": 0.733
+ },
+ "gain_top1": [
+  16.3,
+  10.4,
+  22.2
+ ],
+ "gain_top5": [
+  13.4,
+  8.8,
+  18.4
+ ],
+ "rule_labelled": {
+  "n": 164,
+  "scheme_saathi": {
+   "top1": 93.9,
+   "top3": 97.6,
+   "top5": 98.2,
+   "top10": 99.4,
+   "MRR": 0.959
+  },
+  "keyword": {
+   "top1": 77.4,
+   "top3": 89.6,
+   "top5": 92.1,
+   "top10": 92.7,
+   "MRR": 0.843
+  }
+ },
+ "case_judged": {
+  "n": 75,
+  "scheme_saathi": {
+   "top1": 54.7,
+   "top3": 77.3,
+   "top5": 86.7,
+   "top10": 90.7,
+   "MRR": 0.68
+  },
+  "keyword": {
+   "top1": 38.7,
+   "top3": 57.3,
+   "top5": 57.3,
+   "top10": 61.3,
+   "MRR": 0.491
+  }
+ },
+ "off_topic_refused": "89/144"
+}
