@@ -20,7 +20,7 @@ for bars in (b1, b2):
     for b in bars:
         ax.text(b.get_x() + b.get_width() / 2, b.get_height() + 1.5, f"{b.get_height():.0f}%", ha="center", fontsize=9)
 ax.set_xticks(list(x), [g[0] for g in groups])
-ax.set_ylim(0, 110); ax.set_ylabel("Right scheme ranked first (%)\namong 4,706 schemes")
+ax.set_ylim(0, 110); ax.set_ylabel("Right scheme ranked first (%)\namong 4,735 schemes")
 ax.spines[["top", "right"]].set_visible(False)
 ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.12), ncol=2)
 fig.tight_layout()

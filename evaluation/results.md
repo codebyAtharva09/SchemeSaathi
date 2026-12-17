@@ -1,4 +1,4 @@
-Corpus: 4706 schemes (14 of our hand-written state schemes are stored only in their own language), 14118 chunks (62 written by us, 4644 from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: 44 dev + 40 held-out in 14 languages/scripts, plus 10 + 8 off-topic queries.
+Corpus: 4735 schemes (14 of our hand-written state schemes are stored only in their own language), 14205 chunks (62 written by us, 4673 from the public myScheme dataset). A query counts as right only if the exact scheme comes first, or the same scheme as run by a state or in a newer phase (`equivalents.json`). Queries: 44 dev + 40 held-out in 14 languages/scripts, plus 10 + 8 off-topic queries.
 
 ### 1. Keyword search vs Param 2 Embedding
 
@@ -13,7 +13,7 @@ Corpus: 4706 schemes (14 of our hand-written state schemes are stored only in th
 | Hybrid Param 2 + BM25 — held-out, all | 40 | 0.55 | 0.68 | 0.66 | 0.64 |
 | Hybrid Param 2 + BM25 — held-out, cross-lingual only | 17 | 0.53 | 0.82 | 0.86 | 0.68 |
 | BM25 keywords (no model) — catalogue, all | 47 | 0.26 | 0.28 | 0.32 | 0.28 |
-| BM25 keywords (no model) — catalogue, cross-lingual only | 27 | 0.04 | 0.04 | 0.04 | 0.05 |
+| BM25 keywords (no model) — catalogue, cross-lingual only | 27 | 0.04 | 0.04 | 0.04 | 0.04 |
 | Param 2 Embedding alone — catalogue, all | 47 | 0.57 | 0.70 | 0.77 | 0.66 |
 | Param 2 Embedding alone — catalogue, cross-lingual only | 27 | 0.48 | 0.59 | 0.70 | 0.57 |
 | **Scheme Saathi: Param 2 + state/central rule** — catalogue, all | 47 | 0.60 | 0.74 | 0.79 | 0.69 |
@@ -30,20 +30,20 @@ Corpus: 4706 schemes (14 of our hand-written state schemes are stored only in th
 | Hybrid Param 2 + BM25 — KCC real farmers, cross-lingual only | 0 | – | – | – | – |
 | BM25 keywords (no model) — KCC common named schemes, all | 84 | 0.61 | 0.77 | 0.70 | 0.71 |
 | BM25 keywords (no model) — KCC common named schemes, cross-lingual only | 0 | – | – | – | – |
-| Param 2 Embedding alone — KCC common named schemes, all | 84 | 0.71 | 0.93 | 0.83 | 0.82 |
+| Param 2 Embedding alone — KCC common named schemes, all | 84 | 0.71 | 0.92 | 0.83 | 0.82 |
 | Param 2 Embedding alone — KCC common named schemes, cross-lingual only | 0 | – | – | – | – |
 | **Scheme Saathi: Param 2 + state/central rule** — KCC common named schemes, all | 84 | 0.88 | 0.94 | 0.80 | 0.91 |
 | **Scheme Saathi: Param 2 + state/central rule** — KCC common named schemes, cross-lingual only | 0 | – | – | – | – |
 | Hybrid Param 2 + BM25 — KCC common named schemes, all | 84 | 0.83 | 0.93 | 0.82 | 0.89 |
 | Hybrid Param 2 + BM25 — KCC common named schemes, cross-lingual only | 0 | – | – | – | – |
-| BM25 keywords (no model) — dev, all | 44 | 0.27 | 0.36 | 0.33 | 0.34 |
+| BM25 keywords (no model) — dev, all | 44 | 0.27 | 0.34 | 0.33 | 0.34 |
 | BM25 keywords (no model) — dev, cross-lingual only | 27 | 0.04 | 0.07 | 0.07 | 0.10 |
 | Param 2 Embedding alone — dev, all | 44 | 0.70 | 0.91 | 0.84 | 0.81 |
 | Param 2 Embedding alone — dev, cross-lingual only | 27 | 0.78 | 0.93 | 0.89 | 0.86 |
 | **Scheme Saathi: Param 2 + state/central rule** — dev, all | 44 | 0.93 | 1.00 | 0.93 | 0.96 |
 | **Scheme Saathi: Param 2 + state/central rule** — dev, cross-lingual only | 27 | 0.93 | 1.00 | 0.96 | 0.96 |
-| Hybrid Param 2 + BM25 — dev, all | 44 | 0.64 | 0.80 | 0.77 | 0.73 |
-| Hybrid Param 2 + BM25 — dev, cross-lingual only | 27 | 0.56 | 0.78 | 0.76 | 0.67 |
+| Hybrid Param 2 + BM25 — dev, all | 44 | 0.64 | 0.77 | 0.77 | 0.73 |
+| Hybrid Param 2 + BM25 — dev, cross-lingual only | 27 | 0.56 | 0.74 | 0.76 | 0.67 |
 
 The state/central rule (plain Python, `search.apply_priors`): a central scheme gets +0.06 when no state is named, because it applies to everyone; if the query or the sidebar names a state, that state's schemes get +0.02 (central ones +0). The three numbers were picked by a grid search on the **dev** queries only; held-out was scored once afterwards. A third rule: if the question names a scheme (its acronym in the official name, or a short list of common spellings such as "kisan maan dhan", "fasal bima", "kalia"), that scheme gets +0.05. This list was written after reading the Kisan Call Centre questions, so treat the KCC numbers as partly tuned; it leaves dev, held-out and catalogue first-place and top-5 results unchanged (held-out top-3: 0.93 to 0.90). Caveat: most correct answers in our test sets are central schemes, so this rule suits our labels; a state scheme that fits as well as a central one now ranks just below it.
 
@@ -70,9 +70,9 @@ The state/central rule (plain Python, `search.apply_priors`): a central scheme g
 
 | Dimensions | Index size | Held-out Hit@1 | Held-out Hit@3 | Held-out MRR |
 |---|---|---|---|---|
-| 2048 | 55.1 MB | 0.80 | 0.90 | 0.86 |
-| 1024 | 27.6 MB | 0.75 | 0.93 | 0.84 |
-| 512 | 13.8 MB | 0.72 | 0.82 | 0.80 |
+| 2048 | 55.5 MB | 0.80 | 0.90 | 0.86 |
+| 1024 | 27.7 MB | 0.75 | 0.93 | 0.84 |
+| 512 | 13.9 MB | 0.72 | 0.82 | 0.80 |
 | 256 | 6.9 MB | 0.72 | 0.82 | 0.79 |
 
 ### 4. Query instruction (chosen on dev)
@@ -92,7 +92,7 @@ Threshold 0.721 = midpoint between the lowest real dev query (0.750) and the hig
 | Dev (used to set it) | 10/10 | 0/44 |
 | **Held-out** | **8/8** | **0/40** |
 
-Search time once the query is embedded: 109.39 ms per query (laptop CPU, NumPy).
+Search time once the query is embedded: 97.68 ms per query (laptop CPU, NumPy).
 
 ### 7. Is the gain over keyword search real? (95% paired bootstrap intervals, 2,000 resamples)
 
@@ -116,7 +116,7 @@ An interval that stays above 0 means the gain is very unlikely to be luck of the
 - `en` “hearing aid for my grandmother” → expected ['adip']; correct at rank 3; top 3: ['ms-faaadp', 'ms-sapwdpfaa', 'adip']
 - `ta-roman` “Puducherry la velai illai, sontha thozhil thodanga udhavi” → expected ['ms-mupssee']; correct at rank 51; top 3: ['ms-fc-giapswb', 'ms-fssdpp', 'ms-aillam']
 - `hi` “मैं दिल्ली में निर्माण मजदूर हूं, बुढ़ापे में पेंशन चाहिए” → expected ['ms-pbcw']; correct at rank 8; top 3: ['pm-sym', 'ms-oaa', 'ms-mnsdsy']
-- `hi` “मध्य प्रदेश में निर्माण मजदूर महिला हूं, डिलीवरी के लिए पैसे” → expected ['ms-mssmpbocwwb']; correct at rank 24; top 3: ['ms-vsylwbmp', 'ms-mnsvy', 'ms-fawwwwmwmhlwb']
+- `hi` “मध्य प्रदेश में निर्माण मजदूर महिला हूं, डिलीवरी के लिए पैसे” → expected ['ms-mssmpbocwwb']; correct at rank 25; top 3: ['ms-vsylwbmp', 'ms-mnsvy', 'ms-fawwwwmwmhlwb']
 - `or` “ଓଡ଼ିଶାରେ ମୁଁ ଦଶମ ପାସ କରିଛି ଭଲ ମାର୍କ ସହ, ଏକାଦଶ ପାଇଁ ବୃତ୍ତି” → expected ['ms-jms-11and12']; correct at rank 26; top 3: ['ms-gssy', 'ms-smstomsssfc', 'ms-psmts']
 - `hi` “मध्य प्रदेश में गरीब परिवार की बेटी की शादी के लिए सरकारी मदद” → expected ['ms-mmkvymp']; correct at rank 2; top 3: ['ms-vsylwbmp', 'ms-mmkvymp', 'ms-nfasmp']
 - `en` “Meghalaya potato farmer needs good seeds at subsidy” → expected ['ms-tcptc']; correct at rank 2; top 3: ['ms-maws', 'ms-tcptc', 'ms-sfs']
