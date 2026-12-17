@@ -124,10 +124,9 @@ def tracker(s, current):
     # the "saathi" marker: a small scheme card riding the line above the current step
     mx = x0 + current * step
     # names starting with "!!" tell PowerPoint's Morph transition to glide the marker from slide to slide
-    for nm, args in (("!!mk_card", (mx - 0.22, y - 0.52, 0.44, 0.3, CREAM, MSO_SHAPE.ROUNDED_RECTANGLE)),
-                     ("!!mk_top", (mx - 0.22, y - 0.52, 0.44, 0.08, ORANGE)),
-                     ("!!mk_l1", (mx - 0.14, y - 0.38, 0.28, 0.03, DOT)), ("!!mk_l2", (mx - 0.14, y - 0.32, 0.2, 0.03, DOT))):
-        rect(s, *args).name = nm
+    mk = s.shapes.add_picture(str(HERE / "saathi_marker.png"), Inches(mx - 0.25), Inches(y - 0.56), width=Inches(0.5))
+    mk.name = "!!saathi"
+    alt(mk, "Progress marker")
 
 
 def card(s, x, y, w, h, title, rows, title_size=17, row_size=17):
