@@ -119,7 +119,7 @@ def main():
            "if the query or the sidebar names a state, that state's schemes get +0.02 (central ones +0). "
            "The three numbers were picked by a grid search on the **dev** queries only; held-out was scored once afterwards. "
            "A third rule: if the question names a scheme (its acronym in the official name, or a short list of common spellings such as \"kisan maan dhan\", \"fasal bima\", \"kalia\"), that scheme gets +0.05. "
-           "This list was written after reading the Kisan Call Centre questions, so treat the KCC numbers as partly tuned; it does not change any dev, held-out or catalogue result. "
+           "This list was written after reading the Kisan Call Centre questions, so treat the KCC numbers as partly tuned; it leaves dev, held-out and catalogue first-place and top-5 results unchanged (held-out top-3: 0.93 to 0.90). "
            "Caveat: most correct answers in our test sets are central schemes, so this rule suits our labels; a state scheme that fits as well as a central one now ranks just below it.",
            "", "### 2. Scheme Saathi by query language (dev + held-out)", "", HDR.format("Query language")]
     md += [line(k, agg(v)) for k, v in sorted(groups.items())]
