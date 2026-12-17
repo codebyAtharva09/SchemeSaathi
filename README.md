@@ -6,21 +6,27 @@ A citizen describes their situation in their own words and language: *"my husban
 
 The only AI model inside is **Param 2 Embedding**. Nothing is generated: every sentence on screen is the scheme's own text.
 
+## What it looks like
+
+| Kannada question → Karnataka scheme stored in Kannada, with the reason it matched | Hindi question → central fisheries scheme in English | Off-topic question → "no matching scheme" |
+|---|---|---|
+| ![Kannada](extra/screenshot_kannada_crosslingual.jpg) | ![Hindi](extra/screenshot_hindi_fisheries.jpg) | ![No match](extra/screenshot_no_match.jpg) |
+
 ## Who it is for
 People who need welfare schemes most and are least able to find them: farmers, widows, elderly people, women heads of households, street vendors, artisans, daily-wage workers, students from poor families. They rarely know scheme names, and the official text is often in a language they don't read. It is also for the people who help them: CSC operators, ASHA and anganwadi workers, NGO volunteers.
 
-## Results: two test sets never used to tune anything, each query searched against all 4,714 schemes
+## Results: two test sets never used to tune anything, each query searched against all 4,706 schemes
 
 ![Right scheme ranked first: keyword search vs Scheme Saathi](extra/results_chart.png)
 
 | Method | Held-out (40): right first | Held-out: in top 5 | Catalogue (47): right first | Catalogue: in top 5 | Cross-language held-out: in top 5 |
 |---|---|---|---|---|---|
-| Keyword search (BM25, no model) | 33% | 38% | 26% | 32% | 12% |
+| Keyword search (BM25, no model) | 32% | 38% | 26% | 32% | 12% |
 | Param 2 Embedding alone | 55% | 75% | 57% | 77% | 76% |
 | **Scheme Saathi (Param 2 + state/central rule)** | **80%** | **95%** | **60%** | **79%** | **100%** |
 
 - **Held-out set:** 40 people's situations ("my husband passed away last year and I am 45…"), not scheme names, in 12 languages and 2 romanised scripts. 17 are cross-lingual, for example a Punjabi question answered by an English scheme.
-- **Catalogue set:** 47 schemes drawn **at random** from the 4,714 (seed 17), one question each, written after all settings were fixed. Mostly in Indian languages, about small state schemes such as a Meghalaya potato-seed subsidy or a Kerala barbershop grant.
+- **Catalogue set:** 47 schemes drawn **at random** from the 4,706 (seed 17), one question each, written after all settings were fixed. Mostly in Indian languages, about small state schemes such as a Meghalaya potato-seed subsidy or a Kerala barbershop grant.
 - **Strict scoring:** only the exact scheme counts (or the same scheme run by a state, listed in `evaluation/equivalents.json`), even when another listed scheme would also help the person.
 - **"No matching scheme" guard:** it refused **8/8** held-out off-topic queries and **0/40** real ones.
 
@@ -29,10 +35,10 @@ Full tables, every query's top 3 and every miss: [evaluation/results.md](evaluat
 **Languages tested:** English, Hindi, Hinglish (Roman script), Marathi, Gujarati, Bengali (and romanised Bengali), Tamil (and romanised Tamil), Telugu (and romanised Telugu), Kannada, Malayalam, Punjabi, Odia.
 
 ## How it works
-1. **Data: 4,714 central and state schemes from 36 states and UTs.**
-   - 4,652 come from a public dataset of myScheme.gov.in records ([smartduketech/indian-government-schemes-2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025), CC-BY-4.0), cleaned by `src/prepare_dataset.py` (plain text cleaning, no model). Its parsed eligibility fields (age, gender, caste, income, state) feed our eligibility check.
-   - 62 we wrote ourselves (`src/data/schemes.json`). Each of their 14 state schemes is stored **only in its own state's language** (Tamil Nadu in Tamil, Karnataka in Kannada, West Bengal in Bengali, Maharashtra in Marathi, Kerala in Malayalam…), as many official state documents are. Where the dataset had the same scheme, we kept ours and dropped the duplicate (41 rows).
-2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 14,142 sections are embedded once **without an instruction**, as the model card says for documents, and stored at the full 2,048 numbers each (half-size vectors lost accuracy at this scale).
+1. **Data: 4,706 central and state schemes from 36 states and UTs.**
+   - 4,644 come from a public dataset of myScheme.gov.in records ([smartduketech/indian-government-schemes-2025](https://huggingface.co/datasets/smartduketech/indian-government-schemes-2025), CC-BY-4.0), cleaned by `src/prepare_dataset.py` (plain text cleaning, no model). Its parsed eligibility fields (age, gender, caste, income, state) feed our eligibility check.
+   - 62 we wrote ourselves (`src/data/schemes.json`). Each of their 14 state schemes is stored **only in its own state's language** (Tamil Nadu in Tamil, Karnataka in Kannada, West Bengal in Bengali, Maharashtra in Marathi, Kerala in Malayalam…), as many official state documents are. Where the dataset had the same scheme, we kept ours and dropped the duplicate (49 rows).
+2. **Index.** Each scheme is split into three sections (about, who can apply, what you get), the scheme name is put in front of each, and the 14,118 sections are embedded once **without an instruction**, as the model card says for documents, and stored at the full 2,048 numbers each (half-size vectors lost accuracy at this scale).
 3. **Query.** The user's text is embedded **with a task instruction**, `Retrieve government welfare schemes that match the citizen's described need`, and compared with every section by dot product. A scheme scores by its best section, and that section is shown as "why it matched".
 4. **State/central rule.** If no state is known, a central scheme (open to everyone) gets a small bonus (+0.06 similarity). If your question or the sidebar names a state ("Gujarat", "तमिलनाडु", "ಕರ್ನಾಟಕ"…, matched by a plain list of names in several scripts), that state's schemes get +0.02, so they compete equally with central ones. Both numbers were chosen by a grid search on the dev queries only.
 5. **"No matching scheme".** If even the best match is below a similarity threshold, the app says so instead of showing an unrelated scheme.
@@ -45,7 +51,7 @@ All calls are `POST https://api-3cf4b59f.bharatgen.com/v1/embeddings` with `"mod
 
 | # | Called from | Text embedded | `instruction` field | When |
 |---|---|---|---|---|
-| 1 | `search.build_index()`, run by `src/build_index.py` | 14,142 scheme sections (4,714 schemes × 3) | none | once |
+| 1 | `search.build_index()`, run by `src/build_index.py` | 14,118 scheme sections (4,706 schemes × 3) | none | once |
 | 2 | `search.rank()`, used by `src/app.py` | the user's query | `Retrieve government welfare schemes that match the citizen's described need` | once per new query, then cached |
 | 3 | `src/build_index.py` | 6 example queries, 131 test queries, 18 off-topic queries | ours; for the test queries also the model card's generic one and none (instruction comparison) | once |
 
@@ -77,10 +83,10 @@ Folder [evaluation/](evaluation/):
 - `results.md`: all tables. `results.json`: the top 3 schemes the product returned for every query.
 
 What we found:
-- **Scale is the real test.** On our first 62 schemes, Param 2 put the right scheme first 93% of the time. Among 4,714 it is 55%, because hundreds of state schemes look alike (a widow-pension question now finds widow pensions from several states). Param 2 still beats keyword search by far, and most across languages: in the top 5, 76% vs 12% for held-out cross-lingual queries.
+- **Scale is the real test.** On our first 62 schemes, Param 2 put the right scheme first 93% of the time. Among 4,706 it is 55%, because hundreds of state schemes look alike (a widow-pension question now finds widow pensions from several states). Param 2 still beats keyword search by far, and most across languages: in the top 5, 76% vs 12% for held-out cross-lingual queries.
 - **Knowing *where* fixes most of it.** The state/central rule lifts held-out first-place hits from 55% to 80% and top-5 hits from 75% to 95%. On the random catalogue set, where most answers are state schemes and the question names the state, it helps less (57% → 60%).
 - **Full-size vectors win at this scale:** first-place hits are 80% at 2,048 numbers, 75% at 1,024, 72% at 512 and 70% at 256 (held-out). The cost is 55 MB in memory.
-- **Our query instruction helps on dev** (91% vs 70% without one), **and ties on held-out** (80% both). We keep it because the model card recommends a query instruction.
+- **Our query instruction helps on dev** (93% vs 70% without one), **and ties on held-out** (80% both). We keep it because the model card recommends a query instruction.
 - **Mixing in keyword search hurts** (held-out 80% → 55% first-place hits; catalogue 60% → 32%), because keyword scores are near zero across scripts. It is used only as the fallback when the API is unavailable.
 - **Hardest cases** (all in `evaluation/results.md`): romanised Indian-language text, a Goa ST student's fee scholarship (dozens of near-identical ST scholarships), and a Marathi construction worker asking how to register, where state welfare-board schemes outrank e-Shram.
 

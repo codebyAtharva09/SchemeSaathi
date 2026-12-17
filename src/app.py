@@ -47,7 +47,7 @@ with st.sidebar:
         mode = st.radio("Search method", ["dense", "hybrid", "bm25"], format_func={"dense": "Param 2 Embedding (default)", "hybrid": "Param 2 + keywords", "bm25": "Keywords only (baseline)"}.get)
         dims = st.select_slider("Vector size", [256, 512, 1024, 2048], value=2048)
 
-st.title("🇮🇳 Scheme Saathi")
+st.title("Scheme Saathi · योजना साथी")
 st.caption(f"{len(S.SCHEMES):,} central and state schemes. Describe your need in your own words and language. Scheme Saathi finds government schemes by *meaning*, even when the scheme is written in another Indian language. Only AI model used: Param 2 Embedding (BharatGen).")
 
 profile = {"state": None if state == "Any" else state,
