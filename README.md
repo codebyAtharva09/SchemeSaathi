@@ -1,6 +1,6 @@
 # Scheme Saathi — find government schemes by describing your life, in your language
 
-**Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Narrated demo video (about 2 min, new front end):** [extra/SchemeSaathi_demo_narrated.mp4](extra/SchemeSaathi_demo_narrated.mp4) (voice: Windows text-to-speech, used only for this video, not in the product) · **Slides:** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx)
+**Live demo:** https://codebyatharva09.github.io/SchemeSaathi/ (works in any browser, no install, no key) · **Narrated demo video (about 2 min, new front end):** [extra/SchemeSaathi_demo_narrated.mp4](extra/SchemeSaathi_demo_narrated.mp4) (voice: Windows text-to-speech, used only for this video, not in the product) · **Slides:** [extra/Team_Regnum_Carya_SchemeSaathi_deck.pptx](extra/Team_Regnum_Carya_SchemeSaathi_deck.pptx)
 
 [![tests](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml/badge.svg)](https://github.com/codebyAtharva09/SchemeSaathi/actions/workflows/tests.yml) — 12 backend tests and 55 front-end tests run on a fresh checkout on every push, so the repo works as cloned.
 
@@ -14,7 +14,7 @@
 | **Quality of results** | Right scheme in the top 5: **94.6% on 239 real Kisan Call Centre questions from a random draw of 400, labelled and locked before a single run** (keyword search 81%; [details](evaluation/kcc_v2/RESULTS_V2.md)), 95% on held-out questions (38%), 100% across languages (12%), 79% on schemes drawn at random from the catalogue (32%), all with 95% confidence intervals ([results](evaluation/results.md)) |
 | **Clearly explained** | Every model call listed below, every test question and output in `evaluation/`, every miss and limit published |
 
-**Slides (interactive, open in PowerPoint):** [extra/SchemeSaathi_deck.pptx](extra/SchemeSaathi_deck.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
+**Slides (interactive, open in PowerPoint):** [extra/Team_Regnum_Carya_SchemeSaathi_deck.pptx](extra/Team_Regnum_Carya_SchemeSaathi_deck.pptx) · **Results:** [evaluation/results.md](evaluation/results.md) · **Real-farmer test:** [evaluation/kcc/](evaluation/kcc/)
 
 A citizen describes their situation in their own words and language: *"my husband passed away last year and I am 45"*, *"मछली पालन के लिए तालाब बनाने में सब्सिडी"*, *"ಮಹಿಳೆಯರಿಗೆ ಮಾಸಿಕ ಹಣಕಾಸು ನೆರವು"*. Scheme Saathi shows the government schemes that fit, **even when the scheme's own text is written in a different Indian language**, with what you get, who can apply, the documents to carry, a link to the official site, and, if you tell it your age, state or income, *why you may not qualify*.
 
