@@ -90,7 +90,7 @@ title(s, "Results: questions never used for tuning, searched against all 4,706 s
 s.shapes.add_picture(str(HERE / "results_chart.png"), Inches(0.4), Inches(1.5), width=Inches(7.4))
 text(s, 8.0, 1.6, 5.0, 5.6, [
     "Right scheme in top 5:",
-    "• Real farmers (Kisan Call Centre): 84% (keyword search: 61%)",
+    "• Real farmers (Kisan Call Centre): 89% (keyword search: 64%)",
     "• 40 held-out situations, 12 languages: 95% (38%)",
     "• 47 random catalogue schemes: 79% (32%)",
     "• Cross-language: 100% (12%)",

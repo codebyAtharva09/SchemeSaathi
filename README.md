@@ -23,12 +23,13 @@ People who need welfare schemes most and are least able to find them: farmers, w
 
 | Test set | Keyword search (BM25): right first / in top 5 | **Scheme Saathi: right first / in top 5** |
 |---|---|---|
-| **Real farmers:** 44 scheme questions from India's Kisan Call Centre logs, searched with the caller's state | 50% / 61% | **64% / 84%** |
+| **Real farmers:** 44 specific scheme questions from India's Kisan Call Centre logs ("subsidy on sprinkler", "KALIA scheme"), searched with the caller's state | 50% / 64% | **73% / 89%** |
+| **Real farmers, common:** 84 more KCC questions that name a well-known scheme ("kisan credit card", "PMFBY") | 61% / 83% | **88% / 95%** |
 | **Held-out:** 40 situations ("my husband passed away last year and I am 45…") in 12 languages and 2 romanised scripts | 32% / 38% | **80% / 95%** |
 | **Catalogue:** 47 schemes drawn at random from the 4,706, one question each, mostly in Indian languages | 26% / 32% | **60% / 79%** |
 | Cross-language questions only (held-out) | 6% / 12% | **82% / 100%** |
 
-- **Real questions.** Farmers call the Kisan Call Centre about government schemes all the time: 106,066 of 1,000,000 logged calls in the public KCC data. We took a random sample of those questions and kept 64 specific ones. 44 have an answering scheme in our catalogue and are scored above; the 20 without one are listed as a data gap. Method and caveats: [evaluation/kcc/README.md](evaluation/kcc/README.md).
+- **Real questions.** Farmers call the Kisan Call Centre about government schemes all the time: 106,066 of 1,000,000 logged calls in the public KCC data. From a random sample we kept 148 specific questions. 128 have an answering scheme in our catalogue and are scored above; the 20 without one are listed as a data gap. Method and caveats: [evaluation/kcc/README.md](evaluation/kcc/README.md).
 - **Strict scoring.** Only the scheme(s) we labelled count, even when another listed scheme would also help.
 - **"No matching scheme" guard.** It refused **8/8** held-out off-topic queries and **0/40** real ones.
 - **Full results.** Tables, every question's top 3 and every miss: [evaluation/results.md](evaluation/results.md).
@@ -89,6 +90,7 @@ What we found:
 - **Full-size vectors win at this scale:** first-place hits are 80% at 2,048 numbers, 75% at 1,024, 72% at 512 and 70% at 256 (held-out). The cost is 55 MB in memory.
 - **Our query instruction helps on dev** (93% vs 70% without one), **and ties on held-out** (80% both). We keep it because the model card recommends a query instruction.
 - **Mixing in keyword search hurts** (held-out 80% → 55% first-place hits; catalogue 60% → 32%), because keyword scores are near zero across scripts. It is used only as the fallback when the API is unavailable.
+- **Named schemes must win.** Real callers often name the scheme ("Kisan Maan-Dhan") and Param 2 sometimes put a similar one (PM-KISAN) first. A plain name-matching rule (+0.05 when the question names a scheme, `search.named_schemes`) fixed this: KCC first-place hits 64% → 73% and 70% → 88%. It was written after reading the KCC questions, so those two rows are partly tuned; it changes none of the other test sets.
 - **CAPITALS break the model.** Helpline logs are often written in CAPITALS ("ASKED ABOUT TO SUBSIDY OF POWER TILLER"), which returned unrelated schemes. A plain rule now lower-cases text that is mostly capitals before searching (`search.normalize_query`).
 - **Hardest cases** (all in `evaluation/results.md`): romanised Indian-language text, a Goa ST student's fee scholarship (dozens of near-identical ST scholarships), and a Marathi construction worker asking how to register, where state welfare-board schemes outrank e-Shram.
 
