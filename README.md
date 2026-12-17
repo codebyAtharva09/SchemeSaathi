@@ -93,7 +93,7 @@ The repository includes the stored vectors in `src/cache/` (numbers only, no key
 - **Streamlit app** (`src/app.py`): the full product. Live search with the Param 2 API, eligibility filters, "How well it works" and "Model calls" tabs. Run it with `streamlit run app.py` from `src/`.
 - **React front end** (`web-react/`, built from a design the team made in Google Stitch) plus its small server (`server/app.py`, standard library only): `cd web-react && npm install && npm run build`, then `python server/app.py` and open http://127.0.0.1:8000. It calls the same `src/search.py`, adds **no model call of its own**, never sends the API key to the browser, keeps new questions out of the stored cache, and limits each address to 20 searches a minute.
 - **As a static site** (GitHub Pages workflow `.github/workflows/pages.yml`) the React page shows the 260 saved Param 2 searches, so it needs no server, no key and no model call, and keeps working after the event API closes. Its "Evidence" section lists every model call, results and limits. A question that is not saved needs the Streamlit app or the server.
-- `web/` is an earlier single-file HTML version of the same page (opens by double-click) and the script `web/build_data.py` that creates the saved-search data for both. 12 front-end tests run with `npm test`.
+- `web-react/scripts/build_data.py` creates the saved-search data for the React page (no key, no model call). 12 front-end tests run with `npm test`.
 - Layout note: the Streamlit app and all search code are in `src/`; the React front end and its server sit beside it in `web-react/` and `server/`.
 
 ## Evaluation

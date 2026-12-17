@@ -9,7 +9,7 @@ npm test           # 12 tests for the eligibility, verdict and filter logic
 npm run build      # static folder dist/ for GitHub Pages / Netlify / Cloudflare Pages
 ```
 
-`dist/` must be served over http (not opened by double-click). The plain-HTML version in `../web/index.html` does open by double-click.
+`dist/` must be served over http (not opened by double-click). 
 
 Optional: `VITE_LIVE_APP_URL=https://… npm run build` adds an "Open the live app" link to the "we do not have that question saved" message.
 
@@ -68,7 +68,7 @@ cd .. && python server/app.py        # http://127.0.0.1:8000
 
 ## Data
 
-`public/data.json` comes from `../web/build_data.py` (reads the repo's own cache, no key needed). Re-run it and copy `../web/data.json` here after the index changes.
+`public/data.json` comes from `scripts/build_data.py` (`python scripts/build_data.py`; it reads the repo's own cache, needs no key and makes no model call). Re-run it after the index changes.
 
 ## Limits
 

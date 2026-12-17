@@ -1,7 +1,8 @@
-"""Builds web/data.json: saved Param 2 search results for every question whose vector is already cached.
+"""Builds web-react/public/data.json: saved Param 2 search results for every question whose vector is already cached.
 Reads the repo's own cache; makes NO model call and needs no API key."""
 import json, sys, pathlib, re, html
-SRC = pathlib.Path(__file__).resolve().parent.parent / "src"
+ROOT = pathlib.Path(__file__).resolve().parents[2]
+SRC = ROOT / "src"
 sys.path.insert(0, str(SRC)); sys.stdout.reconfigure(encoding="utf-8")
 import search as S, embed_client as E
 EV = SRC.parent / "evaluation"
@@ -42,6 +43,5 @@ for f, src in (("heldout_queries", "held-out"), ("queries", "dev"), ("catalogue_
 for it in json.load(open(EV / "kcc/kcc_questions.json", encoding="utf-8")):
     if it.get("rel"): add(it["q"], "", "en", it.get("state"), "kcc")
 blob = json.dumps({"schemes": len(S.SCHEMES), "items": items}, ensure_ascii=False, separators=(",", ":"))
-(pathlib.Path(__file__).parent / "data.json").write_text(blob, encoding="utf-8")
-(pathlib.Path(__file__).parent / "data.js").write_text("window.DATA=" + blob + ";", encoding="utf-8")   # data.js lets index.html open by double-click
+(ROOT / "web-react" / "public" / "data.json").write_text(blob, encoding="utf-8")
 print(len(items), "saved questions", len(S.SCHEMES), "schemes")

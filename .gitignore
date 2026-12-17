@@ -10,3 +10,9 @@ tune_priors.py
 src/cache/index.prev.npy
 archive.zip
 extra/SchemeSaathi_slides.pptx
+extra/make_slides.py
+extra/add_animations.ps1
+extra/deck_bg.png
+extra/saathi_marker.png
+extra/logos/
+extra/submission_kit.md
